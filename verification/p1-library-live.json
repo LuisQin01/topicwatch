@@ -1,0 +1,120 @@
+{
+  "input_provenance": "synthetic_input",
+  "inference_provenance": "live_inference",
+  "settings_source": "Settings.from_env existing project configuration; unchanged",
+  "input_documents": [
+    {
+      "id": "a0502b1a-ed4c-4943-88f8-e514eab343f8",
+      "version_id": "4f0a5b80-e7b6-45a6-9fca-fe5d56d79632",
+      "title": "语义索引方案",
+      "body": "检索增强生成先把文档编码成向量，用近邻搜索召回相关段落，再根据引用证据生成答案。"
+    },
+    {
+      "id": "281cd6b6-1495-48f9-b21e-8b073da39863",
+      "version_id": "9fc0e835-6458-4e23-896a-c6a86cec90d9",
+      "title": "问答资料定位实验",
+      "body": "问答系统将资料映射到嵌入空间，通过相似度找到证据片段，交给语言模型生成带引用的回答。"
+    },
+    {
+      "id": "5f12358a-9ef2-4bc0-bda5-5016dce73742",
+      "version_id": "a0c3d8e5-cad0-4bf1-87b2-c5e1941ef78c",
+      "title": "机械臂端侧部署",
+      "body": "机械臂视觉模型采用INT8量化减少内存占用和推理延迟，部署前需校准并检查抓取成功率。"
+    },
+    {
+      "id": "dd569eca-d877-4627-b523-0778c0d20304",
+      "version_id": "44b63e00-2924-4eff-91e4-93076c8706d5",
+      "title": "边缘控制器优化",
+      "body": "机器人控制器压缩视觉网络权重到八位整数，以降低资源消耗，并评估量化后的抓取精度和实时性。"
+    },
+    {
+      "id": "ece03431-01dc-4fe6-b71a-4d076032f870",
+      "version_id": "a495b9fe-3893-4e7e-ac33-cf2c50f0cd2d",
+      "title": "月球撞击坑观测",
+      "body": "月球表面撞击坑的形态用于研究地质年代，观测覆盖不同纬度区域，与机器人量化或问答检索无关。"
+    }
+  ],
+  "result": {
+    "context_chars": 2004,
+    "created_at": "2026-11-30T10:36:35.619455+00:00",
+    "ended_at": "2026-11-30T10:37:02.406068+00:00",
+    "groups": [
+      {
+        "document_ids": [
+          "a0502b1a-ed4c-4943-88f8-e514eab343f8",
+          "281cd6b6-1495-48f9-b21e-8b073da39863"
+        ],
+        "evidence": [
+          {
+            "document_id": "a0502b1a-ed4c-4943-88f8-e514eab343f8",
+            "quote": "检索增强生成先把文档编码成向量，用近邻搜索召回相关段落，再根据引用证据生成答案。",
+            "version_id": "4f0a5b80-e7b6-45a6-9fca-fe5d56d79632"
+          },
+          {
+            "document_id": "281cd6b6-1495-48f9-b21e-8b073da39863",
+            "quote": "问答系统将资料映射到嵌入空间，通过相似度找到证据片段，交给语言模型生成带引用的回答。",
+            "version_id": "9fc0e835-6458-4e23-896a-c6a86cec90d9"
+          }
+        ],
+        "label": "检索增强问答",
+        "reason": "两份资料都描述将资料编码到向量或嵌入空间，经相似度或近邻检索获得证据片段，再由语言模型生成带引用的回答；前者侧重检索增强生成流程，后者侧重问答系统实现。"
+      },
+      {
+        "document_ids": [
+          "5f12358a-9ef2-4bc0-bda5-5016dce73742",
+          "dd569eca-d877-4627-b523-0778c0d20304"
+        ],
+        "evidence": [
+          {
+            "document_id": "5f12358a-9ef2-4bc0-bda5-5016dce73742",
+            "quote": "机械臂视觉模型采用INT8量化减少内存占用和推理延迟，部署前需校准并检查抓取成功率。",
+            "version_id": "a0c3d8e5-cad0-4bf1-87b2-c5e1941ef78c"
+          },
+          {
+            "document_id": "dd569eca-d877-4627-b523-0778c0d20304",
+            "quote": "机器人控制器压缩视觉网络权重到八位整数，以降低资源消耗，并评估量化后的抓取精度和实时性。",
+            "version_id": "44b63e00-2924-4eff-91e4-93076c8706d5"
+          }
+        ],
+        "label": "机器人视觉模型INT8量化",
+        "reason": "两份资料都讨论在机器人视觉任务中把模型或权重压缩为八位整数，以降低内存或资源消耗并改善推理实时性，同时评估量化后抓取表现；前者强调部署前校准，后者强调控制器上的精度与实时性评估。"
+      }
+    ],
+    "inference_provenance": "live",
+    "job_id": "63d04a51-3763-46e4-9a39-ec6ce2ab0f10",
+    "max_context_chars": 48000,
+    "max_documents": 20,
+    "max_model_calls": 1,
+    "method": "model-semantic-clustering-v1",
+    "model": "gpt-5.6-terra",
+    "model_calls": 1,
+    "reason": "Semantic navigation; does not establish duplicate accuracy.",
+    "selected_document_ids": [
+      "a0502b1a-ed4c-4943-88f8-e514eab343f8",
+      "281cd6b6-1495-48f9-b21e-8b073da39863",
+      "5f12358a-9ef2-4bc0-bda5-5016dce73742",
+      "dd569eca-d877-4627-b523-0778c0d20304",
+      "ece03431-01dc-4fe6-b71a-4d076032f870"
+    ],
+    "selection_method": "least-exposed-first/archive-time/id",
+    "stale": false,
+    "status": "completed",
+    "timeout_seconds": 45.0,
+    "topic_id": "103e8880-bf10-4f01-81ba-f92066023426",
+    "total_documents": 5,
+    "truncated": false,
+    "versions": {
+      "281cd6b6-1495-48f9-b21e-8b073da39863": "9fc0e835-6458-4e23-896a-c6a86cec90d9",
+      "5f12358a-9ef2-4bc0-bda5-5016dce73742": "a0c3d8e5-cad0-4bf1-87b2-c5e1941ef78c",
+      "a0502b1a-ed4c-4943-88f8-e514eab343f8": "4f0a5b80-e7b6-45a6-9fca-fe5d56d79632",
+      "dd569eca-d877-4627-b523-0778c0d20304": "44b63e00-2924-4eff-91e4-93076c8706d5",
+      "ece03431-01dc-4fe6-b71a-4d076032f870": "a495b9fe-3893-4e7e-ac33-cf2c50f0cd2d"
+    }
+  },
+  "readback_verified": true,
+  "original_document_count_after": 5,
+  "limitations": [
+    "Synthetic input with live inference; not a real-world accuracy evaluation.",
+    "Semantic groups are advisory and preserve separate documents and notes."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "mode": "live",
+  "synthetic": false,
+  "model": "gpt-5.6-terra",
+  "topic_id": "850a8947-f2e4-48a7-a286-5a52b11720ca",
+  "run_id": "4b1869f3-fdaa-4697-bd79-ab1805fde0d2",
+  "data_dir": "/Users/luis/Code/topicwatch/data/semantic-gate-live",
+  "status": "completed_with_warnings",
+  "stop_reason": "No progress within action budget",
+  "counters": {
+    "new": 1,
+    "updated": 0,
+    "duplicate": 0,
+    "excluded": 0,
+    "failed": 0,
+    "needs_review": 1,
+    "pending": 7
+  },
+  "budget": {
+    "cost": null,
+    "elapsed_seconds": 225.01308191707358,
+    "limits": {
+      "max_candidates": 10,
+      "max_model_calls": 16,
+      "max_no_progress": 3,
+      "max_read_calls": 5,
+      "max_search_calls": 3,
+      "max_seconds": 240
+    },
+    "model_calls": 11,
+    "no_progress": 3,
+    "read_calls": 2,
+    "search_calls": 1,
+    "tokens": null
+  },
+  "verified_documents": [
+    {
+      "document_id": "449d9e69-11b6-480e-be98-6956832a876e",
+      "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+      "title": "OpenAI：为何不再以 SWE-bench Verified 评测前沿编码能力",
+      "version_id": "8be2453e-af9c-48e6-a046-86a616974a55",
+      "evidence_count": 10,
+      "outcome": "new"
+    }
+  ],
+  "end_to_end_success": true,
+  "semantic_quality": "not_scored",
+  "limitations": [
+    "Evidence validation establishes source quotations, not semantic accuracy or independent truth.",
+    "One bounded live run does not establish general relevance, recall or robustness."
+  ]
+}

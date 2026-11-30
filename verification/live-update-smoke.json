@@ -1,0 +1,43 @@
+{
+  "mode": "live",
+  "synthetic": false,
+  "model": "gpt-5.6-terra",
+  "topic_id": "9bf1ee35-0286-4149-bfd8-98aa93e13808",
+  "run_id": "73dc88cc-79f7-41e2-bf72-6e0d33f048ba",
+  "data_dir": "/Users/luis/Code/topicwatch/data/live",
+  "status": "completed_with_warnings",
+  "stop_reason": "Candidate budget exhausted",
+  "counters": {
+    "new": 0,
+    "updated": 0,
+    "duplicate": 0,
+    "excluded": 0,
+    "failed": 0,
+    "needs_review": 0,
+    "pending": 10
+  },
+  "budget": {
+    "cost": null,
+    "elapsed_seconds": 22.65254083403852,
+    "limits": {
+      "max_candidates": 10,
+      "max_model_calls": 16,
+      "max_no_progress": 3,
+      "max_read_calls": 5,
+      "max_search_calls": 3,
+      "max_seconds": 240
+    },
+    "model_calls": 3,
+    "no_progress": 0,
+    "read_calls": 1,
+    "search_calls": 1,
+    "tokens": null
+  },
+  "verified_documents": [],
+  "end_to_end_success": false,
+  "semantic_quality": "not_scored",
+  "limitations": [
+    "Evidence validation establishes source quotations, not semantic accuracy or independent truth.",
+    "One bounded live run does not establish general relevance, recall or robustness."
+  ]
+}

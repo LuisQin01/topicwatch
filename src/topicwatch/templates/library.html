@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% block content %}
+<a href="/topics/{{ topic.id }}">← 返回主题</a><h1>{{ topic.title }} · 资料库</h1><p><a href="/topics/{{ topic.id }}/workspace">导入资料、相似分组与来源质量 →</a></p><form class="search" method="get"><label for="query">搜索标题、笔记与完整正文</label><div class="actions"><input id="query" name="query" value="{{ query }}" type="search" maxlength="2000" placeholder="输入关键词"><button type="submit">搜索</button></div></form>
+{% if unavailable %}<p role="alert">有 {{ unavailable|length }} 份资料的当前正文文件不可读，搜索结果可能不完整。</p>{% endif %}
+<div class="document-grid">{% for doc in documents %}<article class="card"><p class="meta">{{ '用户上传' if doc.source_domain == 'imports.topicwatch.invalid' else doc.source_domain }}</p><h2><a href="/documents/{{ doc.id }}?topic_id={{ topic.id }}">{{ doc.note.title if doc.note else doc.title }}</a></h2>{% if doc.note %}{% for claim in doc.note.summary[:2] %}<p>{{ claim.text }}</p>{% endfor %}{% endif %}<a href="/documents/{{ doc.id }}?topic_id={{ topic.id }}">笔记、证据与版本 →</a></article>{% else %}<p class="empty">没有匹配的已收录资料。可调整关键词，或返回主题开始搜集。</p>{% endfor %}</div>
+<nav class="actions" aria-label="资料分页">{% if offset > 0 %}<a href="?query={{ query|urlencode }}&offset={{ previous }}">上一页</a>{% endif %}{% if has_more %}<a href="?query={{ query|urlencode }}&offset={{ next_offset }}">下一页</a>{% endif %}</nav>
+{% endblock %}

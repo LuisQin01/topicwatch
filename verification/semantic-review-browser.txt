@@ -1,0 +1,1412 @@
+[p1 "主题资料库 · TopicWatch" | space "TopicWatch 真实资料验收"(11): 1 managed, 0 untracked — p1* "主题资料库 · TopicWatch"]
+root
+  anchor [ref=14, loc=href:/runs/c96657ca-0383-473a-91d2-f5cd0be36aea#main, url=http://127.0.0.1:8766/runs/c96657ca-0383-473a-91d2-f5cd0be36aea#main]
+    text "跳到主要内容"
+  container
+    anchor [ref=15, loc=role:link[name="TopicWatch 主题资料库"], url=http://127.0.0.1:8766/]
+      text "TopicWatch"
+      text "主题资料库"
+    container "主导航"
+      anchor [ref=16, loc=role:link[name="我的主题"], url=http://127.0.0.1:8766/]
+        text "我的主题"
+  text "live · 真实服务模式"
+  text "　手动开始搜集后将调用已配置的搜索与模型服务。"
+  container
+    anchor [ref=17, loc=href:/topics/b7ba0b56-90b0-4623-98a0-398420baf59d, url=http://127.0.0.1:8766/topics/b7ba0b56-90b0-4623-98a0-398420baf59d]
+      text "← 返回主题"
+    paragraph
+      text "live · c96657ca-0383-473a-91d2-f5cd0be36aea"
+    heading
+      text "搜集进展"
+    paragraph
+      text "完成（有警告）"
+      text "·"
+      text "生成简报"
+    anchor [ref=18, loc=href:/topics/b7ba0b56-90b0-4623-98a0-398420baf59d/documents, url=http://127.0.0.1:8766/topics/b7ba0b56-90b0-4623-98a0-398420baf59d/documents]
+      text "查看资料库"
+    status
+      text "已读取保存的最终状态"
+    paragraph
+      text "Replay case completed"
+    container
+      container
+        heading
+          text "结果计数"
+        unordered_list
+          list_item
+            text "新增"
+          list_item
+            text "0"
+          list_item
+            text "更新"
+          list_item
+            text "0"
+          list_item
+            text "重复"
+          list_item
+            text "0"
+          list_item
+            text "排除"
+          list_item
+            text "0"
+          list_item
+            text "失败"
+          list_item
+            text "0"
+          list_item
+            text "待确认"
+          list_item
+            text "1"
+          list_item
+            text "未完成"
+          list_item
+            text "0"
+      container
+        heading
+          text "预算与用量"
+        text "{ "cost": null, "elapsed_seconds": 29.158601540955715, "limits": { "max_candidates": 1, "max_model_calls": 8, "max_no_progress": 3, "max_read_calls": 1, "max_search_calls": 1, "max_seconds": 120 }, "model_calls": 5, "no_progress": 0, "read_calls": 1, "search_calls": 1, "tokens": null }"
+        paragraph
+          text "预算累计使用，恢复不会重置。未返回的 token 或费用信息为未知。"
+    container
+      container
+        heading
+          text "笔记审查记录"
+        anchor [ref=19, loc=href:/runs/c96657ca-0383-473a-91d2-f5cd0be36aea#note-reviews, url=http://127.0.0.1:8766/runs/c96657ca-0383-473a-91d2-f5cd0be36aea#note-reviews]
+          text "刷新审查记录"
+      paragraph
+        text "显示本次页面加载时保存的草稿与审查原因。运行中可刷新查看最新记录；待确认草稿尚未入库，查看记录不会确认或入库。"
+      container
+        button [ref=20]
+          text "SWE-bench experiments：排行榜提交记录与实验工件定位 · 待确认 · 3 条审查记录"
+        container
+          paragraph
+            text "候选编号：064b07dc-efb6-40aa-93f2-a4d3a0fad0e5"
+          paragraph
+            text "来源：https://github.com/SWE-bench/experiments/tree/main"
+          paragraph
+            text "处理原因：Semantic support review did not pass"
+          container
+            button [ref=21]
+              text "第 1 次记录 · 等待审查 · 待审查"
+            container
+              paragraph
+                text "记录时间："
+                text "2026-11-30T08:12:49.042290+00:00"
+              heading
+                text "审查原因与详情"
+              unordered_list
+                list_item
+                  text "stage"
+                list_item
+                  text "queued"
+                list_item
+                  text "status"
+                list_item
+                  text "pending"
+              button [ref=22]
+                text "待确认草稿 · 点击查看正文与摘录"
+              unordered_list
+                list_item
+                  text "decision"
+                list_item
+                  text "include"
+                list_item
+                  text "evidence"
+                list_item
+                  unordered_list
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e1"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p012"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "This repository contains records of submissions to the SWE-bench leaderboard."
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e2"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p022"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ │ ├── metadata.yaml the entry: who ran what, and where the artifacts live"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e2b"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p023"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ │ ├── README.md description of the system"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e2c"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p025"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ │ └── results/ resolved instance ids + breakdowns"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e3"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p030"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "This repository holds entries, not artifacts. Predictions, execution logs and"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e3b"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p031"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "reasoning traces live in the submitter's own public repository, named by"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e3c"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p032"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "metadata.yaml's assets block. That keeps this repo small enough to clone and puts"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p015"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "├── evaluation/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4b"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p016"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ ├── lite/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4c"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p017"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ ├── verified/ (includes the mini-SWE-agent "bash-only" runs)"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4d"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p018"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ ├── multimodal/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4e"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p019"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ ├── multilingual/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4f"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p020"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ └── test/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e5"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p027"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "└── validation/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e5b"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p028"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "├── dev"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e5c"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p029"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "└── test"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e6"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p030"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "This repository holds entries, not artifacts."
+                list_item
+                  text "key_points"
+                list_item
+                  unordered_list
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e4"
+                        list_item
+                          text "text"
+                        list_item
+                          text "仓库的 evaluation 目录列出 lite、verified、multimodal、multilingual 和 test 等评测分区。"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e5"
+                        list_item
+                          text "text"
+                        list_item
+                          text "仓库还包含 validation 下的 dev 与 test 目录。"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e6"
+                        list_item
+                          text "text"
+                        list_item
+                          text "页面称该仓库保存的是条目而非实验工件。"
+                list_item
+                  text "limitations"
+                list_item
+                  unordered_list
+                    list_item
+                      text "来源页面明确提示：其中陈述尚未被独立核验。"
+                    list_item
+                      text "HTML 提取可能遗漏页面布局、交互式或隐藏内容。"
+                    list_item
+                      text "本次上下文已截断；仅依据所提取的段落整理，未声称阅读未提供的内容。"
+                    list_item
+                      text "Partial reading: source context was truncated to the model context budget."
+                    list_item
+                      text "Source statements have not been independently verified."
+                    list_item
+                      text "HTML extraction can omit layout, interactive or hidden content."
+                list_item
+                  text "reason"
+                list_item
+                  text "该官方仓库说明了提交记录、元数据、系统说明、结果目录，以及预测和执行日志等工件的存放方式，可支持复现性审查。"
+                list_item
+                  text "summary"
+                list_item
+                  unordered_list
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e1"
+                        list_item
+                          text "text"
+                        list_item
+                          text "该仓库保存 SWE-bench 排行榜的提交记录。"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e2"
+                        list_item
+                          text "text"
+                        list_item
+                          text "每个评测条目包含说明运行者、运行内容及工件位置的 metadata.yaml、系统说明 README.md，以及已解决实例 ID 和分项结果的 results 目录。"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e3"
+                        list_item
+                          text "text"
+                        list_item
+                          text "预测、执行日志和推理轨迹存放在提交者自己的公开仓库中，并由 metadata.yaml 的 assets 字段指向。"
+                list_item
+                  text "tags"
+                list_item
+                  unordered_list
+                    list_item
+                      text "AI Agent评测"
+                    list_item
+                      text "SWE-bench"
+                    list_item
+                      text "可复现性"
+                    list_item
+                      text "实验记录"
+                    list_item
+                      text "官方文档"
+                list_item
+                  text "title"
+                list_item
+                  text "SWE-bench experiments：排行榜提交记录与实验工件定位"
+          container
+            button [ref=23]
+              text "第 2 次记录 · 语义审查 · 待审查"
+            container
+              paragraph
+                text "记录时间："
+                text "2026-11-30T08:12:49.044826+00:00"
+              heading
+                text "审查原因与详情"
+              unordered_list
+                list_item
+                  text "stage"
+                list_item
+                  text "semantic"
+                list_item
+                  text "status"
+                list_item
+                  text "pending"
+              button [ref=24]
+                text "待确认草稿 · 点击查看正文与摘录"
+              unordered_list
+                list_item
+                  text "decision"
+                list_item
+                  text "include"
+                list_item
+                  text "evidence"
+                list_item
+                  unordered_list
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e1"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p012"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "This repository contains records of submissions to the SWE-bench leaderboard."
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e2"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p022"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ │ ├── metadata.yaml the entry: who ran what, and where the artifacts live"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e2b"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p023"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ │ ├── README.md description of the system"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e2c"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p025"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ │ └── results/ resolved instance ids + breakdowns"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e3"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p030"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "This repository holds entries, not artifacts. Predictions, execution logs and"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e3b"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p031"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "reasoning traces live in the submitter's own public repository, named by"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e3c"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p032"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "metadata.yaml's assets block. That keeps this repo small enough to clone and puts"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p015"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "├── evaluation/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4b"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p016"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ ├── lite/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4c"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p017"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ ├── verified/ (includes the mini-SWE-agent "bash-only" runs)"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4d"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p018"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ ├── multimodal/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4e"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p019"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ ├── multilingual/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4f"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p020"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ └── test/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e5"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p027"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "└── validation/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e5b"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p028"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "├── dev"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e5c"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p029"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "└── test"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e6"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p030"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "This repository holds entries, not artifacts."
+                list_item
+                  text "key_points"
+                list_item
+                  unordered_list
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e4"
+                        list_item
+                          text "text"
+                        list_item
+                          text "仓库的 evaluation 目录列出 lite、verified、multimodal、multilingual 和 test 等评测分区。"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e5"
+                        list_item
+                          text "text"
+                        list_item
+                          text "仓库还包含 validation 下的 dev 与 test 目录。"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e6"
+                        list_item
+                          text "text"
+                        list_item
+                          text "页面称该仓库保存的是条目而非实验工件。"
+                list_item
+                  text "limitations"
+                list_item
+                  unordered_list
+                    list_item
+                      text "来源页面明确提示：其中陈述尚未被独立核验。"
+                    list_item
+                      text "HTML 提取可能遗漏页面布局、交互式或隐藏内容。"
+                    list_item
+                      text "本次上下文已截断；仅依据所提取的段落整理，未声称阅读未提供的内容。"
+                    list_item
+                      text "Partial reading: source context was truncated to the model context budget."
+                    list_item
+                      text "Source statements have not been independently verified."
+                    list_item
+                      text "HTML extraction can omit layout, interactive or hidden content."
+                list_item
+                  text "reason"
+                list_item
+                  text "该官方仓库说明了提交记录、元数据、系统说明、结果目录，以及预测和执行日志等工件的存放方式，可支持复现性审查。"
+                list_item
+                  text "summary"
+                list_item
+                  unordered_list
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e1"
+                        list_item
+                          text "text"
+                        list_item
+                          text "该仓库保存 SWE-bench 排行榜的提交记录。"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e2"
+                        list_item
+                          text "text"
+                        list_item
+                          text "每个评测条目包含说明运行者、运行内容及工件位置的 metadata.yaml、系统说明 README.md，以及已解决实例 ID 和分项结果的 results 目录。"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e3"
+                        list_item
+                          text "text"
+                        list_item
+                          text "预测、执行日志和推理轨迹存放在提交者自己的公开仓库中，并由 metadata.yaml 的 assets 字段指向。"
+                list_item
+                  text "tags"
+                list_item
+                  unordered_list
+                    list_item
+                      text "AI Agent评测"
+                    list_item
+                      text "SWE-bench"
+                    list_item
+                      text "可复现性"
+                    list_item
+                      text "实验记录"
+                    list_item
+                      text "官方文档"
+                list_item
+                  text "title"
+                list_item
+                  text "SWE-bench experiments：排行榜提交记录与实验工件定位"
+          container
+            button [ref=25]
+              text "第 3 次记录 · 语义审查 · 未通过"
+            container
+              paragraph
+                text "记录时间："
+                text "2026-11-30T08:13:18.106410+00:00"
+              heading
+                text "审查原因与详情"
+              unordered_list
+                list_item
+                  text "claims"
+                list_item
+                  unordered_list
+                    list_item
+                      unordered_list
+                        list_item
+                          text "claim_id"
+                        list_item
+                          text "summary:0"
+                        list_item
+                          text "reason"
+                        list_item
+                          text "引文明确写道：“This repository contains records of submissions to the SWE-bench leaderboard.”，直接支持该仓库保存 SWE-bench 排行榜提交记录。"
+                        list_item
+                          text "verdict"
+                        list_item
+                          text "supported"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "claim_id"
+                        list_item
+                          text "summary:1"
+                        list_item
+                          text "reason"
+                        list_item
+                          text "引文仅说明 metadata.yaml 记录运行者、运行内容及工件位置；未支持每个评测条目都包含 README.md，也未支持 results 目录及其包含已解决实例 ID 和分项结果。"
+                        list_item
+                          text "verdict"
+                        list_item
+                          text "partial"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "claim_id"
+                        list_item
+                          text "summary:2"
+                        list_item
+                          text "reason"
+                        list_item
+                          text "引文支持该仓库保存条目而非工件，并提到预测和执行日志；但引文被截断，未支持这些内容存放在提交者自己的公开仓库、推理轨迹，或由 metadata.yaml 的 assets 字段指向。"
+                        list_item
+                          text "verdict"
+                        list_item
+                          text "partial"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "claim_id"
+                        list_item
+                          text "key_points:0"
+                        list_item
+                          text "reason"
+                        list_item
+                          text "引文仅列出“evaluation/”，没有列出 lite、verified、multimodal、multilingual 或 test 等评测分区。"
+                        list_item
+                          text "verdict"
+                        list_item
+                          text "unsupported"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "claim_id"
+                        list_item
+                          text "key_points:1"
+                        list_item
+                          text "reason"
+                        list_item
+                          text "引文仅列出“validation/”，没有支持其下包含 dev 与 test 目录。"
+                        list_item
+                          text "verdict"
+                        list_item
+                          text "unsupported"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "claim_id"
+                        list_item
+                          text "key_points:2"
+                        list_item
+                          text "reason"
+                        list_item
+                          text "引文直接写道：“This repository holds entries, not artifacts.”，完整支持该表述。"
+                        list_item
+                          text "verdict"
+                        list_item
+                          text "supported"
+                list_item
+                  text "human_reviewed"
+                list_item
+                  text "False"
+                list_item
+                  text "limitations_consistent"
+                list_item
+                  text "True"
+                list_item
+                  text "limitations_reason"
+                list_item
+                  text "所列限制说明来源未独立核验、HTML 提取可能遗漏内容且上下文被截断；这些说明与仅基于所提供引文进行审查一致，未声称遗漏内容已被纳入相关主张。"
+                list_item
+                  text "model"
+                list_item
+                  text "gpt-5.6-terra"
+                list_item
+                  text "passed"
+                list_item
+                  text "False"
+                list_item
+                  text "review_type"
+                list_item
+                  text "automated_model_review"
+                list_item
+                  text "stage"
+                list_item
+                  text "semantic"
+                list_item
+                  text "status"
+                list_item
+                  text "failed"
+              button [ref=26]
+                text "待确认草稿 · 点击查看正文与摘录"
+              unordered_list
+                list_item
+                  text "decision"
+                list_item
+                  text "include"
+                list_item
+                  text "evidence"
+                list_item
+                  unordered_list
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e1"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p012"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "This repository contains records of submissions to the SWE-bench leaderboard."
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e2"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p022"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ │ ├── metadata.yaml the entry: who ran what, and where the artifacts live"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e2b"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p023"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ │ ├── README.md description of the system"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e2c"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p025"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ │ └── results/ resolved instance ids + breakdowns"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e3"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p030"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "This repository holds entries, not artifacts. Predictions, execution logs and"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e3b"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p031"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "reasoning traces live in the submitter's own public repository, named by"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e3c"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p032"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "metadata.yaml's assets block. That keeps this repo small enough to clone and puts"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p015"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "├── evaluation/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4b"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p016"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ ├── lite/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4c"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p017"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ ├── verified/ (includes the mini-SWE-agent "bash-only" runs)"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4d"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p018"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ ├── multimodal/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4e"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p019"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ ├── multilingual/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e4f"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p020"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "│ └── test/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e5"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p027"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "└── validation/"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e5b"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p028"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "├── dev"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e5c"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p029"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "└── test"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "id"
+                        list_item
+                          text "e6"
+                        list_item
+                          text "paragraph_id"
+                        list_item
+                          text "p030"
+                        list_item
+                          text "quote"
+                        list_item
+                          text "This repository holds entries, not artifacts."
+                list_item
+                  text "key_points"
+                list_item
+                  unordered_list
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e4"
+                        list_item
+                          text "text"
+                        list_item
+                          text "仓库的 evaluation 目录列出 lite、verified、multimodal、multilingual 和 test 等评测分区。"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e5"
+                        list_item
+                          text "text"
+                        list_item
+                          text "仓库还包含 validation 下的 dev 与 test 目录。"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e6"
+                        list_item
+                          text "text"
+                        list_item
+                          text "页面称该仓库保存的是条目而非实验工件。"
+                list_item
+                  text "limitations"
+                list_item
+                  unordered_list
+                    list_item
+                      text "来源页面明确提示：其中陈述尚未被独立核验。"
+                    list_item
+                      text "HTML 提取可能遗漏页面布局、交互式或隐藏内容。"
+                    list_item
+                      text "本次上下文已截断；仅依据所提取的段落整理，未声称阅读未提供的内容。"
+                    list_item
+                      text "Partial reading: source context was truncated to the model context budget."
+                    list_item
+                      text "Source statements have not been independently verified."
+                    list_item
+                      text "HTML extraction can omit layout, interactive or hidden content."
+                list_item
+                  text "reason"
+                list_item
+                  text "该官方仓库说明了提交记录、元数据、系统说明、结果目录，以及预测和执行日志等工件的存放方式，可支持复现性审查。"
+                list_item
+                  text "summary"
+                list_item
+                  unordered_list
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e1"
+                        list_item
+                          text "text"
+                        list_item
+                          text "该仓库保存 SWE-bench 排行榜的提交记录。"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e2"
+                        list_item
+                          text "text"
+                        list_item
+                          text "每个评测条目包含说明运行者、运行内容及工件位置的 metadata.yaml、系统说明 README.md，以及已解决实例 ID 和分项结果的 results 目录。"
+                    list_item
+                      unordered_list
+                        list_item
+                          text "evidence_ids"
+                        list_item
+                          unordered_list
+                            list_item
+                              text "e3"
+                        list_item
+                          text "text"
+                        list_item
+                          text "预测、执行日志和推理轨迹存放在提交者自己的公开仓库中，并由 metadata.yaml 的 assets 字段指向。"
+                list_item
+                  text "tags"
+                list_item
+                  unordered_list
+                    list_item
+                      text "AI Agent评测"
+                    list_item
+                      text "SWE-bench"
+                    list_item
+                      text "可复现性"
+                    list_item
+                      text "实验记录"
+                    list_item
+                      text "官方文档"
+                list_item
+                  text "title"
+                list_item
+                  text "SWE-bench experiments：排行榜提交记录与实验工件定位"
+    container
+      heading
+        text "执行事件"
+      ordered_list [ref=27]
+        list_item
+          text "1 · 2026-11-30T08:12:48.975763+00:00 · run_started {"mode":"live"}"
+        list_item
+          text "2 · 2026-11-30T08:12:48.984395+00:00 · call_started {"call_id":"model_calls-1","tool":"model_calls"}"
+        list_item
+          text "3 · 2026-11-30T08:12:48.986498+00:00 · call_finished {"call_id":"model_calls-1","duration_seconds":0.0014409590512514114,"succeeded":true,"tool":"model_calls"}"
+        list_item
+          text "4 · 2026-11-30T08:12:48.989432+00:00 · query_planned {"query":"archived-note replay"}"
+        list_item
+          text "5 · 2026-11-30T08:12:48.993970+00:00 · call_started {"call_id":"search_calls-1","tool":"search_calls"}"
+        list_item
+          text "6 · 2026-11-30T08:12:48.995919+00:00 · call_finished {"call_id":"search_calls-1","duration_seconds":0.00135404197499156,"succeeded":true,"tool":"search_calls"}"
+        list_item
+          text "7 · 2026-11-30T08:12:48.998046+00:00 · search_finished {"accepted":1,"returned":1}"
+        list_item
+          text "8 · 2026-11-30T08:12:49.009164+00:00 · call_started {"call_id":"model_calls-2","tool":"model_calls"}"
+        list_item
+          text "9 · 2026-11-30T08:12:49.011715+00:00 · call_finished {"call_id":"model_calls-2","duration_seconds":0.0017297079320997,"succeeded":true,"tool":"model_calls"}"
+        list_item
+          text "10 · 2026-11-30T08:12:49.015955+00:00 · read_started {"candidate_id":"064b07dc-efb6-40aa-93f2-a4d3a0fad0e5"}"
+        list_item
+          text "11 · 2026-11-30T08:12:49.020079+00:00 · call_started {"call_id":"read_calls-1","tool":"read_calls"}"
+        list_item
+          text "12 · 2026-11-30T08:12:49.022706+00:00 · call_finished {"call_id":"read_calls-1","duration_seconds":0.0019208340672776103,"succeeded":true,"tool":"read_calls"}"
+        list_item
+          text "13 · 2026-11-30T08:12:49.025727+00:00 · read_finished {"candidate_id":"064b07dc-efb6-40aa-93f2-a4d3a0fad0e5"}"
+        list_item
+          text "14 · 2026-11-30T08:12:49.037165+00:00 · call_started {"call_id":"model_calls-3","tool":"model_calls"}"
+        list_item
+          text "15 · 2026-11-30T08:12:49.039610+00:00 · call_finished {"call_id":"model_calls-3","duration_seconds":0.001705499948002398,"succeeded":true,"tool":"model_calls"}"
+        list_item
+          text "16 · 2026-11-30T08:12:49.045882+00:00 · note_review_started {"candidate_id":"064b07dc-efb6-40aa-93f2-a4d3a0fad0e5"}"
+        list_item
+          text "17 · 2026-11-30T08:12:49.050445+00:00 · call_started {"call_id":"model_calls-4","tool":"model_calls"}"
+        list_item
+          text "18 · 2026-11-30T08:13:18.103879+00:00 · call_finished {"call_id":"model_calls-4","duration_seconds":29.052547541097738,"succeeded":true,"tool":"model_calls"}"
+        list_item
+          text "19 · 2026-11-30T08:13:18.107935+00:00 · note_review_finished {"candidate_id":"064b07dc-efb6-40aa-93f2-a4d3a0fad0e5","passed":false,"stage":"semantic"}"
+        list_item
+          text "20 · 2026-11-30T08:13:18.124958+00:00 · call_started {"call_id":"model_calls-5","tool":"model_calls"}"
+        list_item
+          text "21 · 2026-11-30T08:13:18.128370+00:00 · call_finished {"call_id":"model_calls-5","duration_seconds":0.00235837500076741,"succeeded":true,"tool":"model_calls"}"
+        list_item
+          text "22 · 2026-11-30T08:13:18.134990+00:00 · run_finished {"status":"completed_with_warnings"}"
+    container
+      heading
+        text "本次阅读简报"
+        text "（完整）"
+      anchor [ref=28, loc=href:/api/runs/c96657ca-0383-473a-91d2-f5cd0be36aea/brief?download=true, url=http://127.0.0.1:8766/api/runs/c96657ca-0383-473a-91d2-f5cd0be36aea/brief?download=true]
+        text "下载 Markdown"
+      text "# 本次阅读简报 Mode: live Status: completed_with_warnings Stop reason: Replay case completed new: 0, updated: 0, duplicate: 0, excluded: 0, failed: 0, needs_review: 1, pending: 0 本次未发现新增或更新 - needs_review: SWE-bench experiments：排行榜提交记录与实验工件定位 — https://github.com/SWE-bench/experiments/tree/main: Semantic support review did not pass"
+      anchor [ref=29, loc=href:/api/runs/c96657ca-0383-473a-91d2-f5cd0be36aea/results, url=http://127.0.0.1:8766/api/runs/c96657ca-0383-473a-91d2-f5cd0be36aea/results]
+        text "查看机器可读结果"
+  text "本地资料库 · 手动增量更新 · 来源摘录不等于独立事实核验"

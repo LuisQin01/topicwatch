@@ -1,0 +1,8 @@
+#p1-workspace input[type="checkbox"]{width:auto;margin-right:8px;accent-color:var(--accent)}
+#p1-workspace .columns>*{min-width:0}
+#p1-workspace pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:360px;overflow:auto}
+#p1-workspace .search .actions input{flex:1;min-width:180px}
+#p1-workspace form button{margin-top:14px}
+#p1-workspace li{margin-bottom:12px;overflow-wrap:anywhere}
+#p1-workspace li button{padding:4px 10px;font-size:14px}
+#p1-workspace h3{margin-top:24px}

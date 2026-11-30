@@ -1,0 +1,38 @@
+{% extends 'base.html' %}{% block content %}
+<link rel="stylesheet" href="/static/p1.css">
+<div id="p1-workspace" data-topic-id="{{ topic.id }}">
+<a href="/topics/{{ topic.id }}">← 返回主题</a>
+<h1>{{ topic.title }} · 资料管理</h1>
+<p>设置更新计划、导入已有材料、检索正文并整理相似资料。每次运行仍保留原预算、来源和审查历史。</p>
+<div class="columns">
+<section class="panel"><h2>定时更新</h2>
+<p class="muted">仅在本地服务运行时执行。服务关闭期间不会运行；重启后错过的周期最多补一次。提醒只显示在应用内。</p>
+<form id="p1-schedule"><label><input name="enabled" type="checkbox"> 启用定时更新</label>
+<label for="schedule-interval">间隔（分钟，至少15分钟）</label><input id="schedule-interval" name="interval_minutes" type="number" min="15" max="525600" value="1440" required>
+<label for="schedule-next">下次执行时间（本地时间，可留空）</label><input id="schedule-next" name="next_run_at" type="datetime-local">
+<label><input name="check_links" type="checkbox"> 每次同时检查已归档来源的链接</label>
+<button type="submit">保存计划</button><p class="form-error" role="alert"></p></form><p id="schedule-state" class="meta"></p>
+<h3>到期提醒</h3><form id="p1-reminder"><label for="reminder-title">提醒内容</label><input id="reminder-title" name="title" maxlength="200" required>
+<label for="reminder-due">到期时间（本地时间）</label><input id="reminder-due" name="due_at" type="datetime-local" required><button type="submit">添加提醒</button><p class="form-error" role="alert"></p></form>
+<ul id="reminder-list"></ul></section>
+<section class="panel"><h2>搜索来源</h2>
+<p class="muted">配置仅影响之后的新运行。搜索结果仍须读取正文并接受笔记审查。RSS 每次轮换读取一个订阅源，由模型筛选相关内容。fixture 模式不访问外部来源。</p>
+<form id="p1-sources"><label for="source-provider">来源</label><select id="source-provider" name="provider"><option value="tavily">Tavily · 综合网页</option><option value="arxiv">arXiv · 论文</option><option value="crossref">Crossref · 文献元数据</option><option value="rss">RSS / Atom · 订阅源</option></select>
+<label for="source-feeds">RSS / Atom 地址（每行一个）</label><textarea id="source-feeds" name="feed_urls" rows="3" placeholder="https://example.org/feed.xml"></textarea>
+<button type="submit">保存来源</button><p class="form-error" role="alert"></p></form>
+<h2>导入资料</h2><p class="muted">上传阅读清单、Markdown 或文本型 PDF。先查看解析结果，再启动筛选与归档；原文件不会替代已存草稿。PDF不超过10 MiB、40页。</p>
+<form id="p1-import"><label for="import-kind">材料类型</label><select id="import-kind" name="kind"><option value="markdown">Markdown 笔记</option><option value="pdf">PDF 文档</option><option value="reading_list">阅读清单（JSON / 文本 / Markdown链接）</option></select>
+<label for="import-file">选择文件</label><input id="import-file" name="file" type="file" accept=".md,.markdown,.txt,.json,.pdf" required><button type="submit">解析并预览</button><p class="form-error" role="alert"></p></form>
+<div id="import-preview" hidden><h3>导入预览</h3><pre id="import-detail"></pre><button id="import-submit" type="button">按当前模式处理并归档</button></div>
+<h3>近期导入</h3><ul id="import-list"></ul></section>
+</div>
+<section class="panel"><h2>正文全文检索</h2><form id="p1-search" class="search"><label for="fulltext-query">在当前正文、标题和笔记中搜索</label><div class="actions"><input id="fulltext-query" name="query" type="search" maxlength="500" required><button type="submit">搜索全文</button></div><p class="form-error" role="alert"></p></form><div id="fulltext-results"></div></section>
+<div class="columns">
+<section class="panel"><h2>相似资料与语义分组</h2><p class="muted">近似重复比较正文相似度；语义分组使用模型判断。两者都保留原件，分组可清除；相似不代表事实相同。</p><div class="actions"><button id="near-duplicates" type="button">检查近似重复</button><button id="cluster-start" type="button">用模型生成分组</button><button id="cluster-clear" class="secondary" type="button">清除分组</button></div><p class="muted">每次语义分组最多20份资料、一次模型请求；更多资料会明确标记未覆盖。资料版本变化后旧分组会标记过期。</p><div id="similarity-results"></div><div id="cluster-results"></div></section>
+<section class="panel"><h2>来源状态与质量标签</h2><p class="muted">链接可访问不代表内容真实。来源自述、程序观察与用户标注分别保存；更换正文版本后旧标注会提示过期。</p><button id="check-links" type="button">检查来源链接</button><p class="muted">每次最多10份资料、20次请求、60秒；优先检查最久未检查的资料。</p><pre id="link-results"></pre>
+<form id="p1-quality"><label for="quality-document">选择资料</label><select id="quality-document" name="document_id"><option value="">请选择</option>{% for doc in documents %}<option value="{{ doc.id }}">{{ doc.title }}</option>{% endfor %}</select>
+<label for="quality-label">用户质量标注</label><select id="quality-label" name="label"><option value="">清除用户标签</option><option value="primary_source">一手来源</option><option value="peer_reviewed">经过同行评审</option><option value="official_documentation">官方文档</option><option value="needs_verification">需要核验</option><option value="outdated">内容已过时</option></select>
+<label for="quality-note">标注依据</label><textarea id="quality-note" name="note" maxlength="1000" rows="2"></textarea><button type="submit">保存用户标注</button><p class="form-error" role="alert"></p></form><pre id="quality-detail"></pre></section>
+</div></div>
+<script src="/static/p1.js" defer></script>
+{% endblock %}

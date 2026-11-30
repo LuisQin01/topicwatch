@@ -1,0 +1,77 @@
+[
+  {
+    "provider": "arxiv",
+    "config": {
+      "provider": "arxiv"
+    },
+    "query": "robot learning",
+    "limit": 2,
+    "automatic_retries": 0,
+    "provenance": "real_public_api",
+    "status": "success",
+    "result_count": 2,
+    "results": [
+      {
+        "url": "https://arxiv.org/abs/1711.10137v2",
+        "title": "One-Shot Reinforcement Learning for Robot Navigation with Interactive Replay",
+        "snippet": "Recently, model-free reinforcement learning algorithms have been shown to solve challenging problems by learning from extensive interaction with the environment. A significant issue with transferring this success to the robotics domain is that interaction with the real world is costly, but training on limited experience is prone to overfitting. We present a method for learning to navigate, to a fixed goal and in a known environment, on a mobile robot. The robot leverages an interactive world model built from a single traversal of the environment, a pre-trained visual feature encoder, and stochastic environmental augmentation, to demonstrate successful zero-shot transfer under real-world environmental variations without fine-tuning."
+      },
+      {
+        "url": "https://arxiv.org/abs/1907.03423v7",
+        "title": "On-Policy Robot Imitation Learning from a Converging Supervisor",
+        "snippet": "Existing on-policy imitation learning algorithms, such as DAgger, assume access to a fixed supervisor. However, there are many settings where the supervisor may evolve during policy learning, such as a human performing a novel task or an improving algorithmic controller. We formalize imitation learning from a \"converging supervisor\" and provide sublinear static and dynamic regret guarantees against the best policy in hindsight with labels from the converged supervisor, even when labels during learning are only from intermediate supervisors. We then show that this framework is closely connected to a class of reinforcement learning (RL) algorithms known as dual policy iteration (DPI), which alternate between training a reactive learner with imitation learning and a model-based supervisor with data from the learner. Experiments suggest that when this framework is applied with the state-of-the-art deep model-based RL algorithm PETS as an improving supervisor, it outperforms deep RL baselines on continuous control tasks and provides up to an 80-fold speedup in policy evaluation."
+      }
+    ]
+  },
+  {
+    "provider": "crossref",
+    "config": {
+      "provider": "crossref"
+    },
+    "query": "robot learning",
+    "limit": 2,
+    "automatic_retries": 0,
+    "provenance": "real_public_api",
+    "status": "success",
+    "result_count": 2,
+    "results": [
+      {
+        "url": "https://doi.org/10.5772/10247",
+        "title": "Robot Learning Using Learning Classifier Systems Approach",
+        "snippet": ""
+      },
+      {
+        "url": "https://doi.org/10.5772/8143",
+        "title": "Robot-Aided Learning and r-Learning Services",
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "provider": "rss",
+    "config": {
+      "provider": "rss",
+      "feed_urls": [
+        "https://rss.arxiv.org/rss/cs.AI"
+      ]
+    },
+    "query": "robot learning",
+    "limit": 2,
+    "automatic_retries": 0,
+    "provenance": "real_public_api",
+    "status": "success",
+    "result_count": 2,
+    "results": [
+      {
+        "url": "https://arxiv.org/abs/2611.35062",
+        "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+        "snippet": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course."
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.35069",
+        "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+        "snippet": "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period in which the code no longer compiled on current hardware, we revived it and extended it with a new family of finite-domain potential heuristics. The extension is deliberately non-invasive: the original atomic sidecar format and its default behavior are preserved, while a versioned sidecar carries conjunctions of state-bit literals and two integer weights per feature. Offline, a mixed-integer linear program selects unary and pairwise features and their weights; online, the GPU evaluates the resulting potential in the existing A* loop. On the 1,827 tasks of a recent GPU-planning benchmark suite, the revived planner with unary potentials solves 668 tasks in five minutes, more than the published results of a GPU-accelerated h2 planner in thirty (obtained on different hardware); a portfolio that runs it for five minutes and then hands over to Fast Downward with LM-cut solves 1,003 tasks within thirty minutes, against 968 for LM-cut alone."
+      }
+    ]
+  }
+]

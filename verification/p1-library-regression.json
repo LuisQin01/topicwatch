@@ -1,0 +1,12 @@
+{
+  "command": "env -u PYTHONPATH uv run pytest -q --tb=short --basetemp /Users/luis/.hermes/cache/scratch/p1-library-regression-final",
+  "session_id": "proc_252ac2edad87",
+  "exit_code": 0,
+  "result": "719 passed, 2 warnings in 91.03s (0:01:31)",
+  "warnings": [
+    "StarletteDeprecationWarning: Using httpx with starlette.testclient is deprecated; install httpx2 instead.",
+    "DependencyWarning: SOCKS support in urllib3 requires optional PySocks."
+  ],
+  "scope_note": "Full-suite process collected before the final whitespace-normalization regression was added. The final module and all 24 dedicated library tests were subsequently verified successfully; see p1-library-verification.json.",
+  "earlier_attempts": "Two foreground full-suite runs exceeded the 60-second tool timeout. The first showed two failure markers without a traceback before interruption; these did not reproduce in the complete background run."
+}

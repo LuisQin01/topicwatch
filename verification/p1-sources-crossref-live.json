@@ -1,0 +1,29 @@
+{
+  "provider": "crossref",
+  "timestamp": "2026-11-30T10:35:11.599694+00:00",
+  "query": "robot learning",
+  "limit": 3,
+  "proxy_configured": false,
+  "mode": "real_public_api",
+  "automatic_retries": 0,
+  "status": "success",
+  "result_count": 3,
+  "results": [
+    {
+      "url": "https://doi.org/10.5772/10247",
+      "title": "Robot Learning Using Learning Classifier Systems Approach",
+      "snippet": ""
+    },
+    {
+      "url": "https://doi.org/10.5772/8143",
+      "title": "Robot-Aided Learning and r-Learning Services",
+      "snippet": ""
+    },
+    {
+      "url": "https://doi.org/10.55092/rl20240001",
+      "title": "Learning enabled intelligent robot new era",
+      "snippet": ""
+    }
+  ],
+  "elapsed_seconds": 2.806
+}

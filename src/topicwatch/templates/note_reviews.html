@@ -1,0 +1,41 @@
+{% macro review_value(value) %}
+  {% if value is mapping %}
+    <dl>{% for key, child in value.items() %}<dt>{{ key }}</dt><dd>{{ review_value(child) }}</dd>{% endfor %}</dl>
+  {% elif value is sequence and value is not string %}
+    <ul>{% for child in value %}<li>{{ review_value(child) }}</li>{% else %}<li>无</li>{% endfor %}</ul>
+  {% elif value is none %}无
+  {% else %}{{ value }}{% endif %}
+{% endmacro %}
+{% set results = request.app.state.store.get_results(run.id) %}
+{% set stages = {'queued': '等待审查', 'structural': '结构审查', 'semantic': '语义审查', 'unavailable': '审查不可用'} %}
+{% set statuses = {'pending': '待审查', 'passed': '通过', 'failed': '未通过'} %}
+<section class="panel" id="note-reviews">
+  <div class="heading"><h2>笔记审查记录</h2><a href="/runs/{{ run.id }}#note-reviews">刷新审查记录</a></div>
+  <p class="muted">显示本次页面加载时保存的草稿与审查原因。运行中可刷新查看最新记录；待确认草稿尚未入库，查看记录不会确认或入库。</p>
+  {% set shown = namespace(count=0) %}
+  {% for item in results.get('items', []) + results.get('pending', []) %}
+    {% if item.get('note_reviews') %}
+      {% set shown.count = shown.count + 1 %}
+      <details>
+        <summary>{{ item.title or item.url }} · {{ (item.outcome or 'pending')|metric_label }} · {{ item.note_reviews|length }} 条审查记录</summary>
+        <p>候选编号：{{ item.candidate_id or item.id }}</p>
+        <p>来源：{{ item.url }}</p>
+        {% if item.reason %}<p>处理原因：{{ item.reason }}</p>{% endif %}
+        {% for entry in item.note_reviews %}
+          <details>
+            <summary>第 {{ loop.index }} 次记录 · {{ stages.get(entry.review.stage, entry.review.stage) }} · {{ statuses.get(entry.review.status, entry.review.status) }}</summary>
+            <p>记录时间：<time>{{ entry.created_at }}</time></p>
+            <h3>审查原因与详情</h3>
+            {{ review_value(entry.review) }}
+            <details>
+              <summary>{{ '待确认草稿' if not item.outcome or item.outcome == 'needs_review' else '笔记草稿（历史记录）' }} · 点击查看正文与摘录</summary>
+              {% if entry.draft is none %}<p>本次记录未生成草稿；此前草稿保留在历史记录中。</p>
+              {% else %}{{ review_value(entry.draft) }}{% endif %}
+            </details>
+          </details>
+        {% endfor %}
+      </details>
+    {% endif %}
+  {% endfor %}
+  {% if not shown.count %}<p>暂无笔记审查记录。</p>{% endif %}
+</section>

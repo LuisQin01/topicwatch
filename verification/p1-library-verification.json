@@ -1,0 +1,45 @@
+{
+  "checks": [
+    {
+      "command": [
+        "env",
+        "-u",
+        "PYTHONPATH",
+        "uv",
+        "run",
+        "pytest",
+        "tests/test_p1_library_tools.py",
+        "-q",
+        "--basetemp",
+        "/Users/luis/.hermes/cache/scratch/p1-library-tests"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 4.374,
+      "stdout": "........................                                                 [100%]\n=============================== warnings summary ===============================\ntests/test_p1_library_tools.py::test_search_current_body_notes_title_pagination_and_topic_isolation\n  /Users/luis/Code/topicwatch/.venv/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n24 passed, 1 warning in 3.83s\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "env",
+        "-u",
+        "PYTHONPATH",
+        "uv",
+        "run",
+        "ruff",
+        "check",
+        "src/topicwatch/library_tools.py",
+        "tests/test_p1_library_tools.py"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.11,
+      "stdout": "All checks passed!\n",
+      "stderr": ""
+    }
+  ],
+  "live_artifact": "verification/p1-library-live.json",
+  "synthetic_input_live_model_groups_match_expected_pairs": true,
+  "live_input_document_count": 5,
+  "live_group_count": 2,
+  "live_ungrouped_count": 1,
+  "limitation": "Small synthetic-input live-inference probe; not an accuracy estimate."
+}

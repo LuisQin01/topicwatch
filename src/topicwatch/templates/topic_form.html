@@ -1,0 +1,7 @@
+<form id="topic-form" data-topic-id="{{ topic.id if topic else '' }}">
+<label for="title">主题名称</label><input id="title" name="title" required minlength="1" maxlength="100" value="{{ topic.title if topic else '' }}" placeholder="例如：AI Agent 评测方法">
+<label for="description">希望搜集什么资料？</label><textarea id="description" name="description" required minlength="10" maxlength="2000" rows="4" placeholder="说明关注的问题、资料类型和筛选条件，至少 10 字">{{ topic.description if topic else '' }}</textarea>
+<div class="form-row"><div><label for="language_preference">语言偏好</label><select id="language_preference" name="language_preference">{% for value, label in [('any','不限'),('zh','优先中文'),('en','优先英文')] %}<option value="{{ value }}" {% if topic and topic.language_preference == value %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></div><div><label for="max_new_items">每次最多新增</label><input id="max_new_items" name="max_new_items" type="number" min="1" max="10" required value="{{ topic.max_new_items if topic else 5 }}"></div></div>
+<label for="allowed_domains">限定来源域名（可选）</label><input id="allowed_domains" name="allowed_domains" value="{{ topic.allowed_domains|join(', ') if topic else '' }}" placeholder="example.org, docs.example.org" aria-describedby="domain-help"><small id="domain-help">用逗号分隔，只填域名；精确匹配，不自动包含子域名。留空不限来源。</small>
+<button type="submit">{{ '保存修改' if topic else '创建主题' }}</button><p class="form-error" role="alert"></p>
+</form>

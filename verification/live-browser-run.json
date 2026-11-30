@@ -1,0 +1,58 @@
+{
+  "mode": "live",
+  "synthetic": false,
+  "run_id": "e2da8062-3bcd-48d0-b7ca-1c5b9a78f35d",
+  "topic_id": "9bf1ee35-0286-4149-bfd8-98aa93e13808",
+  "status": "completed_with_warnings",
+  "counters": {
+    "new": 1,
+    "updated": 0,
+    "duplicate": 0,
+    "excluded": 0,
+    "failed": 1,
+    "needs_review": 0,
+    "pending": 18
+  },
+  "budget": {
+    "cost": null,
+    "elapsed_seconds": 80.97318904101849,
+    "limits": {
+      "max_candidates": 20,
+      "max_model_calls": 30,
+      "max_no_progress": 3,
+      "max_read_calls": 12,
+      "max_search_calls": 5,
+      "max_seconds": 600
+    },
+    "model_calls": 6,
+    "no_progress": 0,
+    "read_calls": 2,
+    "search_calls": 2,
+    "tokens": null
+  },
+  "library_count": 3,
+  "documents": [
+    {
+      "id": "efc9f802-8620-434d-967f-cc3f0560ba5d",
+      "url": "https://openai.com/index/introducing-swe-bench-verified/",
+      "title": "OpenAI：SWE-bench Verified 的评测机制、人工质检与局限",
+      "evidence_count": 8
+    },
+    {
+      "id": "efbba6cf-d143-4c15-bc08-98d72dae58d8",
+      "url": "https://arxiv.org/html/2310.06770v3",
+      "title": "SWE-bench：基于真实 GitHub 问题的软件工程 Agent 评测",
+      "evidence_count": 8
+    },
+    {
+      "id": "463946ef-2bc2-48c9-8ec2-6fbe40d3a485",
+      "url": "https://arxiv.org/html/2308.03688v3",
+      "title": "AgentBench：跨八类交互环境评测 LLM Agent",
+      "evidence_count": 5
+    }
+  ],
+  "browser_started": true,
+  "exact_duplicate_observed": false,
+  "semantic_quality": "pending_independent_review",
+  "model_stop_reason_is_unverified": true
+}

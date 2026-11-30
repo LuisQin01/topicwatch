@@ -1,0 +1,164 @@
+{
+  "provenance": "local_http_readback_of_browser_fixture",
+  "base_url": "http://127.0.0.1:8766",
+  "topic_id": "3b2d750d-37d0-4a2a-990a-7d3522a4895b",
+  "checks": {
+    "fixture_mode": true,
+    "all_three_import_kinds": true,
+    "imports_completed": true,
+    "imports_no_search": true,
+    "pdf_pages_preserved": true,
+    "fulltext_hit": true,
+    "schedule_paused": true,
+    "scheduled_run_archived": true,
+    "reminder_acknowledged": true,
+    "source_persisted": true
+  },
+  "passed": true,
+  "document_count": 4,
+  "pdf_pages": [
+    1,
+    2
+  ],
+  "schedule": {
+    "topic_id": "3b2d750d-37d0-4a2a-990a-7d3522a4895b",
+    "enabled": false,
+    "interval_minutes": 30,
+    "check_links": true,
+    "next_run_at": "2026-11-30T11:15:03.693138+00:00",
+    "last_run_id": "510ee263-d1a6-49cb-8011-66a8346a2618",
+    "last_error": null
+  },
+  "reminders": [
+    {
+      "id": "1b4d2ad0-8245-4da1-a8bc-9efad96317d4",
+      "topic_id": "3b2d750d-37d0-4a2a-990a-7d3522a4895b",
+      "title": "核对导入资料",
+      "due_at": "2020-01-01T00:00:00+00:00",
+      "created_at": "2026-11-30T10:43:39.730955+00:00",
+      "acknowledged_at": "2026-11-30T10:44:20.555804+00:00",
+      "acknowledged": true,
+      "due": false
+    }
+  ],
+  "runs": {
+    "reading_list": {
+      "id": "c24ef2ff-75ba-437c-9629-4fe0eda07745",
+      "status": "completed",
+      "counters": {
+        "new": 0,
+        "updated": 0,
+        "duplicate": 1,
+        "excluded": 0,
+        "failed": 0,
+        "needs_review": 0,
+        "pending": 0
+      },
+      "budget": {
+        "cost": null,
+        "elapsed_seconds": 0.11027541605290025,
+        "limits": {
+          "max_candidates": 20,
+          "max_model_calls": 30,
+          "max_no_progress": 3,
+          "max_read_calls": 12,
+          "max_search_calls": 5,
+          "max_seconds": 600
+        },
+        "model_calls": 3,
+        "no_progress": 0,
+        "read_calls": 1,
+        "search_calls": 0,
+        "tokens": null
+      }
+    },
+    "pdf": {
+      "id": "408ad682-6ca2-4685-b456-c120143a1097",
+      "status": "completed",
+      "counters": {
+        "new": 1,
+        "updated": 0,
+        "duplicate": 0,
+        "excluded": 0,
+        "failed": 0,
+        "needs_review": 0,
+        "pending": 0
+      },
+      "budget": {
+        "cost": null,
+        "elapsed_seconds": 0.09262225008569658,
+        "limits": {
+          "max_candidates": 20,
+          "max_model_calls": 30,
+          "max_no_progress": 3,
+          "max_read_calls": 12,
+          "max_search_calls": 5,
+          "max_seconds": 600
+        },
+        "model_calls": 2,
+        "no_progress": 0,
+        "read_calls": 0,
+        "search_calls": 0,
+        "tokens": null
+      }
+    },
+    "markdown": {
+      "id": "2b57630f-6324-494b-98a6-24bd794ccaf1",
+      "status": "completed",
+      "counters": {
+        "new": 1,
+        "updated": 0,
+        "duplicate": 0,
+        "excluded": 0,
+        "failed": 0,
+        "needs_review": 0,
+        "pending": 0
+      },
+      "budget": {
+        "cost": null,
+        "elapsed_seconds": 0.15594945801422,
+        "limits": {
+          "max_candidates": 20,
+          "max_model_calls": 30,
+          "max_no_progress": 3,
+          "max_read_calls": 12,
+          "max_search_calls": 5,
+          "max_seconds": 600
+        },
+        "model_calls": 2,
+        "no_progress": 0,
+        "read_calls": 0,
+        "search_calls": 0,
+        "tokens": null
+      }
+    }
+  },
+  "link_history": [
+    {
+      "checked": 0,
+      "ended_at": "2026-11-30T10:45:03.702108+00:00",
+      "id": "0959c92a-74f6-48f6-8d64-3f1af230d754",
+      "items": [],
+      "max_documents": 10,
+      "max_requests": 20,
+      "remaining": 0,
+      "requests": 0,
+      "started_at": "2026-11-30T10:45:03.701359+00:00",
+      "status": "not_run_fixture",
+      "topic_id": "3b2d750d-37d0-4a2a-990a-7d3522a4895b"
+    },
+    {
+      "checked": 0,
+      "ended_at": "2026-11-30T10:44:20.077636+00:00",
+      "id": "ebe47ba3-4944-4df3-8866-0ee0c71cd403",
+      "items": [],
+      "max_documents": 10,
+      "max_requests": 20,
+      "remaining": 0,
+      "requests": 0,
+      "started_at": "2026-11-30T10:44:20.076095+00:00",
+      "status": "not_run_fixture",
+      "topic_id": "3b2d750d-37d0-4a2a-990a-7d3522a4895b"
+    }
+  ]
+}

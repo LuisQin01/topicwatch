@@ -1,0 +1,17 @@
+{
+  "health": {
+    "status": "ok",
+    "mode": "live"
+  },
+  "workspace_http_status": 200,
+  "documents": 3,
+  "schedule": {
+    "topic_id": "9bf1ee35-0286-4149-bfd8-98aa93e13808",
+    "enabled": false,
+    "interval_minutes": 1440,
+    "check_links": false,
+    "next_run_at": null,
+    "last_run_id": null,
+    "last_error": null
+  }
+}

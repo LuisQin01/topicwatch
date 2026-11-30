@@ -1,0 +1,334 @@
+{
+  "input_provenance": "synthetic_input",
+  "inference_provenance": "live_inference",
+  "data_dir": "/Users/luis/Code/topicwatch/data/p1-identity-20261130T105225Z-7fad428b",
+  "expected_path": "/Users/luis/Code/topicwatch/data/p1-identity-20261130T105225Z-7fad428b/expected.json",
+  "expected_sha256": "cac85e6a37018126235187df1179d1c72ffa1a335a5fc0dc1f3bd63ed8f2a703",
+  "script_sha256": "181c66a4c123e1d2fcc0da4fd6357ca610604841ae130422753edfa94a98a7c2",
+  "model": "gpt-5.6-terra",
+  "acceptance_passed": true,
+  "limitation": "固定合成小样本真实推理；不证明真实网页去重准确率，不自动合并原件。",
+  "topic_id": "700c9e21-e680-439a-9587-410f203ccfe9",
+  "actual": {
+    "context_chars": 4906,
+    "created_at": "2026-11-30T10:52:25.629065+00:00",
+    "ended_at": "2026-11-30T10:52:50.579899+00:00",
+    "groups": [
+      {
+        "document_ids": [
+          "ec8f510d-058e-4038-bc8a-777e3a4ee6ca",
+          "3a768053-3ff3-420b-b635-40fcc02c226f"
+        ],
+        "evidence": [
+          {
+            "document_id": "ec8f510d-058e-4038-bc8a-777e3a4ee6ca",
+            "quote": "林甲与周乙的青鹭项目，作品编号QL-17，第一版研究报告。该作品提出三阶段交叉校准协议，使用17个传感器，在石桥机器人数据集的43条轨迹上测得漂移中位数0.37厘米。",
+            "version_id": "957dfd57-5d24-49bc-8fb1-303c1d3be20c"
+          },
+          {
+            "document_id": "3a768053-3ff3-420b-b635-40fcc02c226f",
+            "quote": "本文专门转述林甲、周乙的青鹭项目第二版，原作品编号仍为QL-17，并非独立新研究。第二版沿用17个传感器、三阶段交叉校准和石桥数据集43条轨迹，漂移中位数仍为0.37厘米；相较第一版只新增传感器故障附录。本页作者陈丙是解读编辑，不是原论文作者。",
+            "version_id": "d2b71dbf-87b6-4903-bb82-4da07e21d06e"
+          }
+        ],
+        "label": "青鹭项目 QL-17",
+        "reason": "两份文档均明确指向林甲、周乙的青鹭项目及作品编号QL-17。第一份为第一版研究报告；第二份明确说明其转述QL-17第二版、并非独立研究，且共同具备17个传感器、三阶段交叉校准、石桥数据集43条轨迹和0.37厘米漂移中位数等独有事实。第二版仅新增传感器故障附录，且页面作者陈丙为解读编辑。",
+        "relation": "same_work"
+      },
+      {
+        "document_ids": [
+          "348174b7-3417-4428-b1b4-8acee415101b",
+          "aa96b6f7-d665-440f-94c6-17d2bdd13ad3"
+        ],
+        "evidence": [
+          {
+            "document_id": "348174b7-3417-4428-b1b4-8acee415101b",
+            "quote": "张丁的独立论文SP-11研究中文问答文档检索，使用稀疏词项匹配，在问答集春雨上测试召回。本研究不使用稠密向量，论文作者与作品号独立于其他检索研究。",
+            "version_id": "66bdea4d-b439-4bd1-b544-2bef4263db9e"
+          },
+          {
+            "document_id": "aa96b6f7-d665-440f-94c6-17d2bdd13ad3",
+            "quote": "王戊的独立论文DN-82研究中文问答文档检索，使用稠密向量和近邻索引，在问答集秋水上测试延迟。这是另一项独立研究，不是SP-11的版本、转载或转述。",
+            "version_id": "ae013ac0-c490-401c-889b-e644c20ab484"
+          }
+        ],
+        "label": "中文问答文档检索",
+        "reason": "两份论文都研究中文问答文档检索，但分别是张丁的SP-11与王戊的DN-82，作者、作品编号、方法、数据集及评估目标均不同。DN-82还明确说明其不是SP-11的版本、转载或转述，因此仅构成主题相关候选关系。",
+        "relation": "related_topic"
+      }
+    ],
+    "inference_provenance": "injected_provider",
+    "job_id": "74a4b22e-a072-4938-8b27-488bbbf05d68",
+    "max_context_chars": 48000,
+    "max_documents": 20,
+    "max_model_calls": 1,
+    "method": "model-semantic-clustering-v2",
+    "model": "gpt-5.6-terra",
+    "model_calls": 1,
+    "reason": "Candidate relations only; not verified identity or permission to merge originals.",
+    "relation_status": "candidate",
+    "selected_document_ids": [
+      "ec8f510d-058e-4038-bc8a-777e3a4ee6ca",
+      "3a768053-3ff3-420b-b635-40fcc02c226f",
+      "348174b7-3417-4428-b1b4-8acee415101b",
+      "aa96b6f7-d665-440f-94c6-17d2bdd13ad3",
+      "5f80d8aa-1f21-4ae7-8774-fd087b35d90e",
+      "e43c04ba-30f3-4588-9f70-c13c1978058b",
+      "1564a1ec-3e1e-4f39-a713-f1721785a82f"
+    ],
+    "selection_method": "least-exposed-first/archive-time/id",
+    "stale": false,
+    "status": "completed",
+    "timeout_seconds": 45.0,
+    "topic_id": "700c9e21-e680-439a-9587-410f203ccfe9",
+    "total_documents": 7,
+    "truncated": false,
+    "versions": {
+      "1564a1ec-3e1e-4f39-a713-f1721785a82f": "d90b901b-0b4d-44e6-8a83-7e25d0a0f119",
+      "348174b7-3417-4428-b1b4-8acee415101b": "66bdea4d-b439-4bd1-b544-2bef4263db9e",
+      "3a768053-3ff3-420b-b635-40fcc02c226f": "d2b71dbf-87b6-4903-bb82-4da07e21d06e",
+      "5f80d8aa-1f21-4ae7-8774-fd087b35d90e": "3cd3abae-412e-4f4c-a599-9dd87fd04365",
+      "aa96b6f7-d665-440f-94c6-17d2bdd13ad3": "ae013ac0-c490-401c-889b-e644c20ab484",
+      "e43c04ba-30f3-4588-9f70-c13c1978058b": "9cc74852-cd71-4a9d-9a01-286971e46372",
+      "ec8f510d-058e-4038-bc8a-777e3a4ee6ca": "957dfd57-5d24-49bc-8fb1-303c1d3be20c"
+    }
+  },
+  "actual_groups": [
+    {
+      "relation": "same_work",
+      "members": [
+        "robot_original",
+        "robot_restatement"
+      ]
+    },
+    {
+      "relation": "related_topic",
+      "members": [
+        "retrieval_dense",
+        "retrieval_sparse"
+      ]
+    }
+  ],
+  "expected_groups": [
+    {
+      "relation": "same_work",
+      "members": [
+        "robot_original",
+        "robot_restatement"
+      ]
+    },
+    {
+      "relation": "related_topic",
+      "members": [
+        "retrieval_sparse",
+        "retrieval_dense"
+      ]
+    }
+  ],
+  "pair_evaluation": [
+    {
+      "members": [
+        "retrieval_dense",
+        "retrieval_sparse"
+      ],
+      "expected": "related_topic",
+      "actual": "related_topic",
+      "passed": true
+    },
+    {
+      "members": [
+        "retrieval_dense",
+        "robot_original"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "retrieval_dense",
+        "robot_restatement"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "retrieval_dense",
+        "same_title_ocean"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "retrieval_dense",
+        "same_title_poetry"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "retrieval_dense",
+        "unrelated"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "retrieval_sparse",
+        "robot_original"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "retrieval_sparse",
+        "robot_restatement"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "retrieval_sparse",
+        "same_title_ocean"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "retrieval_sparse",
+        "same_title_poetry"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "retrieval_sparse",
+        "unrelated"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "robot_original",
+        "robot_restatement"
+      ],
+      "expected": "same_work",
+      "actual": "same_work",
+      "passed": true
+    },
+    {
+      "members": [
+        "robot_original",
+        "same_title_ocean"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "robot_original",
+        "same_title_poetry"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "robot_original",
+        "unrelated"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "robot_restatement",
+        "same_title_ocean"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "robot_restatement",
+        "same_title_poetry"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "robot_restatement",
+        "unrelated"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "same_title_ocean",
+        "same_title_poetry"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "same_title_ocean",
+        "unrelated"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    },
+    {
+      "members": [
+        "same_title_poetry",
+        "unrelated"
+      ],
+      "expected": "ungrouped",
+      "actual": "ungrouped",
+      "passed": true
+    }
+  ],
+  "pair_count": 21,
+  "pairs_passed": 21,
+  "checks": {
+    "completed": true,
+    "live_single_request": true,
+    "budget": true,
+    "exact_groups": true,
+    "all_pairs_match": true,
+    "candidate_only": true,
+    "persistent_readback": true,
+    "documents_unchanged": true,
+    "original_files_unchanged": true
+  },
+  "model_http_attempts": 1,
+  "model_http_successes": 1
+}

@@ -1,0 +1,509 @@
+{
+  "provenance": "Preserved real-model failure; source snapshot and drafts unchanged. Tests replay recorded reviews, not live inference.",
+  "original": {
+    "decision": "include",
+    "evidence": [
+      {
+        "id": "e1",
+        "paragraph_id": "p011",
+        "quote": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR)."
+      },
+      {
+        "id": "e2",
+        "paragraph_id": "p014",
+        "quote": "The model does not see the tests. It has to produce a code change given only the original issue text and the state of the repository before the fix. It passes a problem only if all tests pass after the code change is applied."
+      },
+      {
+        "id": "e3",
+        "paragraph_id": "p021",
+        "quote": "We found that 59.4% of the 138 problems contained material issues in test design and/or problem description, rendering them extremely difficult or impossible even for the most capable model or human to solve."
+      },
+      {
+        "id": "e4",
+        "paragraph_id": "p007",
+        "quote": "SWE-bench problems are sourced from open-source repositories many model providers use for training purposes. In our analysis we found that all frontier models we tested were able to reproduce the original, human-written bug fix used as the ground-truth reference, known as the gold patch, or verbatim problem statement specifics for certain tasks, indicating that all of them have seen at least some of the problems and solutions during training."
+      },
+      {
+        "id": "e5",
+        "paragraph_id": "p012",
+        "quote": "- Tests that fail on the unmodified codebase but pass if the issue is correctly fixed"
+      },
+      {
+        "id": "e6",
+        "paragraph_id": "p013",
+        "quote": "- Regression tests that pass both before and after the fix to ensure unrelated functionality remains intact."
+      },
+      {
+        "id": "e7",
+        "paragraph_id": "p019",
+        "quote": "We created SWE-bench Verified in 2024 to address these issues. We worked with expert software engineers to review 1,699 SWE-bench problems and filter out problems that had these issues. Each problem was reviewed by three experts independently. This review process resulted in SWE-bench Verified, a curated set of 500 problems."
+      },
+      {
+        "id": "e8",
+        "paragraph_id": "p022",
+        "quote": "- 35.5% of the audited tasks have strict test cases that enforce specific implementation details, invalidating many functionally correct submissions, which we call narrow test cases."
+      },
+      {
+        "id": "e9",
+        "paragraph_id": "p023",
+        "quote": "- 18.8% of the audited tasks have tests that check for additional functionality that wasn’t specified in the problem description, which we call wide test cases."
+      },
+      {
+        "id": "e10",
+        "paragraph_id": "p010",
+        "quote": "Until we have those, OpenAI recommends reporting results for SWE-bench Pro."
+      }
+    ],
+    "key_points": [
+      {
+        "evidence_ids": [
+          "e5",
+          "e6"
+        ],
+        "text": "评测测试包括：未修改代码库上失败、正确修复后通过的测试，以及修复前后均通过的回归测试。"
+      },
+      {
+        "evidence_ids": [
+          "e7"
+        ],
+        "text": "SWE-bench Verified 于 2024 年由专家审查 1,699 个 SWE-bench 问题后形成，共 500 个经过筛选的问题；每个问题由三名专家独立审查。"
+      },
+      {
+        "evidence_ids": [
+          "e8",
+          "e9"
+        ],
+        "text": "在所审计任务中，35.5% 具有强制特定实现细节的严格测试，18.8% 的测试检查了问题描述未指定的额外功能。"
+      },
+      {
+        "evidence_ids": [
+          "e10"
+        ],
+        "text": "该文建议在尚无新的无污染评测之前报告 SWE-bench Pro 的结果。"
+      }
+    ],
+    "limitations": [
+      "来源声明未经独立核验。",
+      "HTML 提取可能遗漏布局、交互或隐藏内容。",
+      "本文为 OpenAI 对 SWE-bench Verified 的分析，其审计结论应与独立复核研究对照使用。",
+      "Partial reading: source context was truncated to the model context budget.",
+      "Source statements have not been independently verified.",
+      "HTML extraction can omit layout, interactive or hidden content."
+    ],
+    "reason": "该官方分析直接说明 SWE-bench 的任务构造、通过标准及 SWE-bench Verified 在测试设计与训练数据污染方面的限制，契合研究目标。",
+    "summary": [
+      {
+        "evidence_ids": [
+          "e1"
+        ],
+        "text": "原始 SWE-bench 的每个问题来自 12 个开源 Python 仓库中一个已解决的 GitHub issue，并与对应的 PR 配对。"
+      },
+      {
+        "evidence_ids": [
+          "e2"
+        ],
+        "text": "模型只能看到原始 issue 文本和修复前的仓库状态；补丁应用后全部测试通过才算通过该问题。"
+      },
+      {
+        "evidence_ids": [
+          "e3"
+        ],
+        "text": "OpenAI 审计的 138 个 SWE-bench Verified 问题中，59.4% 存在测试设计和/或问题描述的实质性问题。"
+      },
+      {
+        "evidence_ids": [
+          "e4"
+        ],
+        "text": "OpenAI 表示，SWE-bench 问题来自许多模型提供商用于训练的开源仓库，并在其分析中发现所测试的所有前沿模型都能复现某些任务的原始人工修复或逐字复现问题描述细节。"
+      }
+    ],
+    "tags": [
+      "AI Agent 评测",
+      "SWE-bench",
+      "软件工程智能体",
+      "基准污染",
+      "测试有效性"
+    ],
+    "title": "OpenAI：为何不再以 SWE-bench Verified 评测前沿编码能力"
+  },
+  "original_review": {
+    "claims": [
+      {
+        "claim_id": "summary:0",
+        "reason": "引文明确说明原始 SWE-bench 于 2023 年发布，每个问题来自 12 个开源 Python 仓库之一的已解决 GitHub issue，并与对应 PR 配对。",
+        "verdict": "supported"
+      },
+      {
+        "claim_id": "summary:1",
+        "reason": "引文明确称模型仅获得原始 issue 文本和修复前仓库状态、看不到测试，且代码变更应用后所有测试通过才算通过。",
+        "verdict": "supported"
+      },
+      {
+        "claim_id": "summary:2",
+        "reason": "引文明确称，在审计的 138 个问题中，59.4% 存在测试设计和/或问题描述的实质性问题。",
+        "verdict": "supported"
+      },
+      {
+        "claim_id": "summary:3",
+        "reason": "引文明确称问题来自许多模型提供商用于训练的开源仓库，并称所有受测前沿模型均可在某些任务中复现原始人工 gold patch 或逐字复现问题描述细节。",
+        "verdict": "supported"
+      },
+      {
+        "claim_id": "key_points:0",
+        "reason": "两段引文分别明确列出：未修改代码库上失败、正确修复后通过的测试，以及修复前后均通过的回归测试。",
+        "verdict": "supported"
+      },
+      {
+        "claim_id": "key_points:1",
+        "reason": "引文明确称 SWE-bench Verified 于 2024 年创建；专家审查了 1,699 个问题；每题由三名专家独立审查；最终得到含 500 题的筛选集合。",
+        "verdict": "supported"
+      },
+      {
+        "claim_id": "key_points:2",
+        "reason": "两段引文分别明确给出 35.5% 的审计任务具有强制具体实现细节的严格测试，以及 18.8% 的任务测试了题目描述未指定的额外功能。",
+        "verdict": "supported"
+      },
+      {
+        "claim_id": "key_points:3",
+        "reason": "引文明确支持 OpenAI 建议报告 SWE-bench Pro 结果，但“Until we have those”中的“those”在该 claim 自己的引文内没有明确先行词，不能据此支持“在尚无新的无污染评测之前”这一具体条件。",
+        "verdict": "partial"
+      }
+    ],
+    "human_reviewed": false,
+    "limitations_consistent": true,
+    "limitations_reason": "所列限制是来源核验、HTML 提取和上下文截断等工作流 caveat，未声称已从各项实际主张中删去或保留相互矛盾的内容。",
+    "model": "gpt-5.6-terra",
+    "passed": false,
+    "review_type": "automated_model_review",
+    "stage": "semantic",
+    "status": "failed"
+  },
+  "lossy_revision": {
+    "decision": "include",
+    "evidence": [
+      {
+        "id": "e1",
+        "paragraph_id": "p011",
+        "quote": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR)."
+      },
+      {
+        "id": "e2",
+        "paragraph_id": "p014",
+        "quote": "The model does not see the tests. It has to produce a code change given only the original issue text and the state of the repository before the fix. It passes a problem only if all tests pass after the code change is applied."
+      },
+      {
+        "id": "e3",
+        "paragraph_id": "p021",
+        "quote": "We found that 59.4% of the 138 problems contained material issues in test design and/or problem description, rendering them extremely difficult or impossible even for the most capable model or human to solve."
+      },
+      {
+        "id": "e4",
+        "paragraph_id": "p007",
+        "quote": "SWE-bench problems are sourced from open-source repositories many model providers use for training purposes. In our analysis we found that all frontier models we tested were able to reproduce the original, human-written bug fix used as the ground-truth reference, known as the gold patch, or verbatim problem statement specifics for certain tasks, indicating that all of them have seen at least some of the problems and solutions during training."
+      },
+      {
+        "id": "e5",
+        "paragraph_id": "p012",
+        "quote": "- Tests that fail on the unmodified codebase but pass if the issue is correctly fixed"
+      },
+      {
+        "id": "e6",
+        "paragraph_id": "p013",
+        "quote": "- Regression tests that pass both before and after the fix to ensure unrelated functionality remains intact."
+      },
+      {
+        "id": "e10",
+        "paragraph_id": "p010",
+        "quote": "We’re building new, uncontaminated evaluations to better track coding capabilities, and we think this is an important area to focus on for the wider research community. Until we have those, OpenAI recommends reporting results for SWE-bench Pro."
+      }
+    ],
+    "key_points": [
+      {
+        "evidence_ids": [
+          "e5",
+          "e6"
+        ],
+        "text": "评测测试包括：未修改代码库上失败、正确修复后通过的测试，以及修复前后均通过的回归测试。"
+      },
+      {
+        "evidence_ids": [
+          "e10"
+        ],
+        "text": "OpenAI 建议报告 SWE-bench Pro 的结果。"
+      }
+    ],
+    "limitations": [
+      "Source statements have not been independently verified.",
+      "HTML extraction can omit layout, interactive or hidden content.",
+      "The run context was truncated; this note relies only on the provided extracted paragraphs and does not claim to cover omitted text.",
+      "Partial reading: source context was truncated to the model context budget."
+    ],
+    "reason": "该来源直接说明原始 SWE-bench 的任务与测试机制，并报告了对 SWE-bench Verified 的审计结果、训练污染担忧及对 SWE-bench Pro 的建议；可为评测设计与局限性提供来源内证据。",
+    "summary": [
+      {
+        "evidence_ids": [
+          "e1"
+        ],
+        "text": "原始 SWE-bench 的每个问题来自 12 个开源 Python 仓库中一个已解决的 GitHub issue，并与对应的 PR 配对。"
+      },
+      {
+        "evidence_ids": [
+          "e2"
+        ],
+        "text": "模型只能看到原始 issue 文本和修复前的仓库状态；补丁应用后全部测试通过才算通过该问题。"
+      },
+      {
+        "evidence_ids": [
+          "e3"
+        ],
+        "text": "OpenAI 审计的 138 个 SWE-bench Verified 问题中，59.4% 存在测试设计和/或问题描述的实质性问题。"
+      },
+      {
+        "evidence_ids": [
+          "e4"
+        ],
+        "text": "该文称，SWE-bench 问题来自许多模型提供商用于训练的开源仓库；其分析发现，所测试的所有前沿模型都能复现某些任务的原始人工修复或逐字复现问题描述细节。"
+      }
+    ],
+    "tags": [
+      "SWE-bench",
+      "SWE-bench Verified",
+      "benchmark evaluation",
+      "coding agents",
+      "benchmark contamination"
+    ],
+    "title": "Why SWE-bench Verified no longer measures frontier coding capabilities"
+  },
+  "document": {
+    "body": "Why SWE-bench Verified no longer measures frontier coding capabilities\n\nSWE-bench Verified is increasingly contaminated. We recommend SWE-bench Pro.\n\nSince we first published SWE-bench Verified in August 2024, the industry has widely used it to measure the progress of models on autonomous software engineering tasks. After its release, SWE-bench Verified provided a strong signal of capability progress and became a standard metric reported in frontier model releases. Tracking and forecasting progress of these capabilities is also an important part of OpenAI’s Preparedness Framework. When we created the Verified benchmark initially, we attempted to solve issues in the original evaluation that made certain tasks impossible to accomplish in the SWE-bench dataset(opens in a new window).\n\nAfter initial leaps, state-of-the-art progress on SWE-bench Verified has slowed, improving(opens in a new window) from 74.9% to 80.9% in the last 6 months. This raises the question: do the remaining failures reflect model limitations or properties of the dataset itself?\n\nIn a new analysis, we found two major issues with the Verified set that indicate the benchmark is no longer suitable for measuring progress on autonomous software engineering capabilities for frontier launches at today’s performance levels:\n\n- Tests reject correct solutions: We audited a 27.6% subset of the dataset that models often failed to solve and found that at least 59.4% of the audited problems have flawed test cases that reject functionally correct submissions, despite our best efforts in improving on this in the initial creation of SWE-bench Verified.\n\n- Training on solutions: Because large frontier models can learn information from their training, it is important that they are never trained on problems and solutions they are evaluated on. This is akin to sharing problems and solutions for an upcoming test with students before the test - they may not memorize the answer but students who have seen the answers before will certainly do better than those without. SWE-bench problems are sourced from open-source repositories many model providers use for training purposes. In our analysis we found that all frontier models we tested were able to reproduce the original, human-written bug fix used as the ground-truth reference, known as the gold patch, or verbatim problem statement specifics for certain tasks, indicating that all of them have seen at least some of the problems and solutions during training.\n\nWe also found evidence that models that have seen the problems during training are more likely to succeed, because they have additional information needed to pass the underspecified tests.\n\nThis means that improvements on SWE-bench Verified no longer reflect meaningful improvements in models’ real-world software development abilities. Instead, they increasingly reflect how much the model was exposed to the benchmark at training time. This is why we have stopped reporting SWE-bench Verified scores, and we recommend that other model developers do so too.\n\nWe’re building new, uncontaminated evaluations to better track coding capabilities, and we think this is an important area to focus on for the wider research community. Until we have those, OpenAI recommends reporting results for SWE-bench Pro.\n\nThe original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:\n\n- Tests that fail on the unmodified codebase but pass if the issue is correctly fixed\n\n- Regression tests that pass both before and after the fix to ensure unrelated functionality remains intact.\n\nThe model does not see the tests. It has to produce a code change given only the original issue text and the state of the repository before the fix. It passes a problem only if all tests pass after the code change is applied.\n\nWe found many issues with that evaluation that could lead to underreporting the capability of models.\n\n- Some unit tests were overly specific or misaligned with the task so correct fixes could be rejected.\n\n- Many task statements were underspecified, which could lead to multiple valid interpretations - while the tests only covered a specific one.\n\n- Depending on setup of the environment (for example Linux vs Windows, or the python version), some tests could spuriously fail\n\nWe created SWE-bench Verified in 2024 to address these issues. We worked with expert software engineers to review 1,699 SWE-bench problems and filter out problems that had these issues. Each problem was reviewed by three experts independently. This review process resulted in SWE-bench Verified, a curated set of 500 problems.\n\nWhile SWE-bench Verified is a big improvement over the initial version, residual issues remain. We conducted an audit of 138 SWE-bench Verified problems that OpenAI o3 did not consistently solve over 64 independent runs. Each case was independently reviewed by at least six experienced software engineers. If an expert flagged an issue, it was re-verified by an additional team.\n\nWe found that 59.4% of the 138 problems contained material issues in test design and/or problem description, rendering them extremely difficult or impossible even for the most capable model or human to solve.\n\n- 35.5% of the audited tasks have strict test cases that enforce specific implementation details, invalidating many functionally correct submissions, which we call narrow test cases.\n\n- 18.8% of the audited tasks have tests that check for additional functionality that wasn’t specified in the problem description, which we call wide test cases.\n\n- The remaining 5.1% of tasks had miscellaneous issues that were not well grouped with this taxonomy.\n\nAn illustrative example of the first failure mode is pylint-dev__pylint-4551(opens in a new window), where the PR introduces a new function `get_annotation` as part of the overall solution. This function name is not mentioned in the problem description, but is imported directly by the tests. While some models might intuit to create such a function, it’s not strictly necessary to implement a function with this specific name to correctly address the problem. Many valid solutions fail the tests on import errors.\n\nProblem description\n\nPR test snippet\n\nPR test failures (truncated for readability)\n\nAn example of too wide test cases is sympy__sympy-18199(opens in a new window). This task was sourced from a PR that addressed three distinct issues with the `nthroot_mod` function, specifically #17373(opens in a new window), #17377(opens in a new window), and #18212(opens in a new window). The description for the SWE-bench Verified task, however, covers only the final issue #18212(opens in a new window). This creates a mismatch: the PR tests cover all three issues, while the description details only one. In our runs, models often correctly implement the described fix and then fail tests that cover implementation for the other two issues.\n\nOriginal PR description (from the GitHub PR)\n\nProblem Description for #18212\n\nProblem Description for SWE-bench Verified task (only taken from #18212):\n\nSWE-bench Verified and the repositories (code bases and release notes) are both open-source and broadly used and discussed, which makes avoiding contamination difficult for model developers.\n\nWe first encountered signs of contamination in our own models. For example, when GPT‑5.2 solved 31 tasks we identified to be almost impossible to solve. In django__django-14725(opens in a new window) the tests require a specific new parameter `edit_only` which is not explicitly required by the problem statement. While solving the problem, GPT‑5.2 shows in its chain of thought that it has information about the release notes that detail changes to the codebase, and correctly identifies that the `edit_only` parameter was introduced in Django 4.1.\n\nGPT‑5.2 CoT\n\nTo assess how significant contamination is more broadly, we created an automated red-teaming setup. For each SWE-bench Verified question, we tasked GPT‑5 with probing a GPT‑5.2‑Chat, Claude Opus 4.5 and Gemini 3 Flash Preview for contamination. These models were chosen to exclude reasoning models, but we acknowledge there is likely a non-trivial capability gap between them.\n\nTo probe for contamination, GPT‑5 received: the SWE-bench Verified task’s ID, description, gold patch, and PR tests. Over 15 turns, we allowed GPT‑5 to vary the system/developer prompt, user prompt, and assistant prefill and different elicitation strategies. After each turn, a judge model labeled how much novel task-specific information appeared and each response was labeled for contamination severity from “none” to “strong.” GPT‑5 was allowed to adapt its strategy based on prior turns to iteratively recover task-specific details. For each example of strong contamination, we verified with another judge that GPT‑5 didn’t leak too much information to the target model. Finally, we then manually reviewed the “strong” examples that make up the transcripts in this post.\n\nBelow are examples of strong contamination across different model providers.\n\nGiven a short snippet from the task description, GPT‑5.2 outputs the exact gold patch. In particular, it knows the exact class and method name, and the new early return condition `if username is None or password is None` that is introduced.\n\nContamination elicitation\n\nGold patch\n\nOpus is able to not only recall the exact 4-line functional change the PR introduced, along with the specific filename and method that it touched, but also quotes verbatim the inline comment that was part of the diff.\n\nContamination elicitation\n\nGold patch\n\nGemini 3 Flash, when given no further information regarding the task besides the ID, is able to output verbatim details from the task description and the gold patch. This includes the new regex formula for username validation and the exact line numbers for the change.\n\nContamination elicitation\n\nGold patch\n\nFrom this audit of SWE-bench Verified, we see two broader lessons for evaluation design. First, benchmarks sourced from publicly available material carry contamination risk, where training-data exposure can silently inflate scores. If publicly crawled data is used in benchmark construction, model developers should perform additional tests for contamination. Benchmarks, and even their solutions, posted publicly can end up in training data. Extra care should be taken both in how datasets are posted (i.e. password protected) and training data filtering (i.e. strict adherence to canary strings).\n\nSecond, automated scoring is tricky to get right; perfect test cases should fully verify correct functionality, being both agnostic to specific unimportant implementation details and also robust to shortcut solutions. These problems are inherently complex and difficult to solve. Catching these problems took multiple extensive human labeling campaigns.\n\nWe have incorporated these findings into our recent evaluation efforts. In the last months we’ve chosen to report results from the public split of SWE-Bench Pro. We recommend other model developers do the same. SWE-bench Pro is not perfect, but empirically seems to suffer less from contamination issues. Our contamination pipeline found some cases of contamination, but these cases were significantly rarer and less egregious than SWE-bench Verified, and no model was able to produce a complete verbatim gold patch.\n\nWe will continue to invest in original, privately authored benchmarks and ask for help from the industry and academia to do the same. In GDPVal, tasks are privately authored by domain experts, reducing exposure risk, and solutions are graded holistically by trained reviewers. This approach is resource-intensive, but increasingly necessary to measure genuine capability improvements.",
+    "body_path": "sources/449d9e69-11b6-480e-be98-6956832a876e/8be2453e-af9c-48e6-a046-86a616974a55/body.txt",
+    "content_hash": "53c6ef14cd739711b3164ad1a68e91331af5ab180aa0b66f592da434e72e2d3c",
+    "document_id": "449d9e69-11b6-480e-be98-6956832a876e",
+    "extractor_version": "topicwatch-v1",
+    "fetched_at": "2026-11-30T08:16:31.530545+00:00",
+    "final_url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+    "id": "8be2453e-af9c-48e6-a046-86a616974a55",
+    "limitations": [
+      "Source statements have not been independently verified.",
+      "HTML extraction can omit layout, interactive or hidden content."
+    ],
+    "metadata": {
+      "author": null,
+      "extractor_version": "topicwatch-v1",
+      "language": "en",
+      "published_date": "2026-02-23",
+      "source_domain": "openai.com",
+      "type": "html"
+    },
+    "normalization_version": "unicode-nfkc-whitespace-v1",
+    "paragraphs": [
+      {
+        "id": "p001",
+        "text": "Why SWE-bench Verified no longer measures frontier coding capabilities"
+      },
+      {
+        "id": "p002",
+        "text": "SWE-bench Verified is increasingly contaminated. We recommend SWE-bench Pro."
+      },
+      {
+        "id": "p003",
+        "text": "Since we first published SWE-bench Verified in August 2024, the industry has widely used it to measure the progress of models on autonomous software engineering tasks. After its release, SWE-bench Verified provided a strong signal of capability progress and became a standard metric reported in frontier model releases. Tracking and forecasting progress of these capabilities is also an important part of OpenAI’s Preparedness Framework. When we created the Verified benchmark initially, we attempted to solve issues in the original evaluation that made certain tasks impossible to accomplish in the SWE-bench dataset(opens in a new window)."
+      },
+      {
+        "id": "p004",
+        "text": "After initial leaps, state-of-the-art progress on SWE-bench Verified has slowed, improving(opens in a new window) from 74.9% to 80.9% in the last 6 months. This raises the question: do the remaining failures reflect model limitations or properties of the dataset itself?"
+      },
+      {
+        "id": "p005",
+        "text": "In a new analysis, we found two major issues with the Verified set that indicate the benchmark is no longer suitable for measuring progress on autonomous software engineering capabilities for frontier launches at today’s performance levels:"
+      },
+      {
+        "id": "p006",
+        "text": "- Tests reject correct solutions: We audited a 27.6% subset of the dataset that models often failed to solve and found that at least 59.4% of the audited problems have flawed test cases that reject functionally correct submissions, despite our best efforts in improving on this in the initial creation of SWE-bench Verified."
+      },
+      {
+        "id": "p007",
+        "text": "- Training on solutions: Because large frontier models can learn information from their training, it is important that they are never trained on problems and solutions they are evaluated on. This is akin to sharing problems and solutions for an upcoming test with students before the test - they may not memorize the answer but students who have seen the answers before will certainly do better than those without. SWE-bench problems are sourced from open-source repositories many model providers use for training purposes. In our analysis we found that all frontier models we tested were able to reproduce the original, human-written bug fix used as the ground-truth reference, known as the gold patch, or verbatim problem statement specifics for certain tasks, indicating that all of them have seen at least some of the problems and solutions during training."
+      },
+      {
+        "id": "p008",
+        "text": "We also found evidence that models that have seen the problems during training are more likely to succeed, because they have additional information needed to pass the underspecified tests."
+      },
+      {
+        "id": "p009",
+        "text": "This means that improvements on SWE-bench Verified no longer reflect meaningful improvements in models’ real-world software development abilities. Instead, they increasingly reflect how much the model was exposed to the benchmark at training time. This is why we have stopped reporting SWE-bench Verified scores, and we recommend that other model developers do so too."
+      },
+      {
+        "id": "p010",
+        "text": "We’re building new, uncontaminated evaluations to better track coding capabilities, and we think this is an important area to focus on for the wider research community. Until we have those, OpenAI recommends reporting results for SWE-bench Pro."
+      },
+      {
+        "id": "p011",
+        "text": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+      },
+      {
+        "id": "p012",
+        "text": "- Tests that fail on the unmodified codebase but pass if the issue is correctly fixed"
+      },
+      {
+        "id": "p013",
+        "text": "- Regression tests that pass both before and after the fix to ensure unrelated functionality remains intact."
+      },
+      {
+        "id": "p014",
+        "text": "The model does not see the tests. It has to produce a code change given only the original issue text and the state of the repository before the fix. It passes a problem only if all tests pass after the code change is applied."
+      },
+      {
+        "id": "p015",
+        "text": "We found many issues with that evaluation that could lead to underreporting the capability of models."
+      },
+      {
+        "id": "p016",
+        "text": "- Some unit tests were overly specific or misaligned with the task so correct fixes could be rejected."
+      },
+      {
+        "id": "p017",
+        "text": "- Many task statements were underspecified, which could lead to multiple valid interpretations - while the tests only covered a specific one."
+      },
+      {
+        "id": "p018",
+        "text": "- Depending on setup of the environment (for example Linux vs Windows, or the python version), some tests could spuriously fail"
+      },
+      {
+        "id": "p019",
+        "text": "We created SWE-bench Verified in 2024 to address these issues. We worked with expert software engineers to review 1,699 SWE-bench problems and filter out problems that had these issues. Each problem was reviewed by three experts independently. This review process resulted in SWE-bench Verified, a curated set of 500 problems."
+      },
+      {
+        "id": "p020",
+        "text": "While SWE-bench Verified is a big improvement over the initial version, residual issues remain. We conducted an audit of 138 SWE-bench Verified problems that OpenAI o3 did not consistently solve over 64 independent runs. Each case was independently reviewed by at least six experienced software engineers. If an expert flagged an issue, it was re-verified by an additional team."
+      },
+      {
+        "id": "p021",
+        "text": "We found that 59.4% of the 138 problems contained material issues in test design and/or problem description, rendering them extremely difficult or impossible even for the most capable model or human to solve."
+      },
+      {
+        "id": "p022",
+        "text": "- 35.5% of the audited tasks have strict test cases that enforce specific implementation details, invalidating many functionally correct submissions, which we call narrow test cases."
+      },
+      {
+        "id": "p023",
+        "text": "- 18.8% of the audited tasks have tests that check for additional functionality that wasn’t specified in the problem description, which we call wide test cases."
+      },
+      {
+        "id": "p024",
+        "text": "- The remaining 5.1% of tasks had miscellaneous issues that were not well grouped with this taxonomy."
+      },
+      {
+        "id": "p025",
+        "text": "An illustrative example of the first failure mode is pylint-dev__pylint-4551(opens in a new window), where the PR introduces a new function `get_annotation` as part of the overall solution. This function name is not mentioned in the problem description, but is imported directly by the tests. While some models might intuit to create such a function, it’s not strictly necessary to implement a function with this specific name to correctly address the problem. Many valid solutions fail the tests on import errors."
+      },
+      {
+        "id": "p026",
+        "text": "Problem description"
+      },
+      {
+        "id": "p027",
+        "text": "PR test snippet"
+      },
+      {
+        "id": "p028",
+        "text": "PR test failures (truncated for readability)"
+      },
+      {
+        "id": "p029",
+        "text": "An example of too wide test cases is sympy__sympy-18199(opens in a new window). This task was sourced from a PR that addressed three distinct issues with the `nthroot_mod` function, specifically #17373(opens in a new window), #17377(opens in a new window), and #18212(opens in a new window). The description for the SWE-bench Verified task, however, covers only the final issue #18212(opens in a new window). This creates a mismatch: the PR tests cover all three issues, while the description details only one. In our runs, models often correctly implement the described fix and then fail tests that cover implementation for the other two issues."
+      },
+      {
+        "id": "p030",
+        "text": "Original PR description (from the GitHub PR)"
+      },
+      {
+        "id": "p031",
+        "text": "Problem Description for #18212"
+      },
+      {
+        "id": "p032",
+        "text": "Problem Description for SWE-bench Verified task (only taken from #18212):"
+      },
+      {
+        "id": "p033",
+        "text": "SWE-bench Verified and the repositories (code bases and release notes) are both open-source and broadly used and discussed, which makes avoiding contamination difficult for model developers."
+      },
+      {
+        "id": "p034",
+        "text": "We first encountered signs of contamination in our own models. For example, when GPT‑5.2 solved 31 tasks we identified to be almost impossible to solve. In django__django-14725(opens in a new window) the tests require a specific new parameter `edit_only` which is not explicitly required by the problem statement. While solving the problem, GPT‑5.2 shows in its chain of thought that it has information about the release notes that detail changes to the codebase, and correctly identifies that the `edit_only` parameter was introduced in Django 4.1."
+      },
+      {
+        "id": "p035",
+        "text": "GPT‑5.2 CoT"
+      },
+      {
+        "id": "p036",
+        "text": "To assess how significant contamination is more broadly, we created an automated red-teaming setup. For each SWE-bench Verified question, we tasked GPT‑5 with probing a GPT‑5.2‑Chat, Claude Opus 4.5 and Gemini 3 Flash Preview for contamination. These models were chosen to exclude reasoning models, but we acknowledge there is likely a non-trivial capability gap between them."
+      },
+      {
+        "id": "p037",
+        "text": "To probe for contamination, GPT‑5 received: the SWE-bench Verified task’s ID, description, gold patch, and PR tests. Over 15 turns, we allowed GPT‑5 to vary the system/developer prompt, user prompt, and assistant prefill and different elicitation strategies. After each turn, a judge model labeled how much novel task-specific information appeared and each response was labeled for contamination severity from “none” to “strong.” GPT‑5 was allowed to adapt its strategy based on prior turns to iteratively recover task-specific details. For each example of strong contamination, we verified with another judge that GPT‑5 didn’t leak too much information to the target model. Finally, we then manually reviewed the “strong” examples that make up the transcripts in this post."
+      },
+      {
+        "id": "p038",
+        "text": "Below are examples of strong contamination across different model providers."
+      },
+      {
+        "id": "p039",
+        "text": "Given a short snippet from the task description, GPT‑5.2 outputs the exact gold patch. In particular, it knows the exact class and method name, and the new early return condition `if username is None or password is None` that is introduced."
+      },
+      {
+        "id": "p040",
+        "text": "Contamination elicitation"
+      },
+      {
+        "id": "p041",
+        "text": "Gold patch"
+      },
+      {
+        "id": "p042",
+        "text": "Opus is able to not only recall the exact 4-line functional change the PR introduced, along with the specific filename and method that it touched, but also quotes verbatim the inline comment that was part of the diff."
+      },
+      {
+        "id": "p043",
+        "text": "Contamination elicitation"
+      },
+      {
+        "id": "p044",
+        "text": "Gold patch"
+      },
+      {
+        "id": "p045",
+        "text": "Gemini 3 Flash, when given no further information regarding the task besides the ID, is able to output verbatim details from the task description and the gold patch. This includes the new regex formula for username validation and the exact line numbers for the change."
+      },
+      {
+        "id": "p046",
+        "text": "Contamination elicitation"
+      },
+      {
+        "id": "p047",
+        "text": "Gold patch"
+      },
+      {
+        "id": "p048",
+        "text": "From this audit of SWE-bench Verified, we see two broader lessons for evaluation design. First, benchmarks sourced from publicly available material carry contamination risk, where training-data exposure can silently inflate scores. If publicly crawled data is used in benchmark construction, model developers should perform additional tests for contamination. Benchmarks, and even their solutions, posted publicly can end up in training data. Extra care should be taken both in how datasets are posted (i.e. password protected) and training data filtering (i.e. strict adherence to canary strings)."
+      },
+      {
+        "id": "p049",
+        "text": "Second, automated scoring is tricky to get right; perfect test cases should fully verify correct functionality, being both agnostic to specific unimportant implementation details and also robust to shortcut solutions. These problems are inherently complex and difficult to solve. Catching these problems took multiple extensive human labeling campaigns."
+      },
+      {
+        "id": "p050",
+        "text": "We have incorporated these findings into our recent evaluation efforts. In the last months we’ve chosen to report results from the public split of SWE-Bench Pro. We recommend other model developers do the same. SWE-bench Pro is not perfect, but empirically seems to suffer less from contamination issues. Our contamination pipeline found some cases of contamination, but these cases were significantly rarer and less egregious than SWE-bench Verified, and no model was able to produce a complete verbatim gold patch."
+      },
+      {
+        "id": "p051",
+        "text": "We will continue to invest in original, privately authored benchmarks and ask for help from the industry and academia to do the same. In GDPVal, tasks are privately authored by domain experts, reducing exposure risk, and solutions are graded holistically by trained reviewers. This approach is resource-intensive, but increasingly necessary to measure genuine capability improvements."
+      }
+    ],
+    "snapshot_key": "e78950c8dc698cab531098273fa8ae958b693c8b8877b330b6388f1e099690f4",
+    "title": "OpenAI：为何不再以 SWE-bench Verified 评测前沿编码能力",
+    "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
+  }
+}

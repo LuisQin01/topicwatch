@@ -1,0 +1,48 @@
+{
+  "provenance": "post_review_browser_and_local_http_readback",
+  "checks": {
+    "browser_download_exact": true,
+    "original_digest_matches": true,
+    "original_available": true,
+    "annotation_A_persisted": true,
+    "annotation_B_persisted": true,
+    "live_health": true,
+    "live_workspace": true,
+    "three_original_documents": true,
+    "live_schedule_disabled": true,
+    "old_artifacts_unchanged": true
+  },
+  "original_sha256": "204c094d47cf6f0f9ac3164f965206d375669bdda7d710abe32c67e030d70d8e",
+  "import_id": "9de70f32-4996-43e5-a6d3-95790c90dec2",
+  "old_artifacts": {
+    "checked": 24,
+    "unchanged": 24,
+    "files": {
+      "verification/note-revision-replay.json": true,
+      "verification/note-revision-review.md": true,
+      "data/note-revision-replay/.runtime.lock": true,
+      "data/note-revision-replay/topicwatch.sqlite3-wal": true,
+      "data/note-revision-replay/topicwatch.sqlite3-shm": true,
+      "data/note-revision-replay/topicwatch.sqlite3": true,
+      "data/note-revision-replay/topics/14cc07e5-97db-4c77-a5dd-f6ecbaaf2f56/index.md": true,
+      "data/note-revision-replay/topics/14cc07e5-97db-4c77-a5dd-f6ecbaaf2f56/notes/1ab41a60-d210-4ff5-b87e-8ab92ffbc6e3.md": true,
+      "data/note-revision-replay/runs/d0c3ebe4-b27b-4f93-bf28-8f2484f71831/results.json": true,
+      "data/note-revision-replay/runs/d0c3ebe4-b27b-4f93-bf28-8f2484f71831/trace.jsonl": true,
+      "data/note-revision-replay/runs/d0c3ebe4-b27b-4f93-bf28-8f2484f71831/brief.md": true,
+      "data/note-revision-replay/sources/1ab41a60-d210-4ff5-b87e-8ab92ffbc6e3/a9e49cb6-2c96-44f4-a9db-740fbf07576a/body.txt": true,
+      "data/note-revision-replay/sources/1ab41a60-d210-4ff5-b87e-8ab92ffbc6e3/a9e49cb6-2c96-44f4-a9db-740fbf07576a/metadata.json": true,
+      "data/semantic-gate-live/.runtime.lock": true,
+      "data/semantic-gate-live/topicwatch.sqlite3-wal": true,
+      "data/semantic-gate-live/topicwatch.sqlite3-shm": true,
+      "data/semantic-gate-live/topicwatch.sqlite3": true,
+      "data/semantic-gate-live/topics/850a8947-f2e4-48a7-a286-5a52b11720ca/index.md": true,
+      "data/semantic-gate-live/topics/850a8947-f2e4-48a7-a286-5a52b11720ca/notes/449d9e69-11b6-480e-be98-6956832a876e.md": true,
+      "data/semantic-gate-live/runs/4b1869f3-fdaa-4697-bd79-ab1805fde0d2/results.json": true,
+      "data/semantic-gate-live/runs/4b1869f3-fdaa-4697-bd79-ab1805fde0d2/trace.jsonl": true,
+      "data/semantic-gate-live/runs/4b1869f3-fdaa-4697-bd79-ab1805fde0d2/brief.md": true,
+      "data/semantic-gate-live/sources/449d9e69-11b6-480e-be98-6956832a876e/8be2453e-af9c-48e6-a046-86a616974a55/body.txt": true,
+      "data/semantic-gate-live/sources/449d9e69-11b6-480e-be98-6956832a876e/8be2453e-af9c-48e6-a046-86a616974a55/metadata.json": true
+    }
+  },
+  "passed": true
+}

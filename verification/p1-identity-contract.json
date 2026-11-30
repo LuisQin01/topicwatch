@@ -1,0 +1,50 @@
+{
+  "scope": "P1 cross-URL work identity candidate contract",
+  "input_provenance": "synthetic_input",
+  "unit_inference_provenance": "explicit_stub",
+  "tdd_observations": [
+    {
+      "slice": "new group.relation acceptance",
+      "red_command": "env -u PYTHONPATH uv run pytest tests/test_p1_library_tools.py::test_cluster_one_call_persistent_job_evidence_and_reversible_groups -q",
+      "red_result": "1 failed: relation-bearing output rejected, unavailable != completed",
+      "green_command": "env -u PYTHONPATH TMPDIR=/Users/luis/.hermes/cache/scratch uv run pytest tests/test_p1_library_tools.py -q",
+      "green_result": "24 passed"
+    },
+    {
+      "slice": "legacy defaults and candidate status",
+      "command": "env -u PYTHONPATH TMPDIR=/Users/luis/.hermes/cache/scratch uv run pytest tests/test_p1_library_tools.py -q -k 'legacy_group or explicit_relation'",
+      "red_result": "3 failed: missing relation and relation_status keys",
+      "green_result": "3 passed, 24 deselected"
+    },
+    {
+      "slice": "current-version metadata and paragraph identity evidence",
+      "red_command": "env -u PYTHONPATH TMPDIR=/Users/luis/.hermes/cache/scratch uv run pytest tests/test_p1_library_tools.py -q -k current_metadata",
+      "red_result": "1 failed: current paragraph quote unavailable to model validation",
+      "green_command": "env -u PYTHONPATH TMPDIR=/Users/luis/.hermes/cache/scratch uv run pytest tests/test_p1_library_tools.py -q",
+      "green_result": "35 passed"
+    }
+  ],
+  "regression": {
+    "command": "env -u PYTHONPATH TMPDIR=/Users/luis/.hermes/cache/scratch uv run pytest tests/test_p1_library_tools.py tests/test_p1_web.py -q",
+    "result": "37 passed, 2 warnings in 3.17s",
+    "warnings": ["Starlette httpx TestClient deprecation", "urllib3 optional PySocks dependency missing"]
+  },
+  "live_report": "verification/p1-identity-20261130T105225Z-7fad428b.json",
+  "live_data": "data/p1-identity-20261130T105225Z-7fad428b",
+  "compatibility": {
+    "method": "model-semantic-clustering-v2",
+    "new_group_field": "relation: same_work | related_topic; mandatory on fresh model output",
+    "legacy_read_default": "related_topic only; never auto-upgrade",
+    "new_job_field": "relation_status: candidate",
+    "unchanged_group_fields": ["label", "document_ids", "reason", "evidence"],
+    "limits": {"model_calls": 1, "timeout_seconds": 45, "documents": 20, "context_chars": 48000},
+    "evidence": "Current-version note anchors plus bounded current paragraph excerpts; metadata auxiliary only",
+    "originals": "No document merge, deletion or note mutation"
+  },
+  "limitations": [
+    "Stub tests validate structure, lifecycle and preservation; not semantic accuracy.",
+    "Real model used fixed synthetic inputs, not fetched web pages.",
+    "same_work is a candidate model judgment; strict enum and quote checks do not prove identity.",
+    "Identity facts outside bounded excerpts can be omitted; insufficient evidence must not become same_work."
+  ]
+}

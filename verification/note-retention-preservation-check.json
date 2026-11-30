@@ -1,0 +1,9 @@
+{
+  "original_artifacts_checked": 24,
+  "changed": [],
+  "unchanged": true,
+  "checkpoint_acceptance_checks": 9,
+  "checkpoint_acceptance_passed": 9,
+  "old_semantically_retained_claims_agent_assessed": 5,
+  "assessment_note": "One additional old summary:3 paraphrase preserves its information; unlike verbatim comparison, this is an agent semantic assessment, not a human label."
+}

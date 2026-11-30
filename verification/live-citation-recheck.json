@@ -1,0 +1,52 @@
+{
+  "mode": "live",
+  "synthetic": false,
+  "model": "gpt-5.6-terra",
+  "topic_id": "dab5d94f-a994-42d5-8c1a-5171ae54335b",
+  "run_id": "37842d51-b4c6-44fc-94b1-2deeda6122cd",
+  "data_dir": "/Users/luis/Code/topicwatch/data/quality-recheck",
+  "status": "completed_with_warnings",
+  "stop_reason": "Elapsed time budget exhausted",
+  "counters": {
+    "new": 1,
+    "updated": 0,
+    "duplicate": 0,
+    "excluded": 0,
+    "failed": 0,
+    "needs_review": 1,
+    "pending": 8
+  },
+  "budget": {
+    "cost": null,
+    "elapsed_seconds": 240.0253664168995,
+    "limits": {
+      "max_candidates": 10,
+      "max_model_calls": 16,
+      "max_no_progress": 3,
+      "max_read_calls": 5,
+      "max_search_calls": 3,
+      "max_seconds": 240
+    },
+    "model_calls": 11,
+    "no_progress": 1,
+    "read_calls": 2,
+    "search_calls": 1,
+    "tokens": null
+  },
+  "verified_documents": [
+    {
+      "document_id": "6986ce5c-a63c-411c-80f0-9c96e02687f4",
+      "url": "https://github.com/SWE-bench/experiments/tree/main",
+      "title": "SWE-bench experiments：排行榜提交记录与实验工件定位",
+      "version_id": "78296320-bb46-4ed6-85ae-d982325cbd8a",
+      "evidence_count": 17,
+      "outcome": "new"
+    }
+  ],
+  "end_to_end_success": true,
+  "semantic_quality": "not_scored",
+  "limitations": [
+    "Evidence validation establishes source quotations, not semantic accuracy or independent truth.",
+    "One bounded live run does not establish general relevance, recall or robustness."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "mode": "live-reader-only",
+  "url": "https://docs.tavily.com/documentation/api-reference/endpoint/search",
+  "at": "2026-11-29T16:23:39.211007+00:00",
+  "search_called": false,
+  "model_called": false,
+  "status": "passed",
+  "final_url": "https://docs.tavily.com/documentation/api-reference/endpoint/search",
+  "title": "Tavily Search",
+  "paragraphs": 44,
+  "characters": 8200,
+  "limitations": [
+    "Source statements have not been independently verified.",
+    "HTML extraction can omit layout, interactive or hidden content."
+  ]
+}

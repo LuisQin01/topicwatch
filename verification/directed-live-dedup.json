@@ -1,0 +1,411 @@
+{
+  "mode": "directed_live_read_and_review",
+  "planning": "deterministic",
+  "search": "fixed_public_url_catalog",
+  "note_generation": "verbatim_quote_selection",
+  "source_content": "fresh_public_web_reads",
+  "semantic_review": "live_model",
+  "autonomous_search_verified": false,
+  "source_version_update_verified": false,
+  "topic_id": "ba0a8756-2903-4bed-b8b3-c7053467d4ff",
+  "runs": [
+    {
+      "index": 1,
+      "run_id": "02161d34-1c55-48ad-a527-79d94f327f1e",
+      "status": "completed",
+      "stop_reason": "Directed verification completed",
+      "counters": {
+        "new": 1,
+        "updated": 0,
+        "duplicate": 0,
+        "excluded": 0,
+        "failed": 0,
+        "needs_review": 0,
+        "pending": 0
+      },
+      "budget": {
+        "cost": null,
+        "elapsed_seconds": 14.643822540994734,
+        "limits": {
+          "max_candidates": 1,
+          "max_model_calls": 8,
+          "max_no_progress": 3,
+          "max_read_calls": 3,
+          "max_search_calls": 1,
+          "max_seconds": 120
+        },
+        "model_calls": 5,
+        "no_progress": 0,
+        "read_calls": 1,
+        "search_calls": 1,
+        "tokens": null
+      },
+      "items": [
+        {
+          "candidate_id": "62e6372d-82df-4bac-84b5-a7e10903ba07",
+          "document_id": "c2241af5-1c52-43b4-bf11-8e7d305216bc",
+          "outcome": "new",
+          "reason": "Directed archival test of an exact source quotation",
+          "run_id": "02161d34-1c55-48ad-a527-79d94f327f1e",
+          "version_id": "df3d157e-b9e9-4f52-b81e-d32ea1702ffe",
+          "note_reviews": [
+            {
+              "created_at": "2026-11-30T08:33:20.173930+00:00",
+              "draft": {
+                "decision": "include",
+                "evidence": [
+                  {
+                    "id": "e1",
+                    "paragraph_id": "p011",
+                    "quote": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "key_points": [
+                  {
+                    "evidence_ids": [
+                      "e1"
+                    ],
+                    "text": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "limitations": [
+                  "定向去重验证：规划和摘录选择由脚本固定，不是自主研究摘要。"
+                ],
+                "reason": "Directed archival test of an exact source quotation",
+                "summary": [
+                  {
+                    "evidence_ids": [
+                      "e1"
+                    ],
+                    "text": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "tags": [
+                  "directed-verification"
+                ],
+                "title": "真实来源重复归档验证 · 原文摘录"
+              },
+              "review": {
+                "stage": "queued",
+                "status": "pending"
+              }
+            },
+            {
+              "created_at": "2026-11-30T08:33:20.176668+00:00",
+              "draft": {
+                "decision": "include",
+                "evidence": [
+                  {
+                    "id": "e1",
+                    "paragraph_id": "p011",
+                    "quote": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "key_points": [
+                  {
+                    "evidence_ids": [
+                      "e1"
+                    ],
+                    "text": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "limitations": [
+                  "定向去重验证：规划和摘录选择由脚本固定，不是自主研究摘要。",
+                  "Source statements have not been independently verified.",
+                  "HTML extraction can omit layout, interactive or hidden content."
+                ],
+                "reason": "Directed archival test of an exact source quotation",
+                "summary": [
+                  {
+                    "evidence_ids": [
+                      "e1"
+                    ],
+                    "text": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "tags": [
+                  "directed-verification"
+                ],
+                "title": "真实来源重复归档验证 · 原文摘录"
+              },
+              "review": {
+                "stage": "semantic",
+                "status": "pending"
+              }
+            },
+            {
+              "created_at": "2026-11-30T08:33:31.882864+00:00",
+              "draft": {
+                "decision": "include",
+                "evidence": [
+                  {
+                    "id": "e1",
+                    "paragraph_id": "p011",
+                    "quote": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "key_points": [
+                  {
+                    "evidence_ids": [
+                      "e1"
+                    ],
+                    "text": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "limitations": [
+                  "定向去重验证：规划和摘录选择由脚本固定，不是自主研究摘要。",
+                  "Source statements have not been independently verified.",
+                  "HTML extraction can omit layout, interactive or hidden content."
+                ],
+                "reason": "Directed archival test of an exact source quotation",
+                "summary": [
+                  {
+                    "evidence_ids": [
+                      "e1"
+                    ],
+                    "text": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "tags": [
+                  "directed-verification"
+                ],
+                "title": "真实来源重复归档验证 · 原文摘录"
+              },
+              "review": {
+                "claims": [
+                  {
+                    "claim_id": "summary:0",
+                    "reason": "The cited quote exactly states the 2023 release, sourcing from resolved GitHub issues across 12 open-source Python repositories, pairing with corresponding PRs, and that each problem has two sets of tests for evaluating model-generated code changes.",
+                    "verdict": "supported"
+                  },
+                  {
+                    "claim_id": "key_points:0",
+                    "reason": "The cited quote exactly states the 2023 release, sourcing from resolved GitHub issues across 12 open-source Python repositories, pairing with corresponding PRs, and that each problem has two sets of tests for evaluating model-generated code changes.",
+                    "verdict": "supported"
+                  }
+                ],
+                "human_reviewed": false,
+                "limitations_consistent": true,
+                "limitations_reason": "The listed limitations describe the extraction and verification context and do not claim that any statement retained in the claims was omitted or excluded.",
+                "model": "gpt-5.6-terra",
+                "passed": true,
+                "review_type": "automated_model_review",
+                "stage": "semantic",
+                "status": "passed"
+              }
+            }
+          ],
+          "summary": [
+            {
+              "evidence_ids": [
+                "e1"
+              ],
+              "text": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+            }
+          ],
+          "note_path": "topics/ba0a8756-2903-4bed-b8b3-c7053467d4ff/notes/c2241af5-1c52-43b4-bf11-8e7d305216bc.md",
+          "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+          "title": "Fixed public OpenAI source"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "run_id": "13c1c090-f221-4df6-8117-1611954c99ea",
+      "status": "completed",
+      "stop_reason": "Directed verification completed",
+      "counters": {
+        "new": 0,
+        "updated": 0,
+        "duplicate": 1,
+        "excluded": 0,
+        "failed": 0,
+        "needs_review": 0,
+        "pending": 0
+      },
+      "budget": {
+        "cost": null,
+        "elapsed_seconds": 11.294761874945834,
+        "limits": {
+          "max_candidates": 1,
+          "max_model_calls": 8,
+          "max_no_progress": 3,
+          "max_read_calls": 3,
+          "max_search_calls": 1,
+          "max_seconds": 120
+        },
+        "model_calls": 5,
+        "no_progress": 0,
+        "read_calls": 1,
+        "search_calls": 1,
+        "tokens": null
+      },
+      "items": [
+        {
+          "candidate_id": "b60c59c0-af25-45d3-84b6-95db7a89ac27",
+          "document_id": "c2241af5-1c52-43b4-bf11-8e7d305216bc",
+          "outcome": "duplicate",
+          "reason": "Directed archival test of an exact source quotation",
+          "run_id": "13c1c090-f221-4df6-8117-1611954c99ea",
+          "version_id": "df3d157e-b9e9-4f52-b81e-d32ea1702ffe",
+          "note_reviews": [
+            {
+              "created_at": "2026-11-30T08:33:34.888033+00:00",
+              "draft": {
+                "decision": "include",
+                "evidence": [
+                  {
+                    "id": "e1",
+                    "paragraph_id": "p011",
+                    "quote": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "key_points": [
+                  {
+                    "evidence_ids": [
+                      "e1"
+                    ],
+                    "text": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "limitations": [
+                  "定向去重验证：规划和摘录选择由脚本固定，不是自主研究摘要。"
+                ],
+                "reason": "Directed archival test of an exact source quotation",
+                "summary": [
+                  {
+                    "evidence_ids": [
+                      "e1"
+                    ],
+                    "text": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "tags": [
+                  "directed-verification"
+                ],
+                "title": "真实来源重复归档验证 · 原文摘录"
+              },
+              "review": {
+                "stage": "queued",
+                "status": "pending"
+              }
+            },
+            {
+              "created_at": "2026-11-30T08:33:34.891207+00:00",
+              "draft": {
+                "decision": "include",
+                "evidence": [
+                  {
+                    "id": "e1",
+                    "paragraph_id": "p011",
+                    "quote": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "key_points": [
+                  {
+                    "evidence_ids": [
+                      "e1"
+                    ],
+                    "text": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "limitations": [
+                  "定向去重验证：规划和摘录选择由脚本固定，不是自主研究摘要。",
+                  "Source statements have not been independently verified.",
+                  "HTML extraction can omit layout, interactive or hidden content."
+                ],
+                "reason": "Directed archival test of an exact source quotation",
+                "summary": [
+                  {
+                    "evidence_ids": [
+                      "e1"
+                    ],
+                    "text": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "tags": [
+                  "directed-verification"
+                ],
+                "title": "真实来源重复归档验证 · 原文摘录"
+              },
+              "review": {
+                "stage": "semantic",
+                "status": "pending"
+              }
+            },
+            {
+              "created_at": "2026-11-30T08:33:43.154176+00:00",
+              "draft": {
+                "decision": "include",
+                "evidence": [
+                  {
+                    "id": "e1",
+                    "paragraph_id": "p011",
+                    "quote": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "key_points": [
+                  {
+                    "evidence_ids": [
+                      "e1"
+                    ],
+                    "text": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "limitations": [
+                  "定向去重验证：规划和摘录选择由脚本固定，不是自主研究摘要。",
+                  "Source statements have not been independently verified.",
+                  "HTML extraction can omit layout, interactive or hidden content."
+                ],
+                "reason": "Directed archival test of an exact source quotation",
+                "summary": [
+                  {
+                    "evidence_ids": [
+                      "e1"
+                    ],
+                    "text": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:"
+                  }
+                ],
+                "tags": [
+                  "directed-verification"
+                ],
+                "title": "真实来源重复归档验证 · 原文摘录"
+              },
+              "review": {
+                "claims": [
+                  {
+                    "claim_id": "summary:0",
+                    "reason": "The cited quote exactly states the 2023 release, sourcing from resolved GitHub issues across 12 open-source Python repositories, pairing with corresponding PRs, and that each problem has two sets of tests for evaluating generated code changes.",
+                    "verdict": "supported"
+                  },
+                  {
+                    "claim_id": "key_points:0",
+                    "reason": "The cited quote exactly states the 2023 release, sourcing from resolved GitHub issues across 12 open-source Python repositories, pairing with corresponding PRs, and that each problem has two sets of tests for evaluating generated code changes.",
+                    "verdict": "supported"
+                  }
+                ],
+                "human_reviewed": false,
+                "limitations_consistent": true,
+                "limitations_reason": "The limitations describe the archival/extraction context and lack of independent verification; they do not say that any retained claim was omitted or unavailable.",
+                "model": "gpt-5.6-terra",
+                "passed": true,
+                "review_type": "automated_model_review",
+                "stage": "semantic",
+                "status": "passed"
+              }
+            }
+          ],
+          "summary": [],
+          "note_path": "topics/ba0a8756-2903-4bed-b8b3-c7053467d4ff/notes/c2241af5-1c52-43b4-bf11-8e7d305216bc.md",
+          "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+          "title": "Fixed public OpenAI source"
+        }
+      ]
+    }
+  ],
+  "fresh_read_attempts": 2,
+  "live_review_attempts": 2,
+  "document_count": 1,
+  "version_count": 1,
+  "duplicate_verified": true
+}

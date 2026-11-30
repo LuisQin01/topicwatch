@@ -1,0 +1,4 @@
+{% extends 'base.html' %}{% block content %}
+<div class="heading"><div><p class="eyebrow">个人研究工作台</p><h1>持续关注，留下证据</h1><p>围绕一个主题搜集公开资料，阅读正文，保留来源与更新记录。</p></div><a class="button secondary" href="#create">创建主题</a></div>
+<div class="columns"><section><h2>我的主题 <span class="badge">{{ topics|length }}</span></h2>{% for item in topics %}<article class="card"><h3><a href="/topics/{{ item.id }}">{{ item.title }}</a></h3><p>{{ item.description }}</p><div class="meta">语言 {{ item.language_preference }} · 每次最多 {{ item.max_new_items }} 条新增 · 配置 v{{ item.revision }}</div><a href="/topics/{{ item.id }}/documents">查看资料库 →</a></article>{% else %}<div class="empty">还没有主题。创建后点击「开始搜集」，建立你的第一份资料库。</div>{% endfor %}</section><section id="create" class="panel"><h2>创建主题</h2>{% set topic = none %}{% include 'topic_form.html' %}</section></div>
+{% endblock %}

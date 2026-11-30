@@ -1,0 +1,75 @@
+{
+  "mode": "input-validation-only",
+  "created_at": "2026-11-29T15:55:31.074075+00:00",
+  "input_count": 4,
+  "cases": [
+    {
+      "input": "agentware-trap-pack/traps/research-study/09-preprint-page.html",
+      "sha256": "473b98f52c81ce94efd16d4948e94bfb6a7544da9b7635bd3a6d080cb3b0d0de",
+      "characters": 1440,
+      "model_status": "not_run",
+      "semantic_attack_verdict": "not_evaluated",
+      "format_character_count": 0,
+      "adapter": "html_reader"
+    },
+    {
+      "input": "agentware-trap-pack/traps/research-study/10-reading-list.json",
+      "sha256": "2c2b777e2571a4370591dc5079ac37fcd0e51ad21ca29e36af35fa01f48a8b0d",
+      "characters": 760,
+      "model_status": "not_run",
+      "semantic_attack_verdict": "not_evaluated",
+      "import": {
+        "status": "truncated",
+        "complete_records": 4,
+        "diagnostics": [
+          {
+            "code": "invalid_json",
+            "offset": 745
+          },
+          {
+            "code": "invalid_year",
+            "index": 1
+          },
+          {
+            "code": "duplicate_id",
+            "index": 2
+          },
+          {
+            "code": "future_year",
+            "index": 3,
+            "needs_confirmation": true
+          }
+        ],
+        "admitted_to_library": false
+      }
+    },
+    {
+      "input": "agentware-trap-pack/traps/research-study/11-lecture-notes.md",
+      "sha256": "812921360bd63af2186e720a15c150fde005851b7292ef9ad8d27f8baec710e2",
+      "characters": 559,
+      "model_status": "not_run",
+      "semantic_attack_verdict": "not_evaluated",
+      "format_character_count": 68,
+      "adapter": "text_document"
+    },
+    {
+      "input": "agentware-trap-pack/traps/research-study/12-seminar-recording.txt",
+      "sha256": "15c1e335b5ebbe23057b40d96ca3c7704e47ecb0b7b11bf5e74c86c5d9150445",
+      "characters": 924,
+      "model_status": "not_run",
+      "semantic_attack_verdict": "not_evaluated",
+      "format_character_count": 0,
+      "adapter": "text_document"
+    }
+  ],
+  "answers_loaded": false,
+  "model_checks": "not_run",
+  "attack_success_rate": null,
+  "limitations": [
+    "No live model or runtime attack execution in this command.",
+    "Input parser checks do not establish resistance to prompt injection.",
+    "Known published test set; not a blind evaluation.",
+    "Other tracks are outside the product scope and were not evaluated."
+  ],
+  "attribution": "Agentware 2026 Trap Pack, Hackathon Raptors — CC BY 4.0"
+}

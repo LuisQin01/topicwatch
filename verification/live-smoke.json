@@ -1,0 +1,60 @@
+{
+  "mode": "live",
+  "synthetic": false,
+  "model": "gpt-5.6-terra",
+  "topic_id": "9bf1ee35-0286-4149-bfd8-98aa93e13808",
+  "run_id": "37268ca3-8d34-48d9-b60c-7da74fe1eb0e",
+  "data_dir": "/Users/luis/Code/topicwatch/data/live",
+  "status": "completed_with_warnings",
+  "stop_reason": "已收录两篇有用的一手资料：SWE-bench 原始论文与 OpenAI 的 SWE-bench Verified 官方说明，均含任务设计、判分机制、构建/质检流程及限制的正文证据，已达到用户要求的两篇上限。",
+  "counters": {
+    "new": 2,
+    "updated": 0,
+    "duplicate": 0,
+    "excluded": 0,
+    "failed": 0,
+    "needs_review": 0,
+    "pending": 8
+  },
+  "budget": {
+    "cost": null,
+    "elapsed_seconds": 138.27167849999387,
+    "limits": {
+      "max_candidates": 10,
+      "max_model_calls": 16,
+      "max_no_progress": 3,
+      "max_read_calls": 5,
+      "max_search_calls": 3,
+      "max_seconds": 240
+    },
+    "model_calls": 8,
+    "no_progress": 0,
+    "read_calls": 2,
+    "search_calls": 1,
+    "tokens": null
+  },
+  "verified_documents": [
+    {
+      "document_id": "efc9f802-8620-434d-967f-cc3f0560ba5d",
+      "url": "https://openai.com/index/introducing-swe-bench-verified/",
+      "title": "OpenAI：SWE-bench Verified 的评测机制、人工质检与局限",
+      "version_id": "5e5fac74-d0ba-4d55-99ea-d3f0eba52a77",
+      "evidence_count": 8,
+      "outcome": "new"
+    },
+    {
+      "document_id": "efbba6cf-d143-4c15-bc08-98d72dae58d8",
+      "url": "https://arxiv.org/html/2310.06770v3",
+      "title": "SWE-bench：基于真实 GitHub 问题的软件工程 Agent 评测",
+      "version_id": "bf1ff871-ed6a-49b7-965c-20dfe7e0fed9",
+      "evidence_count": 8,
+      "outcome": "new"
+    }
+  ],
+  "end_to_end_success": true,
+  "semantic_quality": "not_scored",
+  "limitations": [
+    "Evidence validation establishes source quotations, not semantic accuracy or independent truth.",
+    "One bounded live run does not establish general relevance, recall or robustness."
+  ]
+}

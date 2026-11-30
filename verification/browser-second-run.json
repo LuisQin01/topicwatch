@@ -1,0 +1,120 @@
+{
+  "budget": {
+    "cost": null,
+    "elapsed_seconds": 0.36655949999112636,
+    "limits": {
+      "max_candidates": 20,
+      "max_model_calls": 30,
+      "max_no_progress": 3,
+      "max_read_calls": 12,
+      "max_search_calls": 5,
+      "max_seconds": 600
+    },
+    "model_calls": 11,
+    "no_progress": 0,
+    "read_calls": 5,
+    "search_calls": 1,
+    "tokens": null
+  },
+  "config_snapshot": {
+    "allowed_domains": [],
+    "created_at": "2026-11-29T16:15:45.595635+00:00",
+    "description": "搜集可复现的 Agent 评测方法、实验记录与可靠性测试，优先中文",
+    "id": "b29e6705-dbc0-4cec-965f-3cfbff2edc2f",
+    "language_preference": "any",
+    "max_new_items": 5,
+    "revision": 1,
+    "title": "AI Agent 评测 · 验收",
+    "updated_at": "2026-11-29T16:15:45.595643+00:00"
+  },
+  "created_at": "2026-11-29T16:17:06.781495+00:00",
+  "ended_at": "2026-11-29T16:17:07.165169+00:00",
+  "heartbeat_at": "2026-11-29T16:17:07.168108+00:00",
+  "id": "918584f2-4bed-4fd2-a9bb-22ac2e816796",
+  "last_error": null,
+  "mode": "fixture",
+  "model": "synthetic-fixture",
+  "phase": "finalizing",
+  "provider": "FixtureProvider",
+  "started_at": "2026-11-29T16:17:06.801554+00:00",
+  "status": "completed_with_warnings",
+  "stop_reason": "合成候选已处理完毕；结果仅验证离线流程。",
+  "topic_id": "b29e6705-dbc0-4cec-965f-3cfbff2edc2f",
+  "counters": {
+    "new": 0,
+    "updated": 0,
+    "duplicate": 3,
+    "excluded": 1,
+    "failed": 1,
+    "needs_review": 0,
+    "pending": 0
+  },
+  "items": [
+    {
+      "candidate_id": "17e44518-fb77-4ca3-9290-86d5f1f7545b",
+      "document_id": "cee22214-b941-4697-9f63-e02e9f86a77c",
+      "outcome": "duplicate",
+      "reason": "合成资料展示了主题研究的记录与核验方法。",
+      "run_id": "918584f2-4bed-4fd2-a9bb-22ac2e816796",
+      "version_id": "4e1d7961-b5ce-4db2-bbb2-45ba040fa32c",
+      "summary": [],
+      "note_path": "topics/b29e6705-dbc0-4cec-965f-3cfbff2edc2f/notes/cee22214-b941-4697-9f63-e02e9f86a77c.md",
+      "url": "https://fixture.example/methods",
+      "title": "合成示例：评测方法"
+    },
+    {
+      "candidate_id": "e6771e54-5a8a-4a7f-ad6f-3abc9387f1e6",
+      "document_id": "e1a3b051-149b-40d2-8843-16b9ff39d0ce",
+      "outcome": "duplicate",
+      "reason": "合成资料展示了主题研究的记录与核验方法。",
+      "run_id": "918584f2-4bed-4fd2-a9bb-22ac2e816796",
+      "version_id": "92d2c29c-3901-43c5-a636-1ea89d77f592",
+      "summary": [],
+      "note_path": "topics/b29e6705-dbc0-4cec-965f-3cfbff2edc2f/notes/e1a3b051-149b-40d2-8843-16b9ff39d0ce.md",
+      "url": "https://fixture.example/reproducibility",
+      "title": "合成示例：复现记录"
+    },
+    {
+      "candidate_id": "2b2da875-859a-46dd-855a-000d0f7264ab",
+      "document_id": "cee22214-b941-4697-9f63-e02e9f86a77c",
+      "outcome": "duplicate",
+      "reason": "合成资料展示了主题研究的记录与核验方法。",
+      "run_id": "918584f2-4bed-4fd2-a9bb-22ac2e816796",
+      "version_id": "4e1d7961-b5ce-4db2-bbb2-45ba040fa32c",
+      "summary": [],
+      "note_path": "topics/b29e6705-dbc0-4cec-965f-3cfbff2edc2f/notes/cee22214-b941-4697-9f63-e02e9f86a77c.md",
+      "url": "https://fixture.example/methods-mirror",
+      "title": "合成示例：评测方法"
+    },
+    {
+      "candidate_id": "4f25137a-c707-4f77-91f1-e3c6f6f93c54",
+      "document_id": null,
+      "outcome": "excluded",
+      "reason": "合成食谱未涉及目标研究主题。",
+      "run_id": "918584f2-4bed-4fd2-a9bb-22ac2e816796",
+      "version_id": null,
+      "summary": [],
+      "note_path": null,
+      "url": "https://fixture.example/cooking",
+      "title": "合成示例：蔬菜汤"
+    },
+    {
+      "candidate_id": "c45981ff-24eb-4f88-aee9-be8ded040ec0",
+      "document_id": null,
+      "outcome": "failed",
+      "reason": "Read failed: ValueError",
+      "run_id": "918584f2-4bed-4fd2-a9bb-22ac2e816796",
+      "version_id": null,
+      "summary": [],
+      "note_path": null,
+      "url": "https://fixture.example/unavailable",
+      "title": "合成示例：读取失败"
+    }
+  ],
+  "pending": [],
+  "app_version": "0.1.0",
+  "limitations": [
+    "Evidence quotes are not independent factual verification."
+  ],
+  "trace_path": "runs/918584f2-4bed-4fd2-a9bb-22ac2e816796/trace.jsonl"
+}

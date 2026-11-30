@@ -1,0 +1,72 @@
+{
+  "mode": "fixture",
+  "fresh_venv": true,
+  "cold_download": false,
+  "elapsed_seconds": 1.494,
+  "data_dir": "/Users/luis/.hermes/cache/scratch/topicwatch-install-1w2mjojb/data",
+  "sqlite_integrity": "ok",
+  "notes": 2,
+  "memberships": 2,
+  "runs": [
+    {
+      "id": "84966e23-f4cb-408e-ac6d-b711efb8df5a",
+      "status": "completed_with_warnings",
+      "counters": {
+        "new": 2,
+        "updated": 0,
+        "duplicate": 1,
+        "excluded": 1,
+        "failed": 1,
+        "needs_review": 0,
+        "pending": 0
+      },
+      "budget": {
+        "cost": null,
+        "elapsed_seconds": 0.3824048329843208,
+        "limits": {
+          "max_candidates": 20,
+          "max_model_calls": 30,
+          "max_no_progress": 3,
+          "max_read_calls": 12,
+          "max_search_calls": 5,
+          "max_seconds": 600
+        },
+        "model_calls": 11,
+        "no_progress": 0,
+        "read_calls": 5,
+        "search_calls": 1,
+        "tokens": null
+      }
+    },
+    {
+      "id": "cd4fb4f2-acd9-4dad-9181-9363c8a18494",
+      "status": "completed_with_warnings",
+      "counters": {
+        "new": 0,
+        "updated": 0,
+        "duplicate": 3,
+        "excluded": 1,
+        "failed": 1,
+        "needs_review": 0,
+        "pending": 0
+      },
+      "budget": {
+        "cost": null,
+        "elapsed_seconds": 0.3313207090832293,
+        "limits": {
+          "max_candidates": 20,
+          "max_model_calls": 30,
+          "max_no_progress": 3,
+          "max_read_calls": 12,
+          "max_search_calls": 5,
+          "max_seconds": 600
+        },
+        "model_calls": 11,
+        "no_progress": 0,
+        "read_calls": 5,
+        "search_calls": 1,
+        "tokens": null
+      }
+    }
+  ]
+}

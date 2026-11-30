@@ -1,0 +1,123 @@
+{
+  "mode": "fixture",
+  "synthetic": true,
+  "topic_id": "5812229f-5ec5-4d67-8c50-5a7990113778",
+  "runs": [
+    {
+      "budget": {
+        "cost": null,
+        "elapsed_seconds": 0.3824048329843208,
+        "limits": {
+          "max_candidates": 20,
+          "max_model_calls": 30,
+          "max_no_progress": 3,
+          "max_read_calls": 12,
+          "max_search_calls": 5,
+          "max_seconds": 600
+        },
+        "model_calls": 11,
+        "no_progress": 0,
+        "read_calls": 5,
+        "search_calls": 1,
+        "tokens": null
+      },
+      "config_snapshot": {
+        "allowed_domains": [],
+        "created_at": "2026-11-29T17:01:09.247636+00:00",
+        "description": "搜集可复现的 AI Agent 评测方法与可靠性实验；fixture 模式只使用明确标注的合成测试资料。",
+        "id": "5812229f-5ec5-4d67-8c50-5a7990113778",
+        "language_preference": "any",
+        "max_new_items": 5,
+        "revision": 1,
+        "title": "AI Agent 评测",
+        "updated_at": "2026-11-29T17:01:09.247949+00:00"
+      },
+      "created_at": "2026-11-29T17:01:09.251909+00:00",
+      "ended_at": "2026-11-29T17:01:09.641685+00:00",
+      "heartbeat_at": "2026-11-29T17:01:09.643175+00:00",
+      "id": "84966e23-f4cb-408e-ac6d-b711efb8df5a",
+      "last_error": null,
+      "last_tool_result": {
+        "code": "ValueError",
+        "message": "Source read failed",
+        "tool": "read_source"
+      },
+      "mode": "fixture",
+      "model": "synthetic-fixture",
+      "phase": "finalizing",
+      "provider": "FixtureProvider",
+      "started_at": "2026-11-29T17:01:09.260769+00:00",
+      "status": "completed_with_warnings",
+      "stop_reason": "合成候选已处理完毕；结果仅验证离线流程。",
+      "topic_id": "5812229f-5ec5-4d67-8c50-5a7990113778",
+      "counters": {
+        "new": 2,
+        "updated": 0,
+        "duplicate": 1,
+        "excluded": 1,
+        "failed": 1,
+        "needs_review": 0,
+        "pending": 0
+      }
+    },
+    {
+      "budget": {
+        "cost": null,
+        "elapsed_seconds": 0.3313207090832293,
+        "limits": {
+          "max_candidates": 20,
+          "max_model_calls": 30,
+          "max_no_progress": 3,
+          "max_read_calls": 12,
+          "max_search_calls": 5,
+          "max_seconds": 600
+        },
+        "model_calls": 11,
+        "no_progress": 0,
+        "read_calls": 5,
+        "search_calls": 1,
+        "tokens": null
+      },
+      "config_snapshot": {
+        "allowed_domains": [],
+        "created_at": "2026-11-29T17:01:09.247636+00:00",
+        "description": "搜集可复现的 AI Agent 评测方法与可靠性实验；fixture 模式只使用明确标注的合成测试资料。",
+        "id": "5812229f-5ec5-4d67-8c50-5a7990113778",
+        "language_preference": "any",
+        "max_new_items": 5,
+        "revision": 1,
+        "title": "AI Agent 评测",
+        "updated_at": "2026-11-29T17:01:09.247949+00:00"
+      },
+      "created_at": "2026-11-29T17:01:09.655252+00:00",
+      "ended_at": "2026-11-29T17:01:09.992248+00:00",
+      "heartbeat_at": "2026-11-29T17:01:09.993800+00:00",
+      "id": "cd4fb4f2-acd9-4dad-9181-9363c8a18494",
+      "last_error": null,
+      "last_tool_result": {
+        "code": "ValueError",
+        "message": "Source read failed",
+        "tool": "read_source"
+      },
+      "mode": "fixture",
+      "model": "synthetic-fixture",
+      "phase": "finalizing",
+      "provider": "FixtureProvider",
+      "started_at": "2026-11-29T17:01:09.662478+00:00",
+      "status": "completed_with_warnings",
+      "stop_reason": "合成候选已处理完毕；结果仅验证离线流程。",
+      "topic_id": "5812229f-5ec5-4d67-8c50-5a7990113778",
+      "counters": {
+        "new": 0,
+        "updated": 0,
+        "duplicate": 3,
+        "excluded": 1,
+        "failed": 1,
+        "needs_review": 0,
+        "pending": 0
+      }
+    }
+  ],
+  "dedupe_verified": true,
+  "data_dir": "/Users/luis/.hermes/cache/scratch/topicwatch-install-1w2mjojb/data"
+}

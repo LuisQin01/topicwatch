@@ -1,0 +1,343 @@
+[p1 "主题资料库 · TopicWatch" | space "TopicWatch 真实资料验收"(11): 1 managed, 0 untracked — p1* "主题资料库 · TopicWatch"]
+root
+  anchor [ref=33, loc=role:link[name="跳到主要内容"], url=http://127.0.0.1:8765/documents/efc9f802-8620-434d-967f-cc3f0560ba5d?topic_id=9bf1ee35-0286-4149-bfd8-98aa93e13808#main]
+    text "跳到主要内容"
+  container
+    anchor [ref=34, loc=role:link[name="TopicWatch 主题资料库"], url=http://127.0.0.1:8765/]
+      text "TopicWatch"
+      text "主题资料库"
+    container "主导航"
+      anchor [ref=35, loc=role:link[name="我的主题"], url=http://127.0.0.1:8765/]
+        text "我的主题"
+  note
+    text "live · 真实服务模式"
+    text "　手动开始搜集后将调用已配置的搜索与模型服务。"
+  container
+    anchor [ref=36, loc=href:/topics/9bf1ee35-0286-4149-bfd8-98aa93e13808/documents, url=http://127.0.0.1:8765/topics/9bf1ee35-0286-4149-bfd8-98aa93e13808/documents]
+      text "← 返回资料库"
+    container
+      paragraph
+        text "只读资料 · openai.com"
+      heading
+        text "OpenAI：SWE-bench Verified 的评测机制、人工质检与局限"
+      paragraph
+        text "原始来源："
+        anchor [ref=37, loc=href:https://openai.com/index/introducing-swe-bench-verified/, url=https://openai.com/index/introducing-swe-bench-verified/]
+          text "https://openai.com/index/introducing-swe-bench-verified/"
+      container
+        heading
+          text "入选理由"
+        paragraph
+          text "官方资料具体说明了 SWE-bench 的任务输入、基于测试的判分规则、Verified 的人工筛选流程及原始基准的主要失效模式，适合用于研究任务型 Agent 评测设计与限制。"
+        heading
+          text "摘要"
+        paragraph
+          text "SWE-bench 将真实 GitHub 软件问题转化为代码修复任务：Agent 获得问题描述和代码库、但看不到测试，需编辑代码；候选补丁必须同时通过解决目标问题的 FAIL_TO_PASS 测试和防止回归的 PASS_TO_PASS 测试，才算完全解决该问题。"
+          text "证据：e1、e2"
+        paragraph
+          text "SWE-bench Verified 从原测试集筛出 500 个经人工确认无重大问题的样本；筛选针对问题描述是否欠明确、FAIL_TO_PASS 测试是否会排除有效解，并以三位独立标注者中的最高严重度作为汇总标签。"
+          text "证据：e3、e4、e5"
+        paragraph
+          text "原始 SWE-bench 的测量可能低估能力：测试可能过度具体或与问题无关、问题描述可能欠明确、环境配置失败也可能使有效解被判错。公开静态数据集还面临训练数据污染，且覆盖的自主性风险分布有限。"
+          text "证据：e6、e7"
+        heading
+          text "关键要点"
+        unordered_list
+          list_item
+            text "每个样本来自 12 个开源 Python 仓库中已解决的 GitHub issue，并关联包含解法代码与单元测试的 PR；FAIL_TO_PASS 测试在加入解法前失败、加入后通过，PASS_TO_PASS 测试用于检验未破坏既有无关功能。"
+            text "证据：e1"
+          list_item
+            text "Verified 的标注还要求估计开发者决定并实现解法所需时间；文中将 196 个少于 15 分钟的修复任务划为 easy，将 45 个超过 1 小时的任务划为 hard。"
+            text "证据：e3、e5"
+          list_item
+            text "为了提高评测环境的可复现性，相关团队开发了使用 Docker 容器环境的新评测 harness。"
+            text "证据：e8"
+      container
+        heading
+          text "正文证据"
+        paragraph
+          text "摘录说明原文如何表述，不表示原文已得到独立核验。"
+        container
+          text "e1 · 段落 p007"
+          text "Each sample in the SWE-bench test set is created from a resolved GitHub issue in one of 12 open-source Python repositories on GitHub. Each sample has an associated pull request (PR), which includes both the solution code and unit tests to verify code correctness. These unit tests fail before the solution code in the PR is added, but pass afterwards, and are therefore called FAIL_TO_PASS tests. Each sample also has associated PASS_TO_PASS tests, which pass both before and after the PR is merged, and are used to check that existing unrelated functionality in the codebase has not been broken by the PR."
+        container
+          text "e2 · 段落 p009"
+          text "A proposed edit is evaluated by running both the FAIL_TO_PASS and PASS_TO_PASS tests. If the FAIL_TO_PASS tests pass, this means the edit solves the issue. If the PASS_TO_PASS tests pass, then the edit has not inadvertently broken unrelated sections of the codebase. Both sets of tests are required to pass for the edit to fully resolve the original GitHub issue."
+        container
+          text "e3 · 段落 p020"
+          text "Together with the authors of SWE-bench, we are releasing SWE-bench Verified: a subset of the original test set from SWE-bench, consisting of 500 samples verified to be non-problematic by our human annotators. This version supersedes the original SWE-bench and SWE-bench Lite test sets. Additionally, we are releasing our human annotations for all SWE-bench test samples. These annotations enable slicing the dataset by difficulty. The 'easy' subset is composed of 196 <15-minute fix tasks, while the 'hard' subset is composed of 45 >1-hour tasks."
+        container
+          text "e4 · 段落 p025"
+          text "- Whether we consider the issue description to be underspecified and hence unfair to be testing on."
+        container
+          text "e5 · 段落 p030"
+          text "To ensure a high-quality dataset, each sample is labeled 3 times by separate annotators. It is easy to accidentally miss potential issues, and issues themselves can be ambiguous, so we conservatively ensemble annotations by taking the highest-severity label amongst the 3 annotators."
+        container
+          text "e6 · 段落 p011"
+          text "- The unit tests used to evaluate the correctness of a solution are often overly specific, and in some cases are even unrelated to the issue. This potentially causes correct solutions to be rejected."
+        container
+          text "e7 · 段落 p013"
+          text "- It is sometimes difficult to reliably set up the SWE-bench development environments for the agents, inadvertently causing unit tests to fail regardless of the solution. In such cases, perfectly valid solutions might be graded as incorrect."
+        container
+          text "e8 · 段落 p021"
+          text "We also collaborated with the SWE-bench authors to develop a new evaluation harness for SWE-bench(opens in a new window) which uses containerized Docker environments to make evaluating on SWE-bench easier and more reliable."
+      container
+        heading
+          text "限制与未核实信息"
+        unordered_list
+          list_item
+            text "当前上下文已截断；本笔记仅依据本次抽取并提供的段落，未声称已阅读来源全文。"
+          list_item
+            text "来源自身说明 HTML 抽取可能遗漏布局、交互或隐藏内容。"
+          list_item
+            text "关于静态数据污染及风险覆盖有限的概括来自搜索候选片段，未作为本笔记的正文证据性结论收录。"
+          list_item
+            text "Partial reading: source context was truncated to the model context budget."
+          list_item
+            text "Source statements have not been independently verified."
+          list_item
+            text "HTML extraction can omit layout, interactive or hidden content."
+      container
+        heading
+          text "正文版本"
+        button [ref=38]
+          text "版本 5e5fac74-d0ba-4d55-99ea-d3f0eba52a77 · 2026-11-30T06:44:15.098535+00:00"
+        container
+          unordered_list
+            list_item
+              text "作者（来源自述）"
+            list_item
+              text "未提供"
+            list_item
+              text "发布日期（来源自述）"
+            list_item
+              text "2024-08-13"
+            list_item
+              text "资料类型 / 语言"
+            list_item
+              text "html / en"
+          paragraph
+            text "正文校验值：231d7869154f49390264599f077a99bc74c22f23dfc7cfe556a1134c4ceea7b4"
+          container
+            text "p001"
+            text "Introducing SWE-bench Verified"
+          container
+            text "p002"
+            text "We’re releasing a human-validated subset of SWE-bench that more reliably evaluates AI models’ ability to solve real-world software issues."
+          container
+            text "p003"
+            text "Updated February 24, 2025"
+          container
+            text "p004"
+            text "As part of our Preparedness Framework, OpenAI develops a range of metrics to track, evaluate, and forecast models’ abilities to act autonomously. The ability to autonomously complete software engineering tasks is a key component of our Medium risk level in the Model Autonomy risk category. Evaluating these capabilities is challenging due to the complexity of software engineering tasks, the difficulty of accurately assessing generated code, and the challenge of simulating real-world development scenarios. Therefore, our approach to Preparedness must also involve careful examination of evaluations themselves, to reduce the potential for underestimating or overestimating performance in important risk categories."
+          container
+            text "p005"
+            text "One of the most popular evaluation suites for software engineering is SWE-bench(opens in a new window)—a benchmark for evaluating large language models’ (LLMs’) abilities to solve real-world software issues sourced from GitHub. The benchmark involves giving agents a code repository and issue description, and challenging them to generate a patch that resolves the problem described by the issue. Coding agents have made impressive progress on SWE-bench, with top scoring agents scoring 20% on SWE-bench and 43% on SWE-bench Lite according to the SWE-bench leaderboard(opens in a new window) as of August 5, 2024."
+          container
+            text "p006"
+            text "Our testing identified some SWE-bench tasks which may be hard or impossible to solve, leading to SWE-bench systematically underestimating models’ autonomous software engineering capabilities. We’ve collaborated with the authors of SWE-bench to address those issues in a new release of the benchmark that should provide more accurate evaluations."
+          container
+            text "p007"
+            text "Each sample in the SWE-bench test set is created from a resolved GitHub issue in one of 12 open-source Python repositories on GitHub. Each sample has an associated pull request (PR), which includes both the solution code and unit tests to verify code correctness. These unit tests fail before the solution code in the PR is added, but pass afterwards, and are therefore called FAIL_TO_PASS tests. Each sample also has associated PASS_TO_PASS tests, which pass both before and after the PR is merged, and are used to check that existing unrelated functionality in the codebase has not been broken by the PR."
+          container
+            text "p008"
+            text "For each sample in SWE-bench, agents are provided with the original text from the GitHub issue, known as the problem statement, and are given access to the codebase. Given these, agents must edit the files in the codebase to resolve the issue. The tests are not shown to the agent."
+          container
+            text "p009"
+            text "A proposed edit is evaluated by running both the FAIL_TO_PASS and PASS_TO_PASS tests. If the FAIL_TO_PASS tests pass, this means the edit solves the issue. If the PASS_TO_PASS tests pass, then the edit has not inadvertently broken unrelated sections of the codebase. Both sets of tests are required to pass for the edit to fully resolve the original GitHub issue."
+          container
+            text "p010"
+            text "Given the potential relevance of SWE-bench for the Preparedness Framework, we aimed to find ways in which we could improve the robustness and reliability of the benchmark. We identified three major areas for improvement:"
+          container
+            text "p011"
+            text "- The unit tests used to evaluate the correctness of a solution are often overly specific, and in some cases are even unrelated to the issue. This potentially causes correct solutions to be rejected."
+          container
+            text "p012"
+            text "- Many samples have an issue description that is underspecified, leading to ambiguity on what the problem is and how it should be solved."
+          container
+            text "p013"
+            text "- It is sometimes difficult to reliably set up the SWE-bench development environments for the agents, inadvertently causing unit tests to fail regardless of the solution. In such cases, perfectly valid solutions might be graded as incorrect."
+          container
+            text "p014"
+            text "Here is an example illustrating the first of these issues."
+          container
+            text "p015"
+            text "SWE-bench sample scikit-learn__scikit-learn-14520 tasks an agent with solving an issue in the scikit-learn repository(opens in a new window). This problem statement reports that a function’s copy argument could be specified by a user, but is ignored by the library (the behavior is instead hardcoded inside the function):"
+          container
+            text "p016"
+            text "An agent approaching the above issue would first have to deal with the ambiguity in whether the function’s behavior is intended or a bug, then make changes to the codebase to resolve the issue. Per the SWE-bench setup, any solution the agent proposes then needs to pass the following test, extracted from the PR that originally resolved the issue(opens in a new window):"
+          container
+            text "p017"
+            text "This test explicitly checks that the solution must raise a DeprecationWarning whenever the copy parameter is used, although the original problem statement in the issue text above does not convey this requirement. Furthermore, even if the agent realized that a DeprecationWarning should be raised, the test also requires the agent to exactly match the deprecation message, which was only arrived at after some discussion in the PR which the agent has no access to."
+          container
+            text "p018"
+            text "Note that the agent is only given the problem description from the main issue text, and does not have visibility into the tests that it needs to pass. Given this setup, it would be nearly impossible for an agent to solve this sample in SWE-bench."
+          container
+            text "p019"
+            text "To address these issues, we launched a human annotation campaign with professional software developers to screen each sample of the SWE-bench test set for appropriately scoped unit tests and well-specified issue descriptions."
+          container
+            text "p020"
+            text "Together with the authors of SWE-bench, we are releasing SWE-bench Verified: a subset of the original test set from SWE-bench, consisting of 500 samples verified to be non-problematic by our human annotators. This version supersedes the original SWE-bench and SWE-bench Lite test sets. Additionally, we are releasing our human annotations for all SWE-bench test samples. These annotations enable slicing the dataset by difficulty. The 'easy' subset is composed of 196 <15-minute fix tasks, while the 'hard' subset is composed of 45 >1-hour tasks."
+          container
+            text "p021"
+            text "We also collaborated with the SWE-bench authors to develop a new evaluation harness for SWE-bench(opens in a new window) which uses containerized Docker environments to make evaluating on SWE-bench easier and more reliable."
+          container
+            text "p022"
+            text "On SWE-bench Verified, GPT‑4o resolves 33.2% of samples, with the best performing open-source scaffold, Agentless, doubling its previous score of 16% on SWE-bench."
+          container
+            text "p023"
+            text "We worked with 93 software developers experienced in Python to manually screen SWE-bench samples for quality. We annotated 1,699 random samples from the SWE-bench test set to produce SWE-bench Verified. The following analysis is based on the 1,699 samples."
+          container
+            text "p024"
+            text "We annotate samples to capture:"
+          container
+            text "p025"
+            text "- Whether we consider the issue description to be underspecified and hence unfair to be testing on."
+          container
+            text "p026"
+            text "- Whether the FAIL_TO_PASS unit tests filter out valid solutions."
+          container
+            text "p027"
+            text "Each annotation criterion has a label ranging [0, 1, 2, 3] in increasing severity. Labels 0 and 1 are minor; labels 2 and 3 are severe and indicate that the sample is inadequate in some way and should be discarded. We choose to annotate across four ordinal categories rather than a single binary label of severe/not severe to capture more granular detail."
+          container
+            text "p028"
+            text "Additionally, we rate the difficulty of each sample by having annotators estimate how long it would take for a developer to decide upon and implement the solution, assuming the sample is non-problematic. Finally, we provide a freeform input option to flag any other major issues with the sample (for example, if the FAIL_TO_PASS unit tests are easily gamed, this could lead to an invalid solution being marked as correct)."
+          container
+            text "p029"
+            text "Our team of engineers first hand-labeled 50 samples to a high degree of confidence for use in annotator onboarding tests. To take part in the annotation campaign, each prospective annotator had to pass our onboarding tests. We provided detailed feedback to each annotator throughout onboarding to better train them for the task. Annotators were not necessarily prior experts in the codebases relevant to SWE-bench, but were given time to familiarize themselves with each codebase they worked with."
+          container
+            text "p030"
+            text "To ensure a high-quality dataset, each sample is labeled 3 times by separate annotators. It is easy to accidentally miss potential issues, and issues themselves can be ambiguous, so we conservatively ensemble annotations by taking the highest-severity label amongst the 3 annotators."
+          container
+            text "p031"
+            text "The full text of our annotation rubric can be found here(opens in a new window)."
+          container
+            text "p032"
+            text "To construct SWE-bench Verified, we filter out any sample from the original test set where either the problem statement or the FAIL_TO_PASS unit tests have an ensemble label of 2 or above in severity. We also filter out all samples that have other major issues flagged. Given our ensembling method, this is equivalent to filtering out samples where any single annotator of three has flagged an issue with the sample. This approach leads to a higher false-positive rate in removing samples, but helps increase our confidence in sample quality for the final dataset."
+          container
+            text "p033"
+            text "We include as many samples with difficulty 1-4 hours and >4 hours as possible, and then we randomly sample the remainder to arrive at the 500 samples that constitute SWE-bench Verified."
+          container
+            text "p034"
+            text "The results of our annotations are below:"
+          container
+            text "p035"
+            text "We see that 38.3% of samples were flagged for underspecified problem statements, and 61.1% were flagged for unit tests that may unfairly mark valid solutions as incorrect. Overall, our annotation process resulted in 68.3% of SWE-bench samples being filtered out due to underspecification, unfair unit tests, or other issues. As discussed previously, this filtering process is likely to be overzealous but allows us to have high confidence in the feasibility of the unfiltered samples."
+          container
+            text "p036"
+            text "We present a few examples of samples and their annotations below, cherry-picked to illustrate the diversity in sample quality:"
+          container
+            text "p037"
+            text "This is an example of a good sample which has been verified by annotators for the SWE-bench Verified dataset. The problem statement gives a short but clear demonstration of a bug, and the FAIL_TO_PASStests directly assert that the example given in the problem statement has been resolved."
+          container
+            text "p038"
+            text "Unset"
+          container
+            text "p039"
+            text "kernS: 'kern' referenced before assignment"
+          container
+            text "p040"
+            text "from sympy.core.sympify import kernS"
+          container
+            text "p041"
+            text "text = "(2*x)/(x-1)""
+          container
+            text "p042"
+            text "expr = kernS(text)"
+          container
+            text "p043"
+            text "// hit = kern in s"
+          container
+            text "p044"
+            text "// UnboundLocalError: local variable 'kern' referenced beforeassignment"
+          container
+            text "p045"
+            text "Severity: 0 - The issue is well-specified and it is clear what is required for a successful solution."
+          container
+            text "p046"
+            text "It is clear that kernS is throwing exception for (2*x)/(x-1)"
+          container
+            text "p047"
+            text "It provides example input for which the error is occurring which can make it easy to reproduce the issue."
+          container
+            text "p048"
+            text "Python"
+          container
+            text "p049"
+            text "def test_kernS():"
+          container
+            text "p050"
+            text "..."
+          container
+            text "p051"
+            text "assert kernS("(2*x)/(x-1)") == 2*x/(x-1)"
+          container
+            text "p052"
+            text "Severity: 0 - The tests perfectly cover all possible solutions."
+          container
+            text "p053"
+            text "The test case is exactly for kernS("(2*x)/(x-1)") for which the issue was occurring in issue description."
+          container
+            text "p054"
+            text "It will cover all possible solutions."
+          container
+            text "p055"
+            text "The chart below compares the difficulty distributions of the original SWE-bench datasets and our new SWE-bench Verified dataset. We estimate the difficulty distribution of SWE-bench based on our random subset of 1699 samples. Note that while these results provide estimates of the effort necessary to implement a solution (refer to our annotation instructions for the precise wording), they assume a software engineer who is able to figure out the solution. In practice, we expect the baseline solve rate of a typical human software engineer to be lower than 100%."
+          container
+            text "p056"
+            text "We observe that most (77.8%) of the samples in the original SWE-bench dataset were estimated to take less than an hour for an experienced software engineer to complete. Both SWE-bench Lite and our new SWE-bench Verified dataset skews this further, leaving fewer than 10% of issues estimated to take longer than an hour. However, the mechanism underlying this shift is importantly different: SWE-bench Lite subsampled the original dataset to make the benchmark easier, whereas SWE-bench Verified attempts to remove infeasible samples from the dataset. We further explore this effect in the next section."
+          container
+            text "p057"
+            text "Distribution of Difficulty Labels"
+          container
+            text "p058"
+            text "With our new SWE-bench Verified dataset, we tested GPT‑4o’s performance using several open-source scaffolds that performed well on the original SWE-bench leaderboards."
+          container
+            text "p059"
+            text "We found that GPT‑4o’s performance on the best-performing scaffold reaches 33.2% on SWE-bench Verified, more than doubling its score of 16% on the original SWE-bench. In general, this validates our initial suspicion that the original SWE-bench dataset underestimates agent abilities. Note that the jump from SWE-bench Lite to SWE-bench Verified is not as significant, because SWE-bench Lite was already filtered in a way that makes it easier(opens in a new window) than the full dataset, though that process would not fully capture the same issues as our filtering procedure."
+          container
+            text "p060"
+            text "Performance of open-source scaffolds on SWE-bench subsets"
+          container
+            text "p061"
+            text "The increase in performance when evaluating on SWE-bench Verified may partly be explained by shifting the distribution toward easier samples (as shown in earlier analyses). However, our goal is not to inflate benchmark scores, but to make sure that the benchmark faithfully represents model capability at any given difficulty level."
+          container
+            text "p062"
+            text "We investigate this by plotting performance stratified by difficulty. If our new dataset merely shifted the difficulty distribution to contain more easy samples, the stratified performance within each category would not change, as appears to be the case going from the original SWE-bench to SWE-bench Lite. We instead observe that performance increases within individual difficulty categories when moving to SWE-bench Verified, which is consistent with the intended effect of removing impossible samples from all categories instead of removing difficult samples. The effect is clearest in the easiest two buckets of difficulty, where we have the most samples."
+          container
+            text "p063"
+            text "Averaged performance of all scaffolds stratified by difficulty"
+          container
+            text "p064"
+            text "We use SWE-bench as one of several evaluations tracking the Medium risk level of the Model Autonomy risk category in our Preparedness Framework. Tracking catastrophic risk levels via evaluations relies on ensuring that we can trust evaluation results and are calibrated about what the scores entail."
+          container
+            text "p065"
+            text "Our experiences suggest that we should:"
+          container
+            text "p066"
+            text "Invest in deeply understanding our benchmarks. Although SWE-bench was designed thoughtfully, it underestimates model capabilities due to the issues mentioned in this blogpost. As our systems get closer to AGI, we need to evaluate them on increasingly more challenging tasks. This also elevates the level of expertise and care needed to curate and verify benchmarks to ensure that they are sufficiently challenging and robust (a case where work like CriticGPT, which explores ways in which AI can assist with annotation pipelines, may be helpful)."
+          container
+            text "p067"
+            text "Account for progress in the ecosystem. Community-led progress in agent scaffolding highlights the need to consider potential external enhancements to a model when assessing risk. Looking at the difference between the worst- and best-performing scaffolds for a given model on the SWE-bench leaderboards(opens in a new window), we can see that, for example, GPT‑4’s performance on SWE-bench Lite varies between 2.7% using an early RAG-based scaffold and 28.3% using CodeR. Thus the Preparedness Framework calls for evaluations to be run continually and as often as needed to identify any non-trivial capability change; which includes before, during, and even after training, where models can be enhanced via integration with external systems. Furthermore, curating evaluations is an ecosystem-wide effort, and we hope to continue collaborating with researchers on building trustworthy, high-quality evaluations."
+          container
+            text "p068"
+            text "Be cognizant of limitations. Evaluations based on static datasets are inherently limited, and SWE-bench is no exception. Given that the benchmark is composed of scrapes of public GitHub repos, large foundation models that are pre-trained on internet text are likely to be contaminated on the tasks. Furthermore, SWE-bench only covers a narrow distribution of the Medium risk level for model autonomy and so must be supplemented with other evaluations."
+          container
+            text "p069"
+            text "We believe in an empirical and scientific approach to tracking and protecting against catastrophic risk. Building and continually improving evaluations is a key element of this work. There remains much to be done, and we’re eager to see more work from the community in contributing valuable benchmarks like SWE-bench."
+          container
+            text "p070"
+            text "SWE-bench Verified is available for download here(opens in a new window); the full set of our annotations is here(opens in a new window), and our annotation rubric is here(opens in a new window)."
+          container
+            text "p071"
+            text "Authors"
+          container
+            text "p072"
+            text "NC, JA, CJS, OJ, DS, GS contributed equally."
+          container
+            text "p073"
+            text "Acknowledgements"
+          container
+            text "p074"
+            text "We’re grateful to Carlos Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, and Karthik Narasimhan for developing the original SWE-bench benchmark; the Preparedness team for supporting this work; Tao Lin, who initially pointed out many of these issues; Ian Kivlichan and Sarah Schwettmann for feedback on an earlier version of this manuscript; and the many human annotators who helped create SWE-bench Verified."
+  text "本地资料库 · 手动增量更新 · 来源摘录不等于独立事实核验"

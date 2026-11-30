@@ -1,0 +1,195 @@
+[p1 "主题资料库 · TopicWatch" | space "TopicWatch P1 验收"(15): 1 managed, 0 untracked — p1* "主题资料库 · TopicWatch"]
+root
+  anchor [ref=17, loc=href:/topics/3b2d750d-37d0-4a2a-990a-7d3522a4895b/workspace#main, url=http://127.0.0.1:8766/topics/3b2d750d-37d0-4a2a-990a-7d3522a4895b/workspace#main]
+    text "跳到主要内容"
+  container
+    anchor [ref=18, loc=role:link[name="TopicWatch 主题资料库"], url=http://127.0.0.1:8766/]
+      text "TopicWatch"
+      text "主题资料库"
+    container "主导航"
+      anchor [ref=19, loc=role:link[name="我的主题"], url=http://127.0.0.1:8766/]
+        text "我的主题"
+  text "fixture · 离线流程模式"
+  text "　搜索使用合成材料，导入使用上传原文；不调用外部搜索或模型，仅验证软件流程。"
+  container
+    anchor [ref=20, loc=href:/topics/3b2d750d-37d0-4a2a-990a-7d3522a4895b, url=http://127.0.0.1:8766/topics/3b2d750d-37d0-4a2a-990a-7d3522a4895b]
+      text "← 返回主题"
+    heading
+      text "P1 本地验收 · 资料管理"
+    paragraph
+      text "设置更新计划、导入已有材料、检索正文并整理相似资料。每次运行仍保留原预算、来源和审查历史。"
+    container
+      heading
+        text "定时更新"
+      paragraph
+        text "仅在本地服务运行时执行。服务关闭期间不会运行；重启后错过的周期最多补一次。提醒只显示在应用内。"
+      form
+        container
+          checkbox [ref=21, loc=css:input[name="enabled"]]
+          text "启用定时更新"
+        text "间隔（分钟，至少15分钟）"
+        spinbutton [ref=22, loc=css:input[name="interval_minutes"]]
+          text "30"
+        text "下次执行时间（本地时间，可留空）"
+        textbox [ref=23, loc=css:input[name="next_run_at"]]
+          spinbutton "年" [ref=24]
+            text "年"
+          text "/"
+          spinbutton "月" [ref=25]
+            text "月"
+          text "/"
+          spinbutton "日" [ref=26]
+            text "日"
+          spinbutton "小时" [ref=27]
+            text "--"
+          text ":"
+          spinbutton "分钟" [ref=28]
+            text "--"
+        container
+          checkbox [ref=29, loc=css:input[name="check_links"]]
+          text "每次同时检查已归档来源的链接"
+        button [ref=30, loc=role:button[name="保存计划"]]
+          text "保存计划"
+        alert
+      paragraph
+        text "已暂停 · 下次：2026/11/30 19:15:03"
+        anchor [ref=66, loc=href:/runs/510ee263-d1a6-49cb-8011-66a8346a2618, url=http://127.0.0.1:8766/runs/510ee263-d1a6-49cb-8011-66a8346a2618]
+          text "查看最近定时运行"
+      heading
+        text "到期提醒"
+      form
+        text "提醒内容"
+        textbox [ref=32, loc=css:input[name="title"]]
+        text "到期时间（本地时间）"
+        textbox [ref=33, loc=css:input[name="due_at"]]
+          spinbutton "年" [ref=34]
+            text "年"
+          text "/"
+          spinbutton "月" [ref=35]
+            text "月"
+          text "/"
+          spinbutton "日" [ref=36]
+            text "日"
+          spinbutton "小时" [ref=37]
+            text "--"
+          text ":"
+          spinbutton "分钟" [ref=38]
+            text "--"
+        button [ref=39, loc=role:button[name="添加提醒"]]
+          text "添加提醒"
+        alert
+      unordered_list
+        list_item
+          text "核对导入资料 · 2020/1/1 08:00:00 · 已处理"
+    container
+      heading
+        text "搜索来源"
+      paragraph
+        text "配置仅影响之后的新运行。搜索结果仍须读取正文并接受笔记审查。RSS 每次轮换读取一个订阅源，由模型筛选相关内容。fixture 模式不访问外部来源。"
+      form
+        text "来源"
+        combobox [ref=40, loc=css:select[name="provider"]]
+          text "arXiv · 论文"
+        text "RSS / Atom 地址（每行一个）"
+        textbox [ref=41, loc=css:textarea[name="feed_urls"]]
+          text "https://example.org/feed.xml"
+        button [ref=42, loc=role:button[name="保存来源"]]
+          text "保存来源"
+        alert
+      heading
+        text "导入资料"
+      paragraph
+        text "上传阅读清单、Markdown 或文本型 PDF。先查看解析结果，再启动筛选与归档；原文件不会替代已存草稿。PDF不超过10 MiB、40页。"
+      form
+        text "材料类型"
+        combobox [ref=43, loc=css:select[name="kind"]]
+          text "PDF 文档"
+        text "选择文件"
+        textbox [ref=44, loc=css:input[name="file"]]
+          button [ref=45]
+            text "选择文件"
+          text "upload-fixture.pdf"
+        button [ref=46, loc=role:button[name="解析并预览"]]
+          text "解析并预览"
+        alert
+      heading
+        text "导入预览"
+      text "upload-fixture.pdf · 1 个候选 · 2 个段落 upload-fixture.pdf Synthetic browser upload fixture. This is not a real research claim. Synthetic browser upload fixture. This is not a real research claim."
+      button [ref=60, loc=role:button[name="按当前模式处理并归档"]]
+        text "按当前模式处理并归档"
+      heading
+        text "近期导入"
+      unordered_list
+        list_item
+          text "upload-fixture.pdf · pdf"
+          button [ref=61, loc=role:button[name="查看并继续"]]
+            text "查看并继续"
+          text "·"
+          anchor [ref=62, loc=role:link[name="下载原件"], url=http://127.0.0.1:8766/api/topics/3b2d750d-37d0-4a2a-990a-7d3522a4895b/imports/9de70f32-4996-43e5-a6d3-95790c90dec2/original]
+            text "下载原件"
+        list_item
+          text "reading-fixture.md · reading_list"
+          anchor [ref=63, loc=href:/runs/c24ef2ff-75ba-437c-9629-4fe0eda07745, url=http://127.0.0.1:8766/runs/c24ef2ff-75ba-437c-9629-4fe0eda07745]
+            text "查看运行"
+          text "· 旧导入仅保留解析结果"
+        list_item
+          text "upload-fixture.pdf · pdf"
+          anchor [ref=64, loc=href:/runs/408ad682-6ca2-4685-b456-c120143a1097, url=http://127.0.0.1:8766/runs/408ad682-6ca2-4685-b456-c120143a1097]
+            text "查看运行"
+          text "· 旧导入仅保留解析结果"
+        list_item
+          text "upload-fixture.md · markdown"
+          anchor [ref=65, loc=href:/runs/2b57630f-6324-494b-98a6-24bd794ccaf1, url=http://127.0.0.1:8766/runs/2b57630f-6324-494b-98a6-24bd794ccaf1]
+            text "查看运行"
+          text "· 旧导入仅保留解析结果"
+    container
+      heading
+        text "正文全文检索"
+      form
+        text "在当前正文、标题和笔记中搜索"
+        searchbox [ref=50, loc=css:input[name="query"]]
+        button [ref=51, loc=role:button[name="搜索全文"]]
+          text "搜索全文"
+        alert
+    container
+      container
+        heading
+          text "相似资料与语义分组"
+        paragraph
+          text "近似重复比较正文相似度；语义分组使用模型判断。两者都保留原件，分组可清除；相似不代表事实相同。"
+        container
+          button [ref=52, loc=role:button[name="检查近似重复"]]
+            text "检查近似重复"
+          button [ref=53, loc=role:button[name="用模型生成分组"]]
+            text "用模型生成分组"
+          button [ref=54, loc=role:button[name="清除分组"]]
+            text "清除分组"
+        paragraph
+          text "每次语义分组最多20份资料、一次模型请求；更多资料会明确标记未覆盖。资料版本变化后旧分组会标记过期。"
+        paragraph
+          text "尚未执行（fixture模式不调用模型，分组需至少两份资料）"
+      container
+        heading
+          text "来源状态与质量标签"
+        paragraph
+          text "链接可访问不代表内容真实。来源自述、程序观察与用户标注分别保存；更换正文版本后旧标注会提示过期。"
+        button [ref=55, loc=role:button[name="检查来源链接"]]
+          text "检查来源链接"
+        paragraph
+          text "每次最多10份资料、20次请求、60秒；优先检查最久未检查的资料。"
+        text "fixture 模式未发送网络请求 · 2026/11/30 18:45:03 已处理 0 份 · 0 次请求 · 其余 0 份尚未处理"
+        form
+          text "选择资料"
+          combobox [ref=56, loc=css:select[name="document_id"]]
+            text "upload-fixture.md"
+          text "用户质量标注"
+          combobox [ref=57, loc=css:select[name="label"]]
+            text "需要核验"
+          text "标注依据"
+          textbox [ref=58, loc=css:textarea[name="note"]]
+            text "P1修复后浏览器核验：资料A独立标注"
+          button [ref=59, loc=role:button[name="保存用户标注"]]
+            text "保存用户标注"
+          alert
+        text "程序观察：来源未独立核验、缺少作者、缺少发布日期、本地上传、有已记录的限制 用户标注：需要核验 依据：P1修复后浏览器核验：资料A独立标注 链接：未检查 标签记录观察或用户判断，不证明内容真实。"
+  text "本地资料库 · 手动与定时增量更新 · 来源摘录不等于独立事实核验"

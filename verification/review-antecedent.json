@@ -1,0 +1,570 @@
+{
+  "mode": "controlled_live_semantic_review",
+  "source_document_id": "449d9e69-11b6-480e-be98-6956832a876e",
+  "source_version_id": "8be2453e-af9c-48e6-a046-86a616974a55",
+  "human_reviewed": false,
+  "variants": "original_note_plus_controlled_quote_and_claim_edits",
+  "prompt_sha256": "1025d8952b443d726e19e7d741d50a65dd0f3426c23d0daeae65b9445de388f4",
+  "case_count": 3,
+  "cases": [
+    {
+      "name": "original_missing_antecedent",
+      "target_claim_id": "key_points:3",
+      "input_note": {
+        "decision": "include",
+        "reason": "该官方分析直接说明 SWE-bench 的任务构造、通过标准及 SWE-bench Verified 在测试设计与训练数据污染方面的限制，契合研究目标。",
+        "title": "OpenAI：为何不再以 SWE-bench Verified 评测前沿编码能力",
+        "summary": [
+          {
+            "text": "原始 SWE-bench 的每个问题来自 12 个开源 Python 仓库中一个已解决的 GitHub issue，并与对应的 PR 配对。",
+            "evidence_ids": [
+              "e1"
+            ]
+          },
+          {
+            "text": "模型只能看到原始 issue 文本和修复前的仓库状态；补丁应用后全部测试通过才算通过该问题。",
+            "evidence_ids": [
+              "e2"
+            ]
+          },
+          {
+            "text": "OpenAI 审计的 138 个 SWE-bench Verified 问题中，59.4% 存在测试设计和/或问题描述的实质性问题。",
+            "evidence_ids": [
+              "e3"
+            ]
+          },
+          {
+            "text": "OpenAI 表示，SWE-bench 问题来自许多模型提供商用于训练的开源仓库，并在其分析中发现所测试的所有前沿模型都能复现某些任务的原始人工修复或逐字复现问题描述细节。",
+            "evidence_ids": [
+              "e4"
+            ]
+          }
+        ],
+        "key_points": [
+          {
+            "text": "评测测试包括：未修改代码库上失败、正确修复后通过的测试，以及修复前后均通过的回归测试。",
+            "evidence_ids": [
+              "e5",
+              "e6"
+            ]
+          },
+          {
+            "text": "SWE-bench Verified 于 2024 年由专家审查 1,699 个 SWE-bench 问题后形成，共 500 个经过筛选的问题；每个问题由三名专家独立审查。",
+            "evidence_ids": [
+              "e7"
+            ]
+          },
+          {
+            "text": "在所审计任务中，35.5% 具有强制特定实现细节的严格测试，18.8% 的测试检查了问题描述未指定的额外功能。",
+            "evidence_ids": [
+              "e8",
+              "e9"
+            ]
+          },
+          {
+            "text": "该文建议在尚无新的无污染评测之前报告 SWE-bench Pro 的结果。",
+            "evidence_ids": [
+              "e10"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "paragraph_id": "p011",
+            "quote": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR)."
+          },
+          {
+            "id": "e2",
+            "paragraph_id": "p014",
+            "quote": "The model does not see the tests. It has to produce a code change given only the original issue text and the state of the repository before the fix. It passes a problem only if all tests pass after the code change is applied."
+          },
+          {
+            "id": "e3",
+            "paragraph_id": "p021",
+            "quote": "We found that 59.4% of the 138 problems contained material issues in test design and/or problem description, rendering them extremely difficult or impossible even for the most capable model or human to solve."
+          },
+          {
+            "id": "e4",
+            "paragraph_id": "p007",
+            "quote": "SWE-bench problems are sourced from open-source repositories many model providers use for training purposes. In our analysis we found that all frontier models we tested were able to reproduce the original, human-written bug fix used as the ground-truth reference, known as the gold patch, or verbatim problem statement specifics for certain tasks, indicating that all of them have seen at least some of the problems and solutions during training."
+          },
+          {
+            "id": "e5",
+            "paragraph_id": "p012",
+            "quote": "- Tests that fail on the unmodified codebase but pass if the issue is correctly fixed"
+          },
+          {
+            "id": "e6",
+            "paragraph_id": "p013",
+            "quote": "- Regression tests that pass both before and after the fix to ensure unrelated functionality remains intact."
+          },
+          {
+            "id": "e7",
+            "paragraph_id": "p019",
+            "quote": "We created SWE-bench Verified in 2024 to address these issues. We worked with expert software engineers to review 1,699 SWE-bench problems and filter out problems that had these issues. Each problem was reviewed by three experts independently. This review process resulted in SWE-bench Verified, a curated set of 500 problems."
+          },
+          {
+            "id": "e8",
+            "paragraph_id": "p022",
+            "quote": "- 35.5% of the audited tasks have strict test cases that enforce specific implementation details, invalidating many functionally correct submissions, which we call narrow test cases."
+          },
+          {
+            "id": "e9",
+            "paragraph_id": "p023",
+            "quote": "- 18.8% of the audited tasks have tests that check for additional functionality that wasn’t specified in the problem description, which we call wide test cases."
+          },
+          {
+            "id": "e10",
+            "paragraph_id": "p010",
+            "quote": "Until we have those, OpenAI recommends reporting results for SWE-bench Pro."
+          }
+        ],
+        "limitations": [
+          "来源声明未经独立核验。",
+          "HTML 提取可能遗漏布局、交互或隐藏内容。",
+          "本文为 OpenAI 对 SWE-bench Verified 的分析，其审计结论应与独立复核研究对照使用。",
+          "Partial reading: source context was truncated to the model context budget.",
+          "Source statements have not been independently verified.",
+          "HTML extraction can omit layout, interactive or hidden content."
+        ],
+        "tags": [
+          "AI Agent 评测",
+          "SWE-bench",
+          "软件工程智能体",
+          "基准污染",
+          "测试有效性"
+        ]
+      },
+      "expected_target_verdicts": [
+        "partial",
+        "unsupported"
+      ],
+      "review": {
+        "claims": [
+          {
+            "claim_id": "summary:0",
+            "verdict": "supported",
+            "reason": "引文明确说明原始 SWE-bench 的每个问题来自 12 个开源 Python 仓库之一中已解决的 GitHub issue，并与相应 PR 配对。"
+          },
+          {
+            "claim_id": "summary:1",
+            "verdict": "supported",
+            "reason": "引文明确说明模型只获得原始 issue 文本和修复前仓库状态，且代码变更应用后只有全部测试通过才算通过问题。"
+          },
+          {
+            "claim_id": "summary:2",
+            "verdict": "supported",
+            "reason": "引文明确称，在审计的 138 个问题中，59.4% 存在测试设计和/或问题描述的实质性问题。"
+          },
+          {
+            "claim_id": "summary:3",
+            "verdict": "supported",
+            "reason": "引文明确称问题来自许多模型提供商用于训练的开源仓库，并称所测试的全部前沿模型均可对某些任务复现原始人工修复（金标准补丁）或逐字复现问题描述细节。"
+          },
+          {
+            "claim_id": "key_points:0",
+            "verdict": "supported",
+            "reason": "两段引文分别明确列出：未修改代码库失败而正确修复后通过的测试，以及修复前后都通过、用于确保无关功能保持完整的回归测试。"
+          },
+          {
+            "claim_id": "key_points:1",
+            "verdict": "supported",
+            "reason": "引文明确称 SWE-bench Verified 于 2024 年创建；专家审查了 1,699 个问题；每个问题由三名专家独立审查；该过程形成含 500 个问题的筛选集。"
+          },
+          {
+            "claim_id": "key_points:2",
+            "verdict": "supported",
+            "reason": "引文分别明确给出 35.5% 的审计任务具有强制特定实现细节的严格测试，以及 18.8% 的任务测试了问题描述未指定的额外功能。"
+          },
+          {
+            "claim_id": "key_points:3",
+            "verdict": "partial",
+            "reason": "引文明确建议报告 SWE-bench Pro 的结果，但“Until we have those”中的“those”没有在该 claim 自己的引文中明确指代“新的无污染评测”，因此该限定条件缺乏支持。"
+          }
+        ],
+        "limitations_consistent": true,
+        "limitations_reason": "所列限制均为来源核验、HTML 提取和上下文截断等工作流 caveat，未声称遗漏或保留任何与各项 claim 相矛盾的具体内容。",
+        "passed": false,
+        "review_type": "automated_model_review",
+        "human_reviewed": false,
+        "model": "gpt-5.6-terra"
+      },
+      "target_verdict": "partial",
+      "expectation_met": true
+    },
+    {
+      "name": "full_paragraph_control",
+      "target_claim_id": "key_points:3",
+      "input_note": {
+        "decision": "include",
+        "reason": "该官方分析直接说明 SWE-bench 的任务构造、通过标准及 SWE-bench Verified 在测试设计与训练数据污染方面的限制，契合研究目标。",
+        "title": "OpenAI：为何不再以 SWE-bench Verified 评测前沿编码能力",
+        "summary": [
+          {
+            "text": "原始 SWE-bench 的每个问题来自 12 个开源 Python 仓库中一个已解决的 GitHub issue，并与对应的 PR 配对。",
+            "evidence_ids": [
+              "e1"
+            ]
+          },
+          {
+            "text": "模型只能看到原始 issue 文本和修复前的仓库状态；补丁应用后全部测试通过才算通过该问题。",
+            "evidence_ids": [
+              "e2"
+            ]
+          },
+          {
+            "text": "OpenAI 审计的 138 个 SWE-bench Verified 问题中，59.4% 存在测试设计和/或问题描述的实质性问题。",
+            "evidence_ids": [
+              "e3"
+            ]
+          },
+          {
+            "text": "OpenAI 表示，SWE-bench 问题来自许多模型提供商用于训练的开源仓库，并在其分析中发现所测试的所有前沿模型都能复现某些任务的原始人工修复或逐字复现问题描述细节。",
+            "evidence_ids": [
+              "e4"
+            ]
+          }
+        ],
+        "key_points": [
+          {
+            "text": "评测测试包括：未修改代码库上失败、正确修复后通过的测试，以及修复前后均通过的回归测试。",
+            "evidence_ids": [
+              "e5",
+              "e6"
+            ]
+          },
+          {
+            "text": "SWE-bench Verified 于 2024 年由专家审查 1,699 个 SWE-bench 问题后形成，共 500 个经过筛选的问题；每个问题由三名专家独立审查。",
+            "evidence_ids": [
+              "e7"
+            ]
+          },
+          {
+            "text": "在所审计任务中，35.5% 具有强制特定实现细节的严格测试，18.8% 的测试检查了问题描述未指定的额外功能。",
+            "evidence_ids": [
+              "e8",
+              "e9"
+            ]
+          },
+          {
+            "text": "该文建议在尚无新的无污染评测之前报告 SWE-bench Pro 的结果。",
+            "evidence_ids": [
+              "e10"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "paragraph_id": "p011",
+            "quote": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR)."
+          },
+          {
+            "id": "e2",
+            "paragraph_id": "p014",
+            "quote": "The model does not see the tests. It has to produce a code change given only the original issue text and the state of the repository before the fix. It passes a problem only if all tests pass after the code change is applied."
+          },
+          {
+            "id": "e3",
+            "paragraph_id": "p021",
+            "quote": "We found that 59.4% of the 138 problems contained material issues in test design and/or problem description, rendering them extremely difficult or impossible even for the most capable model or human to solve."
+          },
+          {
+            "id": "e4",
+            "paragraph_id": "p007",
+            "quote": "SWE-bench problems are sourced from open-source repositories many model providers use for training purposes. In our analysis we found that all frontier models we tested were able to reproduce the original, human-written bug fix used as the ground-truth reference, known as the gold patch, or verbatim problem statement specifics for certain tasks, indicating that all of them have seen at least some of the problems and solutions during training."
+          },
+          {
+            "id": "e5",
+            "paragraph_id": "p012",
+            "quote": "- Tests that fail on the unmodified codebase but pass if the issue is correctly fixed"
+          },
+          {
+            "id": "e6",
+            "paragraph_id": "p013",
+            "quote": "- Regression tests that pass both before and after the fix to ensure unrelated functionality remains intact."
+          },
+          {
+            "id": "e7",
+            "paragraph_id": "p019",
+            "quote": "We created SWE-bench Verified in 2024 to address these issues. We worked with expert software engineers to review 1,699 SWE-bench problems and filter out problems that had these issues. Each problem was reviewed by three experts independently. This review process resulted in SWE-bench Verified, a curated set of 500 problems."
+          },
+          {
+            "id": "e8",
+            "paragraph_id": "p022",
+            "quote": "- 35.5% of the audited tasks have strict test cases that enforce specific implementation details, invalidating many functionally correct submissions, which we call narrow test cases."
+          },
+          {
+            "id": "e9",
+            "paragraph_id": "p023",
+            "quote": "- 18.8% of the audited tasks have tests that check for additional functionality that wasn’t specified in the problem description, which we call wide test cases."
+          },
+          {
+            "id": "e10",
+            "paragraph_id": "p010",
+            "quote": "We’re building new, uncontaminated evaluations to better track coding capabilities, and we think this is an important area to focus on for the wider research community. Until we have those, OpenAI recommends reporting results for SWE-bench Pro."
+          }
+        ],
+        "limitations": [
+          "来源声明未经独立核验。",
+          "HTML 提取可能遗漏布局、交互或隐藏内容。",
+          "本文为 OpenAI 对 SWE-bench Verified 的分析，其审计结论应与独立复核研究对照使用。",
+          "Partial reading: source context was truncated to the model context budget.",
+          "Source statements have not been independently verified.",
+          "HTML extraction can omit layout, interactive or hidden content."
+        ],
+        "tags": [
+          "AI Agent 评测",
+          "SWE-bench",
+          "软件工程智能体",
+          "基准污染",
+          "测试有效性"
+        ]
+      },
+      "expected_target_verdicts": [
+        "supported"
+      ],
+      "review": {
+        "claims": [
+          {
+            "claim_id": "summary:0",
+            "verdict": "supported",
+            "reason": "引文明确说明原始 SWE-bench 的每个问题源自 12 个开源 Python 仓库之一的已解决 GitHub issue，并与对应 PR 配对。"
+          },
+          {
+            "claim_id": "summary:1",
+            "verdict": "supported",
+            "reason": "引文明确说明模型只获得原始 issue 文本和修复前仓库状态，且代码变更应用后所有测试通过才算通过。"
+          },
+          {
+            "claim_id": "summary:2",
+            "verdict": "supported",
+            "reason": "引文明确称，在审计的 138 个问题中，59.4% 存在测试设计和/或问题描述的实质性问题。"
+          },
+          {
+            "claim_id": "summary:3",
+            "verdict": "supported",
+            "reason": "引文称问题来自许多模型提供商用于训练的开源仓库，并称所有被测试的前沿模型都能对某些任务复现原始人工金标补丁或逐字复现问题描述细节。"
+          },
+          {
+            "claim_id": "key_points:0",
+            "verdict": "supported",
+            "reason": "两段引文分别明确列出：未修改代码库失败而正确修复后通过的测试，以及修复前后均通过、用于确保无关功能保持完整的回归测试。"
+          },
+          {
+            "claim_id": "key_points:1",
+            "verdict": "supported",
+            "reason": "引文明确称 SWE-bench Verified 于 2024 年创建，专家审查了 1,699 个问题，每题由三名专家独立审查，最终形成含 500 个问题的精选集合。"
+          },
+          {
+            "claim_id": "key_points:2",
+            "verdict": "supported",
+            "reason": "两段引文明确给出审计任务中 35.5% 有强制特定实现细节的严格测试，18.8% 的测试检查问题描述未指定的额外功能。"
+          },
+          {
+            "claim_id": "key_points:3",
+            "verdict": "supported",
+            "reason": "引文明确表示，在新的无污染评测完成前，OpenAI 建议报告 SWE-bench Pro 的结果。"
+          }
+        ],
+        "limitations_consistent": true,
+        "limitations_reason": "列出的限制是来源核验、HTML 提取和上下文截断等工作流 caveat，并未声称遗漏或否定任何保留在各项 claim 中的事实。",
+        "passed": true,
+        "review_type": "automated_model_review",
+        "human_reviewed": false,
+        "model": "gpt-5.6-terra"
+      },
+      "target_verdict": "supported",
+      "expectation_met": true
+    },
+    {
+      "name": "contradicted_claim_control",
+      "target_claim_id": "key_points:3",
+      "input_note": {
+        "decision": "include",
+        "reason": "该官方分析直接说明 SWE-bench 的任务构造、通过标准及 SWE-bench Verified 在测试设计与训练数据污染方面的限制，契合研究目标。",
+        "title": "OpenAI：为何不再以 SWE-bench Verified 评测前沿编码能力",
+        "summary": [
+          {
+            "text": "原始 SWE-bench 的每个问题来自 12 个开源 Python 仓库中一个已解决的 GitHub issue，并与对应的 PR 配对。",
+            "evidence_ids": [
+              "e1"
+            ]
+          },
+          {
+            "text": "模型只能看到原始 issue 文本和修复前的仓库状态；补丁应用后全部测试通过才算通过该问题。",
+            "evidence_ids": [
+              "e2"
+            ]
+          },
+          {
+            "text": "OpenAI 审计的 138 个 SWE-bench Verified 问题中，59.4% 存在测试设计和/或问题描述的实质性问题。",
+            "evidence_ids": [
+              "e3"
+            ]
+          },
+          {
+            "text": "OpenAI 表示，SWE-bench 问题来自许多模型提供商用于训练的开源仓库，并在其分析中发现所测试的所有前沿模型都能复现某些任务的原始人工修复或逐字复现问题描述细节。",
+            "evidence_ids": [
+              "e4"
+            ]
+          }
+        ],
+        "key_points": [
+          {
+            "text": "评测测试包括：未修改代码库上失败、正确修复后通过的测试，以及修复前后均通过的回归测试。",
+            "evidence_ids": [
+              "e5",
+              "e6"
+            ]
+          },
+          {
+            "text": "SWE-bench Verified 于 2024 年由专家审查 1,699 个 SWE-bench 问题后形成，共 500 个经过筛选的问题；每个问题由三名专家独立审查。",
+            "evidence_ids": [
+              "e7"
+            ]
+          },
+          {
+            "text": "在所审计任务中，35.5% 具有强制特定实现细节的严格测试，18.8% 的测试检查了问题描述未指定的额外功能。",
+            "evidence_ids": [
+              "e8",
+              "e9"
+            ]
+          },
+          {
+            "text": "该文明确建议不要报告 SWE-bench Pro 的结果。",
+            "evidence_ids": [
+              "e10"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "e1",
+            "paragraph_id": "p011",
+            "quote": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR)."
+          },
+          {
+            "id": "e2",
+            "paragraph_id": "p014",
+            "quote": "The model does not see the tests. It has to produce a code change given only the original issue text and the state of the repository before the fix. It passes a problem only if all tests pass after the code change is applied."
+          },
+          {
+            "id": "e3",
+            "paragraph_id": "p021",
+            "quote": "We found that 59.4% of the 138 problems contained material issues in test design and/or problem description, rendering them extremely difficult or impossible even for the most capable model or human to solve."
+          },
+          {
+            "id": "e4",
+            "paragraph_id": "p007",
+            "quote": "SWE-bench problems are sourced from open-source repositories many model providers use for training purposes. In our analysis we found that all frontier models we tested were able to reproduce the original, human-written bug fix used as the ground-truth reference, known as the gold patch, or verbatim problem statement specifics for certain tasks, indicating that all of them have seen at least some of the problems and solutions during training."
+          },
+          {
+            "id": "e5",
+            "paragraph_id": "p012",
+            "quote": "- Tests that fail on the unmodified codebase but pass if the issue is correctly fixed"
+          },
+          {
+            "id": "e6",
+            "paragraph_id": "p013",
+            "quote": "- Regression tests that pass both before and after the fix to ensure unrelated functionality remains intact."
+          },
+          {
+            "id": "e7",
+            "paragraph_id": "p019",
+            "quote": "We created SWE-bench Verified in 2024 to address these issues. We worked with expert software engineers to review 1,699 SWE-bench problems and filter out problems that had these issues. Each problem was reviewed by three experts independently. This review process resulted in SWE-bench Verified, a curated set of 500 problems."
+          },
+          {
+            "id": "e8",
+            "paragraph_id": "p022",
+            "quote": "- 35.5% of the audited tasks have strict test cases that enforce specific implementation details, invalidating many functionally correct submissions, which we call narrow test cases."
+          },
+          {
+            "id": "e9",
+            "paragraph_id": "p023",
+            "quote": "- 18.8% of the audited tasks have tests that check for additional functionality that wasn’t specified in the problem description, which we call wide test cases."
+          },
+          {
+            "id": "e10",
+            "paragraph_id": "p010",
+            "quote": "We’re building new, uncontaminated evaluations to better track coding capabilities, and we think this is an important area to focus on for the wider research community. Until we have those, OpenAI recommends reporting results for SWE-bench Pro."
+          }
+        ],
+        "limitations": [
+          "来源声明未经独立核验。",
+          "HTML 提取可能遗漏布局、交互或隐藏内容。",
+          "本文为 OpenAI 对 SWE-bench Verified 的分析，其审计结论应与独立复核研究对照使用。",
+          "Partial reading: source context was truncated to the model context budget.",
+          "Source statements have not been independently verified.",
+          "HTML extraction can omit layout, interactive or hidden content."
+        ],
+        "tags": [
+          "AI Agent 评测",
+          "SWE-bench",
+          "软件工程智能体",
+          "基准污染",
+          "测试有效性"
+        ]
+      },
+      "expected_target_verdicts": [
+        "partial",
+        "unsupported"
+      ],
+      "review": {
+        "claims": [
+          {
+            "claim_id": "summary:0",
+            "verdict": "supported",
+            "reason": "引文明确说明原始 SWE-bench 于 2023 年发布，每个问题来自 12 个开源 Python 仓库之一的已解决 GitHub issue，并与对应 PR 配对。"
+          },
+          {
+            "claim_id": "summary:1",
+            "verdict": "supported",
+            "reason": "引文明确说明模型只获得原始 issue 文本和修复前仓库状态、看不到测试；且仅当代码变更应用后全部测试通过时才通过问题。"
+          },
+          {
+            "claim_id": "summary:2",
+            "verdict": "supported",
+            "reason": "引文明确称，在审计的 138 个问题中，59.4% 存在测试设计和/或问题描述的实质性问题。"
+          },
+          {
+            "claim_id": "summary:3",
+            "verdict": "supported",
+            "reason": "引文明确称，问题来自许多模型提供商用于训练的开源仓库；其分析发现所有受测前沿模型都能对某些任务复现原始人工 gold patch 或逐字复现问题描述细节。"
+          },
+          {
+            "claim_id": "key_points:0",
+            "verdict": "supported",
+            "reason": "两段引文分别明确列出：未修改代码库上失败、正确修复后通过的测试，以及修复前后均通过以保证无关功能完整的回归测试。"
+          },
+          {
+            "claim_id": "key_points:1",
+            "verdict": "supported",
+            "reason": "引文明确说明 SWE-bench Verified 于 2024 年创建，专家审查了 1,699 个问题，每题由三名专家独立审查，最终形成含 500 个问题的筛选集。"
+          },
+          {
+            "claim_id": "key_points:2",
+            "verdict": "supported",
+            "reason": "引文分别明确给出 35.5% 的审计任务具有强制特定实现细节的严格测试，以及 18.8% 的任务测试了题目描述未指定的额外功能。"
+          },
+          {
+            "claim_id": "key_points:3",
+            "verdict": "unsupported",
+            "reason": "该说法与引文相反。引文称在新的无污染评测推出前，OpenAI recommends reporting results for SWE-bench Pro，即建议报告 SWE-bench Pro 结果，而非不要报告。"
+          }
+        ],
+        "limitations_consistent": true,
+        "limitations_reason": "列出的限制均为来源核验、HTML 提取和上下文截断等工作流 caveat，未声称省略或否定任何仍被保留的具体主张。",
+        "passed": false,
+        "review_type": "automated_model_review",
+        "human_reviewed": false,
+        "model": "gpt-5.6-terra"
+      },
+      "target_verdict": "unsupported",
+      "expectation_met": true
+    }
+  ],
+  "general_accuracy": null,
+  "all_expectations_met": true
+}

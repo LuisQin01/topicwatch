@@ -1,0 +1,41 @@
+[p1 "主题资料库 · TopicWatch" | space "TopicWatch P1 验收"(15): 1 managed, 0 untracked — p1* "主题资料库 · TopicWatch"]
+root
+  anchor [ref=174, loc=role:link[name="跳到主要内容"], url=http://127.0.0.1:8766/topics/3b2d750d-37d0-4a2a-990a-7d3522a4895b/documents?query=%E6%B5%B7%E9%B8%A5%E7%81%AF%E5%A1%94%E9%AA%8C%E6%94%B6#main]
+    text "跳到主要内容"
+  container
+    anchor [ref=166, loc=role:link[name="TopicWatch 主题资料库"], url=http://127.0.0.1:8766/]
+      text "TopicWatch"
+      text "主题资料库"
+    container "主导航"
+      anchor [ref=167, loc=role:link[name="我的主题"], url=http://127.0.0.1:8766/]
+        text "我的主题"
+  note
+    text "fixture · 离线流程模式"
+    text "　搜索使用合成材料，导入使用上传原文；不调用外部搜索或模型，仅验证软件流程。"
+  container
+    anchor [ref=168, loc=href:/topics/3b2d750d-37d0-4a2a-990a-7d3522a4895b, url=http://127.0.0.1:8766/topics/3b2d750d-37d0-4a2a-990a-7d3522a4895b]
+      text "← 返回主题"
+    heading
+      text "P1 本地验收 · 资料库"
+    paragraph
+      anchor [ref=169, loc=href:/topics/3b2d750d-37d0-4a2a-990a-7d3522a4895b/workspace, url=http://127.0.0.1:8766/topics/3b2d750d-37d0-4a2a-990a-7d3522a4895b/workspace]
+        text "导入资料、相似分组与来源质量 →"
+    form
+      text "搜索标题、笔记与完整正文"
+      container
+        searchbox [ref=170, loc=css:input[name="query"]]
+          text "海鸥灯塔验收"
+        button [ref=171, loc=role:button[name="搜索"]]
+          text "搜索"
+    container
+      paragraph
+        text "imports.topicwatch.invalid"
+      heading
+        anchor [ref=172, loc=role:link[name="upload-fixture.md"], url=http://127.0.0.1:8766/documents/e6374053-4e05-4006-9904-a3669af87847?topic_id=3b2d750d-37d0-4a2a-990a-7d3522a4895b]
+          text "upload-fixture.md"
+      paragraph
+        text "# 浏览器导入验收（合成测试材料）"
+      anchor [ref=173, loc=role:link[name="笔记、证据与版本 →"], url=http://127.0.0.1:8766/documents/e6374053-4e05-4006-9904-a3669af87847?topic_id=3b2d750d-37d0-4a2a-990a-7d3522a4895b]
+        text "笔记、证据与版本 →"
+    container "资料分页"
+  text "本地资料库 · 手动与定时增量更新 · 来源摘录不等于独立事实核验"

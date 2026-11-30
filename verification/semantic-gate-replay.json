@@ -1,0 +1,358 @@
+{
+  "mode": "controlled_archived_note_replay",
+  "model_reviews": "live",
+  "planning_and_reading": "deterministic_replay",
+  "fresh_search": false,
+  "human_reviewed": false,
+  "case_count": 4,
+  "cases": [
+    {
+      "source_document_id": "efc9f802-8620-434d-967f-cc3f0560ba5d",
+      "source_version_id": "5e5fac74-d0ba-4d55-99ea-d3f0eba52a77",
+      "source_dir": "data/live",
+      "title": "OpenAI：SWE-bench Verified 的评测机制、人工质检与局限",
+      "topic_id": "7ebda7ee-82ce-4425-ae2e-ffb5012057e2",
+      "run_id": "b2651abd-eda6-4851-9cfe-538d499e550b",
+      "status": "completed_with_warnings",
+      "counters": {
+        "new": 0,
+        "updated": 0,
+        "duplicate": 0,
+        "excluded": 0,
+        "failed": 0,
+        "needs_review": 1,
+        "pending": 0
+      },
+      "budget": {
+        "cost": null,
+        "elapsed_seconds": 86.93356191704515,
+        "limits": {
+          "max_candidates": 1,
+          "max_model_calls": 8,
+          "max_no_progress": 3,
+          "max_read_calls": 1,
+          "max_search_calls": 1,
+          "max_seconds": 120
+        },
+        "model_calls": 6,
+        "no_progress": 0,
+        "read_calls": 1,
+        "search_calls": 1,
+        "tokens": null
+      },
+      "review": {
+        "claims": [
+          {
+            "claim_id": "summary:0",
+            "reason": "引文支持样本来自已解决的 GitHub issue、关联代码与测试，以及 FAIL_TO_PASS 和 PASS_TO_PASS 测试均须通过才能完全解决问题。但引文没有明确说明 Agent 看不到测试，也没有完整说明 Agent 获得问题描述和代码库并编辑代码。",
+            "verdict": "partial"
+          },
+          {
+            "claim_id": "summary:1",
+            "reason": "引文支持 Verified 包含 500 个经人工标注确认无问题的样本，并支持检查问题描述是否欠明确，以及每个样本由三名标注者标注并取最高严重度。引文未支持筛选还判断 FAIL_TO_PASS 测试是否会排除有效解。",
+            "verdict": "partial"
+          },
+          {
+            "claim_id": "summary:2",
+            "reason": "引文支持测试可能过度具体或与问题无关，从而拒绝正确解；也支持环境配置失败可能导致有效解被判错。但所引内容没有支持问题描述欠明确、训练数据污染或自主性风险覆盖有限这几项。",
+            "verdict": "partial"
+          },
+          {
+            "claim_id": "key_points:0",
+            "reason": "引文逐项支持样本来自 12 个开源 Python 仓库的已解决 GitHub issue，关联 PR 包含解法代码和单元测试；FAIL_TO_PASS 在加入解法前失败、之后通过，PASS_TO_PASS 用于检查既有无关功能未被破坏。",
+            "verdict": "supported"
+          },
+          {
+            "claim_id": "key_points:1",
+            "reason": "引文支持 196 个少于 15 分钟的任务被划为 easy、45 个超过 1 小时的任务被划为 hard，也支持每个样本由三名独立标注者标注并取最高严重度。但引文没有明确支持标注要求估计开发者决定并实现解法所需时间。",
+            "verdict": "partial"
+          },
+          {
+            "claim_id": "key_points:2",
+            "reason": "引文明确说明团队开发了使用容器化 Docker 环境的新评测 harness，以使 SWE-bench 评测更容易且更可靠。",
+            "verdict": "supported"
+          }
+        ],
+        "human_reviewed": false,
+        "limitations_consistent": false,
+        "limitations_reason": "限制中明确说关于静态数据污染及风险覆盖有限的概括未作为正文证据性结论收录，但 summary:2 仍然保留了这两项表述，因此限制与实际 claims 不一致。",
+        "model": "gpt-5.6-terra",
+        "passed": false,
+        "review_type": "automated_model_review",
+        "stage": "semantic",
+        "status": "failed"
+      },
+      "items": [
+        {
+          "outcome": "needs_review",
+          "reason": "Semantic support review did not pass"
+        }
+      ]
+    },
+    {
+      "source_document_id": "efbba6cf-d143-4c15-bc08-98d72dae58d8",
+      "source_version_id": "bf1ff871-ed6a-49b7-965c-20dfe7e0fed9",
+      "source_dir": "data/live",
+      "title": "SWE-bench：基于真实 GitHub 问题的软件工程 Agent 评测",
+      "topic_id": "5e08b31f-ebcb-45bc-87ac-310b24fca042",
+      "run_id": "e45dc704-8aa8-4144-9e03-4ee28959aff1",
+      "status": "completed_with_warnings",
+      "counters": {
+        "new": 0,
+        "updated": 0,
+        "duplicate": 0,
+        "excluded": 0,
+        "failed": 0,
+        "needs_review": 1,
+        "pending": 0
+      },
+      "budget": {
+        "cost": null,
+        "elapsed_seconds": 25.00931433402002,
+        "limits": {
+          "max_candidates": 1,
+          "max_model_calls": 8,
+          "max_no_progress": 3,
+          "max_read_calls": 1,
+          "max_search_calls": 1,
+          "max_seconds": 120
+        },
+        "model_calls": 5,
+        "no_progress": 0,
+        "read_calls": 1,
+        "search_calls": 1,
+        "tokens": null
+      },
+      "review": {
+        "claims": [
+          {
+            "claim_id": "summary:0",
+            "reason": "e1 supports that models receive an issue description and complete codebase and produce edits represented as patch files; e2 supports patch generation and evaluation with the repository testing framework. Neither cited quote specifically says that associated unit and system tests are executed.",
+            "verdict": "partial"
+          },
+          {
+            "claim_id": "summary:1",
+            "reason": "e3 states that a patch is applied with Unix patch, associated unit and system tests are executed, and an issue is resolved only when application succeeds and all such tests pass; the benchmark metric is the percentage of resolved instances.",
+            "verdict": "supported"
+          },
+          {
+            "claim_id": "summary:2",
+            "reason": "e4 supports repository selection/data scraping, and e5 supports attribute-based filtering of merged PRs that resolve issues and modify tests. The quotes do not establish a third execution-filtering stage, fail-to-pass retention, or exclusion of installation/runtime errors.",
+            "verdict": "partial"
+          },
+          {
+            "claim_id": "summary:3",
+            "reason": "e6 explicitly contrasts SWE-bench with individual-function/class and short-snippet settings, says it requires revisions in multiple locations of a large codebase, and gives averages of 1.7 files, 3.0 functions, and 32.8 added or removed lines.",
+            "verdict": "supported"
+          },
+          {
+            "claim_id": "key_points:0",
+            "reason": "e4 supports collection from 12 popular open-source Python repositories. It does not state that candidate tasks are merged PRs linked to issues and modifying test files, nor that test modifications are used as a signal that the issue was resolved.",
+            "verdict": "partial"
+          },
+          {
+            "claim_id": "key_points:1",
+            "reason": "e5 describes attribute-based filtering based on merged PRs resolving an issue and modifying test files. It does not describe execution filtering, before/after test comparison, fail-to-pass requirements, or exclusion of installation/runtime errors.",
+            "verdict": "unsupported"
+          },
+          {
+            "claim_id": "key_points:2",
+            "reason": "e7 states every instance has at least one fail-to-pass test, 40% have at least two, these test whether the issue was addressed, and a median of 51 additional tests check that prior functionality is maintained.",
+            "verdict": "supported"
+          },
+          {
+            "claim_id": "key_points:3",
+            "reason": "e8 supports the claim that the collection can be continually extended and used to evaluate issues created after a model's training date, with the stated purpose of keeping solutions out of its training corpus. It does not support the additional assertion that actual contamination prevention depends on the chosen task times and specific model training data.",
+            "verdict": "partial"
+          }
+        ],
+        "human_reviewed": false,
+        "limitations_consistent": true,
+        "limitations_reason": "The listed limitations describe extraction, truncation, and verification constraints without claiming that retained statements were omitted or otherwise contradicting the claims.",
+        "model": "gpt-5.6-terra",
+        "passed": false,
+        "review_type": "automated_model_review",
+        "stage": "semantic",
+        "status": "failed"
+      },
+      "items": [
+        {
+          "outcome": "needs_review",
+          "reason": "Semantic support review did not pass"
+        }
+      ]
+    },
+    {
+      "source_document_id": "463946ef-2bc2-48c9-8ec2-6fbe40d3a485",
+      "source_version_id": "f016639a-75ba-4697-8e86-a097d70fac8c",
+      "source_dir": "data/live",
+      "title": "AgentBench：跨八类交互环境评测 LLM Agent",
+      "topic_id": "b0e7e3d7-880b-497f-96ab-43e2f5ae6194",
+      "run_id": "36cdedab-6c75-461a-b0ee-aa9a5ec37ee7",
+      "status": "completed_with_warnings",
+      "counters": {
+        "new": 0,
+        "updated": 0,
+        "duplicate": 0,
+        "excluded": 0,
+        "failed": 0,
+        "needs_review": 1,
+        "pending": 0
+      },
+      "budget": {
+        "cost": null,
+        "elapsed_seconds": 17.67265900003258,
+        "limits": {
+          "max_candidates": 1,
+          "max_model_calls": 8,
+          "max_no_progress": 3,
+          "max_read_calls": 1,
+          "max_search_calls": 1,
+          "max_seconds": 120
+        },
+        "model_calls": 5,
+        "no_progress": 0,
+        "read_calls": 1,
+        "search_calls": 1,
+        "tokens": null
+      },
+      "review": {
+        "claims": [
+          {
+            "claim_id": "summary:0",
+            "reason": "引文明确称 AgentBench 是由 8 个不同环境构成的多维基准，用于评估 LLM 作为 Agent 的推理与决策能力。",
+            "verdict": "supported"
+          },
+          {
+            "claim_id": "summary:1",
+            "reason": "引文支持所有新建或改编数据集被重新设计为供纯文本 LLM 自主操作的交互环境，但仅列出代码类的操作系统、数据库和知识图谱；未支持游戏类和 Web 类这两项分类。",
+            "verdict": "partial"
+          },
+          {
+            "claim_id": "summary:2",
+            "reason": "引文明确将较差的长程推理、决策和指令遵循称为开发可用 LLM Agent 的主要障碍，并说明数据集、环境和集成评测包已发布；另一引文也说明关联数据集、环境及开放工具包可访问。",
+            "verdict": "supported"
+          },
+          {
+            "claim_id": "key_points:0",
+            "reason": "所引文字仅支持代码类包括操作系统、数据库和知识图谱，未提供游戏类的数字卡牌、横向思维谜题、House-Holding，或 Web 类的网络购物、网页浏览。",
+            "verdict": "partial"
+          },
+          {
+            "claim_id": "key_points:1",
+            "reason": "引文明确列出系统性评估的核心能力：指令遵循、编码、知识获取、逻辑推理和常识落地。",
+            "verdict": "supported"
+          },
+          {
+            "claim_id": "key_points:2",
+            "reason": "引文明确称文字游戏环境往往有封闭、离散的动作空间且主要狭隘关注常识落地；也称复杂多模态模拟器未准确反映 LLM 实际用例，并因多模态性质阻碍对既有纯文本 LLM 的紧急评估。",
+            "verdict": "supported"
+          },
+          {
+            "claim_id": "key_points:3",
+            "reason": "引文明确指出，多数现有 Agent 基准聚焦单一环境，因而无法提供 LLM 在多样应用场景中的全面概览。",
+            "verdict": "supported"
+          }
+        ],
+        "human_reviewed": false,
+        "limitations_consistent": true,
+        "limitations_reason": "限制说明仅称未逐段读取具体环境协议、样本规模、评分公式和完整实验设置，且提取可能不完整；各保留主张均可由其各自所列引文直接核查，未声称被说明为遗漏的细节。",
+        "model": "gpt-5.6-terra",
+        "passed": false,
+        "review_type": "automated_model_review",
+        "stage": "semantic",
+        "status": "failed"
+      },
+      "items": [
+        {
+          "outcome": "needs_review",
+          "reason": "Semantic support review did not pass"
+        }
+      ]
+    },
+    {
+      "source_document_id": "6986ce5c-a63c-411c-80f0-9c96e02687f4",
+      "source_version_id": "78296320-bb46-4ed6-85ae-d982325cbd8a",
+      "source_dir": "data/quality-recheck",
+      "title": "SWE-bench experiments：排行榜提交记录与实验工件定位",
+      "topic_id": "b7ba0b56-90b0-4623-98a0-398420baf59d",
+      "run_id": "c96657ca-0383-473a-91d2-f5cd0be36aea",
+      "status": "completed_with_warnings",
+      "counters": {
+        "new": 0,
+        "updated": 0,
+        "duplicate": 0,
+        "excluded": 0,
+        "failed": 0,
+        "needs_review": 1,
+        "pending": 0
+      },
+      "budget": {
+        "cost": null,
+        "elapsed_seconds": 29.158601540955715,
+        "limits": {
+          "max_candidates": 1,
+          "max_model_calls": 8,
+          "max_no_progress": 3,
+          "max_read_calls": 1,
+          "max_search_calls": 1,
+          "max_seconds": 120
+        },
+        "model_calls": 5,
+        "no_progress": 0,
+        "read_calls": 1,
+        "search_calls": 1,
+        "tokens": null
+      },
+      "review": {
+        "claims": [
+          {
+            "claim_id": "summary:0",
+            "reason": "引文明确写道：“This repository contains records of submissions to the SWE-bench leaderboard.”，直接支持该仓库保存 SWE-bench 排行榜提交记录。",
+            "verdict": "supported"
+          },
+          {
+            "claim_id": "summary:1",
+            "reason": "引文仅说明 metadata.yaml 记录运行者、运行内容及工件位置；未支持每个评测条目都包含 README.md，也未支持 results 目录及其包含已解决实例 ID 和分项结果。",
+            "verdict": "partial"
+          },
+          {
+            "claim_id": "summary:2",
+            "reason": "引文支持该仓库保存条目而非工件，并提到预测和执行日志；但引文被截断，未支持这些内容存放在提交者自己的公开仓库、推理轨迹，或由 metadata.yaml 的 assets 字段指向。",
+            "verdict": "partial"
+          },
+          {
+            "claim_id": "key_points:0",
+            "reason": "引文仅列出“evaluation/”，没有列出 lite、verified、multimodal、multilingual 或 test 等评测分区。",
+            "verdict": "unsupported"
+          },
+          {
+            "claim_id": "key_points:1",
+            "reason": "引文仅列出“validation/”，没有支持其下包含 dev 与 test 目录。",
+            "verdict": "unsupported"
+          },
+          {
+            "claim_id": "key_points:2",
+            "reason": "引文直接写道：“This repository holds entries, not artifacts.”，完整支持该表述。",
+            "verdict": "supported"
+          }
+        ],
+        "human_reviewed": false,
+        "limitations_consistent": true,
+        "limitations_reason": "所列限制说明来源未独立核验、HTML 提取可能遗漏内容且上下文被截断；这些说明与仅基于所提供引文进行审查一致，未声称遗漏内容已被纳入相关主张。",
+        "model": "gpt-5.6-terra",
+        "passed": false,
+        "review_type": "automated_model_review",
+        "stage": "semantic",
+        "status": "failed"
+      },
+      "items": [
+        {
+          "outcome": "needs_review",
+          "reason": "Semantic support review did not pass"
+        }
+      ]
+    }
+  ],
+  "general_accuracy": null
+}

@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ title|default('主题资料库') }} · TopicWatch</title><link rel="stylesheet" href="/static/style.css"><script src="/static/app.js" defer></script></head>
+<body><a class="skip" href="#main">跳到主要内容</a><header><a class="brand" href="/">TopicWatch <span>主题资料库</span></a><nav aria-label="主导航"><a href="/">我的主题</a></nav></header>
+<div class="mode {% if mode == 'fixture' %}fixture{% endif %}" role="note">{% if mode == 'fixture' %}<strong>fixture · 离线流程模式</strong>　搜索使用合成材料，导入使用上传原文；不调用外部搜索或模型，仅验证软件流程。{% else %}<strong>live · 真实服务模式</strong>　手动运行、已启用的定时计划和语义分组会调用已配置的外部服务。{% endif %}</div>
+<main id="main">{% block content %}{% endblock %}</main><footer>本地资料库 · 手动与定时增量更新 · 来源摘录不等于独立事实核验</footer><div id="feedback" role="status" aria-live="polite"></div></body></html>

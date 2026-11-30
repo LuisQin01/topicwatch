@@ -1,0 +1,21 @@
+{
+  "command": [
+    "uv",
+    "run",
+    "ruff",
+    "check",
+    "src",
+    "tests",
+    "scripts",
+    "--output-format",
+    "json"
+  ],
+  "exit_code": 1,
+  "count": 7,
+  "by_file": {
+    "probe_services.py": 1,
+    "smoke_install.py": 3,
+    "smoke_reader.py": 1,
+    "smoke_upgrade.py": 2
+  }
+}

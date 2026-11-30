@@ -1,0 +1,4 @@
+{% extends 'base.html' %}{% block content %}
+<a href="/">← 我的主题</a><div class="heading"><div><h1>{{ topic.title }}</h1><p>{{ topic.description }}</p></div><div class="actions"><button data-start-topic="{{ topic.id }}">开始搜集 / 更新</button><a class="button secondary" href="/topics/{{ topic.id }}/documents">打开资料库</a><a class="button secondary" href="/topics/{{ topic.id }}/workspace">资料管理 / 定时计划</a></div></div>
+<div class="columns"><section><h2>运行记录</h2><p class="muted">每次运行保留独立配置快照。修改主题只影响之后的新运行。</p>{% for run in runs %}<article class="card"><a href="/runs/{{ run.id }}"><strong>{{ run.status|status_label }}</strong> · {{ run.phase|phase_label }}</a><p class="meta">{{ run.started_at or run.created_at or run.id }} · {{ run.mode }}</p><p>{{ run.stop_reason or '等待执行结果' }}</p></article>{% else %}<p class="empty">还没有运行记录。开始搜集后可查看进度和简报。</p>{% endfor %}</section><section class="panel"><h2>编辑主题</h2>{% include 'topic_form.html' %}</section></div>
+{% endblock %}

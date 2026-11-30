@@ -1,0 +1,65 @@
+[p1 "主题资料库 · TopicWatch" | space "TopicWatch 真实资料验收"(11): 1 managed, 0 untracked — p1* "主题资料库 · TopicWatch"]
+root
+  anchor [ref=39, loc=href:/topics/9bf1ee35-0286-4149-bfd8-98aa93e13808/documents#main, url=http://127.0.0.1:8765/topics/9bf1ee35-0286-4149-bfd8-98aa93e13808/documents#main]
+    text "跳到主要内容"
+  container
+    anchor [ref=40, loc=role:link[name="TopicWatch 主题资料库"], url=http://127.0.0.1:8765/]
+      text "TopicWatch"
+      text "主题资料库"
+    container "主导航"
+      anchor [ref=41, loc=role:link[name="我的主题"], url=http://127.0.0.1:8765/]
+        text "我的主题"
+  note
+    text "live · 真实服务模式"
+    text "　手动开始搜集后将调用已配置的搜索与模型服务。"
+  container
+    anchor [ref=42, loc=href:/topics/9bf1ee35-0286-4149-bfd8-98aa93e13808, url=http://127.0.0.1:8765/topics/9bf1ee35-0286-4149-bfd8-98aa93e13808]
+      text "← 返回主题"
+    heading
+      text "AI Agent 评测 · 真实资料 · 资料库"
+    form
+      text "搜索标题与资料内容"
+      container
+        searchbox [ref=43, loc=css:input[name="query"]]
+          text "输入关键词"
+        button [ref=44, loc=role:button[name="搜索"]]
+          text "搜索"
+    container
+      container
+        paragraph
+          text "openai.com"
+        heading
+          anchor [ref=45, loc=role:link[name="OpenAI：SWE-bench Verified 的评测机制、人工质检与局限"], url=http://127.0.0.1:8765/documents/efc9f802-8620-434d-967f-cc3f0560ba5d?topic_id=9bf1ee35-0286-4149-bfd8-98aa93e13808]
+            text "OpenAI：SWE-bench Verified 的评测机制、人工质检与局限"
+        paragraph
+          text "SWE-bench 将真实 GitHub 软件问题转化为代码修复任务：Agent 获得问题描述和代码库、但看不到测试，需编辑代码；候选补丁必须同时通过解决目标问题的 FAIL_TO_PASS 测试和防止回归的 PASS_TO_PASS 测试，才算完全解决该问题。"
+        paragraph
+          text "SWE-bench Verified 从原测试集筛出 500 个经人工确认无重大问题的样本；筛选针对问题描述是否欠明确、FAIL_TO_PASS 测试是否会排除有效解，并以三位独立标注者中的最高严重度作为汇总标签。"
+        anchor [ref=46, url=http://127.0.0.1:8765/documents/efc9f802-8620-434d-967f-cc3f0560ba5d?topic_id=9bf1ee35-0286-4149-bfd8-98aa93e13808]
+          text "笔记、证据与版本 →"
+      container
+        paragraph
+          text "arxiv.org"
+        heading
+          anchor [ref=47, loc=role:link[name="SWE-bench：基于真实 GitHub 问题的软件工程 Agent 评测"], url=http://127.0.0.1:8765/documents/efbba6cf-d143-4c15-bc08-98d72dae58d8?topic_id=9bf1ee35-0286-4149-bfd8-98aa93e13808]
+            text "SWE-bench：基于真实 GitHub 问题的软件工程 Agent 评测"
+        paragraph
+          text "SWE-bench 将真实软件工程问题构造成代码库级修复任务：模型接收 issue 描述和完整代码库，并生成用于修改代码的补丁；补丁在目标代码库上执行关联的单元测试和系统测试。"
+        paragraph
+          text "基准的主指标是已解决实例比例：补丁必须能成功应用，且关联测试全部通过，才计为解决。"
+        anchor [ref=48, url=http://127.0.0.1:8765/documents/efbba6cf-d143-4c15-bc08-98d72dae58d8?topic_id=9bf1ee35-0286-4149-bfd8-98aa93e13808]
+          text "笔记、证据与版本 →"
+      container
+        paragraph
+          text "arxiv.org"
+        heading
+          anchor [ref=49, loc=role:link[name="AgentBench：跨八类交互环境评测 LLM Agent"], url=http://127.0.0.1:8765/documents/463946ef-2bc2-48c9-8ec2-6fbe40d3a485?topic_id=9bf1ee35-0286-4149-bfd8-98aa93e13808]
+            text "AgentBench：跨八类交互环境评测 LLM Agent"
+        paragraph
+          text "AgentBench 是一个多维 Agent 评测基准，以 8 个不同环境考察 LLM 作为 Agent 时的推理与决策能力。"
+        paragraph
+          text "该基准把环境分为代码、游戏和 Web 三类，并将数据集改造为文本 LLM 可自主操作的交互环境。"
+        anchor [ref=50, url=http://127.0.0.1:8765/documents/463946ef-2bc2-48c9-8ec2-6fbe40d3a485?topic_id=9bf1ee35-0286-4149-bfd8-98aa93e13808]
+          text "笔记、证据与版本 →"
+    container "资料分页"
+  text "本地资料库 · 手动增量更新 · 来源摘录不等于独立事实核验"

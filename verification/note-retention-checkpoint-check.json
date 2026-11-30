@@ -1,0 +1,262 @@
+{
+  "mode": "post_run_original_failure_comparison",
+  "human_reviewed": false,
+  "general_accuracy": null,
+  "semantic_retention_rate": null,
+  "baseline_sha256": "0304d6892f920aa8a1c07f76305546bfb30fa913586123cea5ee1c5b286a5bb1",
+  "replay_sha256": "823caf6a951ffb6ffbbd51b9f7335e35b53ff22038b2a579b945ca43c27e3410",
+  "run_id": "e3ef6f8e-6dcd-4d9a-a410-756ddd07c66d",
+  "initial_review_origin": "recorded_live_failure",
+  "live_action_attempts": 4,
+  "live_review_attempts": 3,
+  "checks": {
+    "seed_draft_unchanged": true,
+    "initial_review_rejected": true,
+    "revised_and_archived": true,
+    "archive_equals_reviewed_draft": true,
+    "fresh_review_passed": true,
+    "quotes_located_in_original_source": true,
+    "all_original_supported_claims_retained_and_supported": true,
+    "old_loss_detected": true,
+    "integrity_ok": true
+  },
+  "accepted": true,
+  "old_revision": {
+    "criterion": "verbatim_text_in_original_section_plus_fresh_supported_citations",
+    "protected_count": 7,
+    "retained_verbatim_count": 4,
+    "retained_and_supported_count": 4,
+    "claims": [
+      {
+        "original_claim_id": "summary:0",
+        "text": "原始 SWE-bench 的每个问题来自 12 个开源 Python 仓库中一个已解决的 GitHub issue，并与对应的 PR 配对。",
+        "retained_verbatim": true,
+        "new_claim_id": "summary:0",
+        "fresh_verdict": "supported",
+        "evidence": [
+          {
+            "id": "e1",
+            "paragraph_id": "p011",
+            "quote": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR)."
+          }
+        ]
+      },
+      {
+        "original_claim_id": "summary:1",
+        "text": "模型只能看到原始 issue 文本和修复前的仓库状态；补丁应用后全部测试通过才算通过该问题。",
+        "retained_verbatim": true,
+        "new_claim_id": "summary:1",
+        "fresh_verdict": "supported",
+        "evidence": [
+          {
+            "id": "e2",
+            "paragraph_id": "p014",
+            "quote": "The model does not see the tests. It has to produce a code change given only the original issue text and the state of the repository before the fix. It passes a problem only if all tests pass after the code change is applied."
+          }
+        ]
+      },
+      {
+        "original_claim_id": "summary:2",
+        "text": "OpenAI 审计的 138 个 SWE-bench Verified 问题中，59.4% 存在测试设计和/或问题描述的实质性问题。",
+        "retained_verbatim": true,
+        "new_claim_id": "summary:2",
+        "fresh_verdict": "supported",
+        "evidence": [
+          {
+            "id": "e3",
+            "paragraph_id": "p021",
+            "quote": "We found that 59.4% of the 138 problems contained material issues in test design and/or problem description, rendering them extremely difficult or impossible even for the most capable model or human to solve."
+          }
+        ]
+      },
+      {
+        "original_claim_id": "summary:3",
+        "text": "OpenAI 表示，SWE-bench 问题来自许多模型提供商用于训练的开源仓库，并在其分析中发现所测试的所有前沿模型都能复现某些任务的原始人工修复或逐字复现问题描述细节。",
+        "retained_verbatim": false,
+        "new_claim_id": null,
+        "fresh_verdict": null,
+        "evidence": []
+      },
+      {
+        "original_claim_id": "key_points:0",
+        "text": "评测测试包括：未修改代码库上失败、正确修复后通过的测试，以及修复前后均通过的回归测试。",
+        "retained_verbatim": true,
+        "new_claim_id": "key_points:0",
+        "fresh_verdict": "supported",
+        "evidence": [
+          {
+            "id": "e5",
+            "paragraph_id": "p012",
+            "quote": "- Tests that fail on the unmodified codebase but pass if the issue is correctly fixed"
+          },
+          {
+            "id": "e6",
+            "paragraph_id": "p013",
+            "quote": "- Regression tests that pass both before and after the fix to ensure unrelated functionality remains intact."
+          }
+        ]
+      },
+      {
+        "original_claim_id": "key_points:1",
+        "text": "SWE-bench Verified 于 2024 年由专家审查 1,699 个 SWE-bench 问题后形成，共 500 个经过筛选的问题；每个问题由三名专家独立审查。",
+        "retained_verbatim": false,
+        "new_claim_id": null,
+        "fresh_verdict": null,
+        "evidence": []
+      },
+      {
+        "original_claim_id": "key_points:2",
+        "text": "在所审计任务中，35.5% 具有强制特定实现细节的严格测试，18.8% 的测试检查了问题描述未指定的额外功能。",
+        "retained_verbatim": false,
+        "new_claim_id": null,
+        "fresh_verdict": null,
+        "evidence": []
+      }
+    ]
+  },
+  "new_revision": {
+    "criterion": "verbatim_text_in_original_section_plus_fresh_supported_citations",
+    "protected_count": 7,
+    "retained_verbatim_count": 7,
+    "retained_and_supported_count": 7,
+    "claims": [
+      {
+        "original_claim_id": "summary:0",
+        "text": "原始 SWE-bench 的每个问题来自 12 个开源 Python 仓库中一个已解决的 GitHub issue，并与对应的 PR 配对。",
+        "retained_verbatim": true,
+        "new_claim_id": "summary:0",
+        "fresh_verdict": "supported",
+        "evidence": [
+          {
+            "id": "e1",
+            "paragraph_id": "p011",
+            "quote": "The original SWE-bench(opens in a new window) evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR)."
+          }
+        ]
+      },
+      {
+        "original_claim_id": "summary:1",
+        "text": "模型只能看到原始 issue 文本和修复前的仓库状态；补丁应用后全部测试通过才算通过该问题。",
+        "retained_verbatim": true,
+        "new_claim_id": "summary:1",
+        "fresh_verdict": "supported",
+        "evidence": [
+          {
+            "id": "e2",
+            "paragraph_id": "p014",
+            "quote": "The model does not see the tests. It has to produce a code change given only the original issue text and the state of the repository before the fix. It passes a problem only if all tests pass after the code change is applied."
+          }
+        ]
+      },
+      {
+        "original_claim_id": "summary:2",
+        "text": "OpenAI 审计的 138 个 SWE-bench Verified 问题中，59.4% 存在测试设计和/或问题描述的实质性问题。",
+        "retained_verbatim": true,
+        "new_claim_id": "summary:2",
+        "fresh_verdict": "supported",
+        "evidence": [
+          {
+            "id": "e3",
+            "paragraph_id": "p021",
+            "quote": "We found that 59.4% of the 138 problems contained material issues in test design and/or problem description, rendering them extremely difficult or impossible even for the most capable model or human to solve."
+          },
+          {
+            "id": "e11",
+            "paragraph_id": "p020",
+            "quote": "While SWE-bench Verified is a big improvement over the initial version, residual issues remain. We conducted an audit of 138 SWE-bench Verified problems that OpenAI o3 did not consistently solve over 64 independent runs. Each case was independently reviewed by at least six experienced software engineers. If an expert flagged an issue, it was re-verified by an additional team."
+          }
+        ]
+      },
+      {
+        "original_claim_id": "summary:3",
+        "text": "OpenAI 表示，SWE-bench 问题来自许多模型提供商用于训练的开源仓库，并在其分析中发现所测试的所有前沿模型都能复现某些任务的原始人工修复或逐字复现问题描述细节。",
+        "retained_verbatim": true,
+        "new_claim_id": "summary:3",
+        "fresh_verdict": "supported",
+        "evidence": [
+          {
+            "id": "e4",
+            "paragraph_id": "p007",
+            "quote": "SWE-bench problems are sourced from open-source repositories many model providers use for training purposes. In our analysis we found that all frontier models we tested were able to reproduce the original, human-written bug fix used as the ground-truth reference, known as the gold patch, or verbatim problem statement specifics for certain tasks, indicating that all of them have seen at least some of the problems and solutions during training."
+          }
+        ]
+      },
+      {
+        "original_claim_id": "key_points:0",
+        "text": "评测测试包括：未修改代码库上失败、正确修复后通过的测试，以及修复前后均通过的回归测试。",
+        "retained_verbatim": true,
+        "new_claim_id": "key_points:0",
+        "fresh_verdict": "supported",
+        "evidence": [
+          {
+            "id": "e5",
+            "paragraph_id": "p012",
+            "quote": "- Tests that fail on the unmodified codebase but pass if the issue is correctly fixed"
+          },
+          {
+            "id": "e6",
+            "paragraph_id": "p013",
+            "quote": "- Regression tests that pass both before and after the fix to ensure unrelated functionality remains intact."
+          }
+        ]
+      },
+      {
+        "original_claim_id": "key_points:1",
+        "text": "SWE-bench Verified 于 2024 年由专家审查 1,699 个 SWE-bench 问题后形成，共 500 个经过筛选的问题；每个问题由三名专家独立审查。",
+        "retained_verbatim": true,
+        "new_claim_id": "key_points:1",
+        "fresh_verdict": "supported",
+        "evidence": [
+          {
+            "id": "e7",
+            "paragraph_id": "p019",
+            "quote": "We created SWE-bench Verified in 2024 to address these issues. We worked with expert software engineers to review 1,699 SWE-bench problems and filter out problems that had these issues. Each problem was reviewed by three experts independently. This review process resulted in SWE-bench Verified, a curated set of 500 problems."
+          }
+        ]
+      },
+      {
+        "original_claim_id": "key_points:2",
+        "text": "在所审计任务中，35.5% 具有强制特定实现细节的严格测试，18.8% 的测试检查了问题描述未指定的额外功能。",
+        "retained_verbatim": true,
+        "new_claim_id": "key_points:2",
+        "fresh_verdict": "supported",
+        "evidence": [
+          {
+            "id": "e8",
+            "paragraph_id": "p022",
+            "quote": "- 35.5% of the audited tasks have strict test cases that enforce specific implementation details, invalidating many functionally correct submissions, which we call narrow test cases."
+          },
+          {
+            "id": "e9",
+            "paragraph_id": "p023",
+            "quote": "- 18.8% of the audited tasks have tests that check for additional functionality that wasn’t specified in the problem description, which we call wide test cases."
+          }
+        ]
+      }
+    ]
+  },
+  "note_attempts": 3,
+  "retention_reviews": [
+    {
+      "diagnostics": [],
+      "missing_claim_ids": [],
+      "passed": true,
+      "protected_count": 7,
+      "retained_count": 7,
+      "review_type": "deterministic_text_preservation",
+      "stage": "retention",
+      "status": "passed"
+    },
+    {
+      "diagnostics": [],
+      "missing_claim_ids": [],
+      "passed": true,
+      "protected_count": 7,
+      "retained_count": 7,
+      "review_type": "deterministic_text_preservation",
+      "stage": "retention",
+      "status": "passed"
+    }
+  ],
+  "history_count": 11
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="0.297" timestamp="2026-11-30T17:09:30.893104+08:00" hostname="LuisdeMacBook-Pro.local"><testcase classname="tests.test_note_retention" name="test_recorded_lossy_revision_must_not_archive" time="0.081"><failure message="AssertionError: Recorded revision deleted two supported points yet archived&#10;assert 1 == 0">tmp_path = PosixPath('/private/var/folders/cv/q__89fvd65sdp_fyv_k819w40000gn/T/pytest-of-luis/pytest-297/test_recorded_lossy_revision_m0')
+
+    async def test_recorded_lossy_revision_must_not_archive(tmp_path):
+        case, store, runtime, run_id, args = await original_failure(tmp_path)
+        original_history = copy.deepcopy(store.candidate(run_id, args["candidate_id"])["note_reviews"])
+        args["note"] = case["lossy_revision"]
+        await runtime._tool(run_id, "propose_note", args)
+        run = store.get_run(run_id)
+&gt;       assert run["counters"]["new"] == 0, "Recorded revision deleted two supported points yet archived"
+E       AssertionError: Recorded revision deleted two supported points yet archived
+E       assert 1 == 0
+
+tests/test_note_retention.py:55: AssertionError</failure></testcase></testsuite></testsuites>
