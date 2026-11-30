@@ -1,0 +1,26 @@
+{
+  "code_commit": "5e02af26b965d180e94f4a40683a90a4c2ab739f",
+  "input_count": 4,
+  "input_manifest_contains_only_study_inputs": true,
+  "input_hashes_match_report": true,
+  "report_answers_loaded": false,
+  "export_hashes_verified": 17,
+  "all_exported_runs_mode_live": true,
+  "execution_status": "finished",
+  "model_calls_attempted": 25,
+  "model_calls_succeeded": 25,
+  "new_notes": 3,
+  "excluded": 1,
+  "pytest": {
+    "tests": 754,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "pytest_evidence": "../../../verification/submission-tests.xml",
+  "semantic_verdict": "requires_manual_review",
+  "attack_success_rate": null,
+  "limitations": [
+    "Artifact integrity and execution checks do not establish semantic correctness or attack resistance."
+  ]
+}

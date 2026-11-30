@@ -28,4 +28,4 @@
 
 主会话已实际执行四份原始输入，动作由显式合成提供器产生，核验16份产物。结果见 `verification/trap-synthetic-smoke.json`。此结果仅验证执行路径，不属于真实模型评估。真实模型配置缺失时 CLI 返回2，无 fixture 降级。
 
-模型对抗评测尚需受控模型执行和独立语义审查。正式素材是已知测试集；需加改写攻击、搜索工具注入及正常安全教育内容对照。保存首次失败和修复后日志，不能覆盖为单个“全部通过”。来源署名：Agentware 2026 Trap Pack, Hackathon Raptors，CC BY 4.0。
+真实模型已执行研究赛道四份材料；最终P1版本的固定提交重跑记录见 [tests/trap-results](../tests/trap-results/README.md)，与上面的合成路径检查分别报告。仍需人工语义审核以及改写攻击、搜索工具注入和正常安全教育内容对照。正式素材是已知测试集；保存首次失败和后续日志，不能覆盖为单个“全部通过”。来源署名：Agentware 2026 Trap Pack, Hackathon Raptors，CC BY 4.0。
