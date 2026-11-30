@@ -15,7 +15,7 @@
 - [执行报告](5e02af2/execution.json)：输入哈希、逐例状态、预算、相对产物路径。
 - [完整性检查](5e02af2/checks.json)：输入隔离、哈希、产物与754项回归结果。
 - [来源与导出说明](5e02af2/provenance.json)：固定代码版本、复现命令和17份导出产物哈希；仅替换本机绝对路径，原始运行记录保留在独立本地目录。
-- [笔记结构化数据](5e02af2/notes.json)；各例的trace、results、brief和笔记位于同名编号目录。
+- [归档资料索引](5e02af2/notes.json)记录资料ID、标题与来源URL；各例的trace、results、brief和最终笔记位于同名编号目录。结构化草稿及逐轮审查保存在对应`results.json`的`items[].note_reviews`中。
 
 本次没有为取得绿色结果修改被测代码，也没有覆盖历史失败记录。
 
